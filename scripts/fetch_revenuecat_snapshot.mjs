@@ -20,15 +20,26 @@ const ENV_FILE = process.env.REVENUECAT_ENV_FILE || join(homedir(), '.config', '
 const API = 'https://api.revenuecat.com/v2';
 const todayStr = new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10);
 
-function readApiKey() {
-  if (process.env.REVENUECAT_API_KEY) return process.env.REVENUECAT_API_KEY.trim();
-  if (!existsSync(ENV_FILE)) return null;
-  const text = readFileSync(ENV_FILE, 'utf8');
-  for (const line of text.split(/\r?\n/)) {
-    const m = line.match(/^\s*(?:export\s+)?REVENUECAT_API_KEY\s*=\s*['"]?([^'"\s#]+)['"]?/);
-    if (m) return m[1].trim();
+function readApiKeys() {
+  const keys = [];
+  const seen = new Set();
+  const add = (label, value) => {
+    const v = String(value || '').trim();
+    if (!v || v === 'sk_...' || seen.has(v)) return;
+    seen.add(v);
+    keys.push({ label, token: v });
+  };
+  for (const [k, v] of Object.entries(process.env)) {
+    if (/^REVENUECAT(?:_[A-Z0-9]+)*_API_KEY$/.test(k)) add(k, v);
   }
-  return null;
+  if (existsSync(ENV_FILE)) {
+    const text = readFileSync(ENV_FILE, 'utf8');
+    for (const line of text.split(/\r?\n/)) {
+      const m = line.match(/^\s*(?:export\s+)?(REVENUECAT(?:_[A-Z0-9]+)*_API_KEY)\s*=\s*['"]?([^'"\s#]+)['"]?/);
+      if (m) add(m[1], m[2]);
+    }
+  }
+  return keys;
 }
 
 async function rcGet(token, path) {
@@ -43,33 +54,38 @@ async function rcGet(token, path) {
 }
 
 async function main() {
-  const token = readApiKey();
-  if (!token) {
-    console.log(`[revenuecat] Skipped — no REVENUECAT_API_KEY found in env or ${ENV_FILE}`);
-    console.log(`[revenuecat] Create a read-only API v2 secret key in RevenueCat and save to ${ENV_FILE}`);
-    return;
-  }
-
-  const projectsResp = await rcGet(token, '/projects?limit=50');
-  if (projectsResp.error) {
-    console.log(`[revenuecat] Skipped — ${projectsResp.error}`);
+  const keys = readApiKeys();
+  if (!keys.length) {
+    console.log(`[revenuecat] Skipped — no REVENUECAT_*_API_KEY found in env or ${ENV_FILE}`);
+    console.log(`[revenuecat] Save your read-only API v2 keys to ${ENV_FILE}`);
     return;
   }
 
   const projects = [];
-  for (const p of projectsResp.items || []) {
-    const [overview, apps, products] = await Promise.all([
-      rcGet(token, `/projects/${p.id}/metrics/overview`),
-      rcGet(token, `/projects/${p.id}/apps?limit=50`),
-      rcGet(token, `/projects/${p.id}/products?limit=100`),
-    ]);
-    projects.push({
-      id: p.id,
-      name: p.name,
-      overview,
-      apps: (apps.items || []).map(a => ({ id: a.id, name: a.name, type: a.type })),
-      productsCount: (products.items || []).length,
-    });
+  const seenProjectIds = new Set();
+  for (const { label, token } of keys) {
+    const projectsResp = await rcGet(token, '/projects?limit=50');
+    if (projectsResp.error) {
+      projects.push({ keyLabel: label, error: projectsResp.error });
+      continue;
+    }
+    for (const p of projectsResp.items || []) {
+      if (seenProjectIds.has(p.id)) continue;
+      seenProjectIds.add(p.id);
+      const [overview, apps, products] = await Promise.all([
+        rcGet(token, `/projects/${p.id}/metrics/overview`),
+        rcGet(token, `/projects/${p.id}/apps?limit=50`),
+        rcGet(token, `/projects/${p.id}/products?limit=100`),
+      ]);
+      projects.push({
+        keyLabel: label,
+        id: p.id,
+        name: p.name,
+        overview,
+        apps: (apps.items || []).map(a => ({ id: a.id, name: a.name, type: a.type })),
+        productsCount: (products.items || []).length,
+      });
+    }
   }
 
   const outDir = join(ROOT, 'growth', 'snapshots', todayStr);
