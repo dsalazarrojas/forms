@@ -25,6 +25,8 @@ from forms_index_io import load_index  # noqa: E402
 GUIDES_DIR = ROOT / "guides"
 CATEGORIES_DIR = ROOT / "categories"
 SITE_URL = "https://forms.gic.mx"
+GIC_MX_URL = "https://gic.mx/?utm_source=forms_gic_mx&utm_medium=guide&utm_campaign=xlsform_offline"
+GICCOLLECT_URL = "https://apps.apple.com/us/app/gic-collect/id1485932698"
 TODAY = date.today().isoformat()
 
 # Same shape as index.html's policy, plus the GA4 collection hosts that gtag.js uses.
@@ -478,11 +480,12 @@ def render_question_list(items: list[dict]) -> str:
 def build_faq(title: str, has_xlsx: bool) -> list[tuple[str, str]]:
     offline = (
         "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data "
-        "offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. "
-        "The shareable link and Cloudflare options need an internet connection."
+        "offline on iPhone or iPad with GicCollect (gic.mx) or on Android with KoboCollect or ODK Collect, "
+        "then sync when you are back online. The shareable link and Cloudflare options need an internet connection."
         if has_xlsx else
         "The shareable link and Cloudflare options need an internet connection. No XLSForm file is listed for "
-        "this template yet; open it in the editor to export it to KoboToolbox or ONA for offline collection."
+        "this template yet; open it in the editor to export it to KoboToolbox or ONA for offline collection with "
+        "GicCollect (iOS) or ODK Collect / KoboCollect (Android)."
     )
     return [
         (
@@ -512,9 +515,11 @@ def build_guide_body(form: dict, title: str, category_label: str, category_link:
     href_export = html.escape(f"{base}&open=export&src=guide")
     raw = "https://raw.githubusercontent.com/dsalazarrojas/forms/main/"
     href_yaml = html.escape(raw + form_path)
+    href_gic_mx = html.escape(GIC_MX_URL)
+    href_giccollect = html.escape(GICCOLLECT_URL)
     xlsx_link = (
         f'<a data-cta="download_xlsform" href="{html.escape(raw + xlsx_path)}">Download XLSForm</a> '
-        '<span class="muted">(offline: KoboCollect, ODK Collect)</span>'
+        '<span class="muted">(offline: GicCollect iOS, KoboCollect, ODK Collect)</span>'
         if has_xlsx else ""
     )
     if items:
@@ -528,6 +533,10 @@ def build_guide_body(form: dict, title: str, category_label: str, category_link:
     ]
     if xlsx_link:
         other.append(xlsx_link)
+        other.append(
+            f'<a data-cta="giccollect" href="{href_giccollect}" target="_blank" rel="noopener">Collect offline on iOS with GicCollect</a> '
+            f'<span class="muted">(<a data-cta="gic_mx" href="{href_gic_mx}" target="_blank" rel="noopener">gic.mx</a>)</span>'
+        )
     other.append(f'<a data-cta="download_yaml" href="{href_yaml}">Download YAML</a>')
     other_html = "".join(f"<li>{o}</li>" for o in other)
 
@@ -551,7 +560,7 @@ def build_guide_body(form: dict, title: str, category_label: str, category_link:
         <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
       </ol>
       <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
-      {"<p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>" if has_xlsx else ""}
+      {f'<p><strong>Collect offline (iOS &amp; Android).</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect offline on iPhone or iPad with <a data-cta="giccollect" href="{href_giccollect}" target="_blank" rel="noopener">GicCollect</a> (<a data-cta="gic_mx" href="{href_gic_mx}" target="_blank" rel="noopener">gic.mx</a>) or on Android with KoboCollect or ODK Collect. Responses sync when you are back online.</p>' if has_xlsx else ""}
     </section>"""
 
     related_html = ""
@@ -795,6 +804,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
         <a href="{SITE_URL}/privacy.html">Privacy</a> |
         <a href="{SITE_URL}/terms.html">Terms</a> |
         <a href="{SITE_URL}/contact.html">Contact</a> |
+        <a data-cta="gic_mx" href="{html.escape(GIC_MX_URL)}" target="_blank" rel="noopener">gic.mx (GicCollect iOS)</a> |
         <a href="https://github.com/dsalazarrojas/forms">GitHub</a>
       </p>
     </div>
