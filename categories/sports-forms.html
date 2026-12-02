@@ -4,13 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sports Forms Templates | GIC Forms</title>
-  <meta name="description" content="Browse curated sports forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.">
+  <meta name="description" content="Browse curated sports forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.">
   <link rel="canonical" href="https://forms.gic.mx/categories/sports-forms.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sports Forms Templates | GIC Forms">
-  <meta property="og:description" content="Browse curated sports forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.">
+  <meta property="og:description" content="Browse curated sports forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.">
   <meta property="og:url" content="https://forms.gic.mx/categories/sports-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sports Forms Templates | GIC Forms">
+  <meta name="twitter:description" content="Browse curated sports forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +21,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +33,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,6 +94,34 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
@@ -111,12 +145,12 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
       <span class="eyebrow">Category Landing Page</span>
       <h1>Sports Forms Templates</h1>
-      <p class="lede">Browse curated sports forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+      <p class="lede">Browse curated sports forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="/browse.html#category=sports_forms">Browse category in the app</a>
         <a class="btn btn-secondary" href="/guides/">View all guides</a>
@@ -125,9 +159,21 @@
     <section class="cards">
       
         <article class="card">
+          <h3>Youth Athlete Confidence Survey</h3>
+          <p>Note: All answers should be given on a scale of 1-10, where 1 is &quot;not confident at all&quot; and 10 is &quot;very confident&quot;.</p>
+          <p><a href="/guides/012-youth-athlete-confidence-survey-sports-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
           <h3>Sports Media Interview Consent Form</h3>
           <p>Sports Media Interview Consent Form - Help Guide Purpose The Sports Media Interview Consent Form is designed to obtain consent from sports media interview participants. It&#x27;s a simple form that collects essential...</p>
           <p><a href="/guides/016-sports-media-interview-consent-form-sports-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Baseball Hitting Clinic Registration</h3>
+          <p>&lt;thinking&gt;As a sports enthusiast and expert form designer and technical writer, I&#x27;ve carefully reviewed the provided form to craft a user-friendly guide that explains each step of the process. This guide is designed to...</p>
+          <p><a href="/guides/027-baseball-hitting-clinic-registration-sports-forms.html">Open guide</a></p>
         </article>
 
         <article class="card">
@@ -143,9 +189,21 @@
         </article>
 
         <article class="card">
-          <h3>Youth Athlete Confidence Survey</h3>
-          <p>Note: All answers should be given on a scale of 1-10, where 1 is &quot;not confident at all&quot; and 10 is &quot;very confident&quot;.</p>
-          <p><a href="/guides/012-youth-athlete-confidence-survey-sports-forms.html">Open guide</a></p>
+          <h3>Boxing Waiver Form Template</h3>
+          <p>Boxing Waiver Form Template - Help Guide Purpose This form is used to collect demographic information and ensure participants understand the risks and rules associated with boxing. It&#x27;s essential for participants to...</p>
+          <p><a href="/guides/033-boxing-waiver-form-template-sports-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Baseball Team Registration Form</h3>
+          <p>Baseball Team Registration Form - Help Guide Purpose This form is designed to collect essential information from players and their parents or guardians to register a player for a baseball team. This information will be...</p>
+          <p><a href="/guides/034-baseball-team-registration-form-sports-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Athletic Performance Program Application Form</h3>
+          <p>Athletic Performance Program Application Form - Help Guide Purpose The Athletic Performance Program Application Form is designed to collect information from athletes or their guardians to assess their suitability for...</p>
+          <p><a href="/guides/036-athletic-performance-program-application-form-sports-forms.html">Open guide</a></p>
         </article>
 
     </section>

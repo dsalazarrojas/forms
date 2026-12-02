@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chiropractic Referral Marketing Software Evaluation Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Chiropractic Referral Marketing Software Evaluation Form: a free referral form templates form template with 39 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Chiropractic Referral Marketing Software Evaluation Form Template</title>
+  <meta name="description" content="Free Chiropractic Referral Marketing Software Evaluation Form with 33 questions: practice size. Share online, deploy to Cloudflare, or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/023-chiropractic-referral-marketing-software-evaluation-form-referral-form-templates.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Chiropractic Referral Marketing Software Evaluation Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Chiropractic Referral Marketing Software Evaluation Form: a free referral form templates form template with 39 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Chiropractic Referral Marketing Software Evaluation Form Template">
+  <meta property="og:description" content="Free Chiropractic Referral Marketing Software Evaluation Form with 33 questions: practice size. Share online, deploy to Cloudflare, or use offline.">
   <meta property="og:url" content="https://forms.gic.mx/guides/023-chiropractic-referral-marketing-software-evaluation-form-referral-form-templates.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Chiropractic Referral Marketing Software Evaluation Form Template">
+  <meta name="twitter:description" content="Free Chiropractic Referral Marketing Software Evaluation Form with 33 questions: practice size. Share online, deploy to Cloudflare, or use offline.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Chiropractic Referral Marketing Software Evaluation Form", "item": "https://forms.gic.mx/guides/023-chiropractic-referral-marketing-software-evaluation-form-referral-form-templates.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Chiropractic Referral Marketing Software Evaluation Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Chiropractic Referral Marketing Software Evaluation Form", "description": "Free Chiropractic Referral Marketing Software Evaluation Form with 33 questions: practice size. Share online, deploy to Cloudflare, or use offline.", "url": "https://forms.gic.mx/guides/023-chiropractic-referral-marketing-software-evaluation-form-referral-form-templates.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Referral Form Templates"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Chiropractic Referral Marketing Software Evaluation Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Chiropractic Referral Marketing Software Evaluation Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,113 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Referral Form Templates Guide</span>
+      <span class="eyebrow">Referral Form Templates template</span>
       <h1>Chiropractic Referral Marketing Software Evaluation Form</h1>
-      <p class="lede">Chiropractic Referral Marketing Software Evaluation Form is a reusable referral form templates template with 39 fields. Use it as a starting point when you need a structured workflow rather than building a form from scratch.</p>
+      <p class="lede">Chiropractic Referral Marketing Software Evaluation Form - Help Guide.</p>
+      <p class="meta"><span class="pill">33 questions</span> <span class="pill">about 6 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>By following this guide, you&#x27;ll be able to accurately and thoroughly provide feedback on your experience with the Chiropractic Referral Marketing Software.</p>
-        <ul class="list">
-          <li>39 fields in the current schema</li>
-          <li>Common input types: email, select one, text</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Referral Form Templates</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">33 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <h3 class="q-section">Respondent Information</h3>
+<p class="q-hint">Your details</p>
+<ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">Your Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Your name, if you would like to include it</p></li>
+<li><div class="q-head"><span class="q-label">Practice Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The name of your chiropractic practice</p></li>
+<li><div class="q-head"><span class="q-label">Practice Size</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Number of doctors</p><p class="q-opts"><span class="q-opts-label">Options:</span> Solo practitioner &middot; 2-3 doctors &middot; 4-6 doctors &middot; 7-10 doctors &middot; More than 10 doctors</p></li>
+<li><div class="q-head"><span class="q-label">Your Role</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Your role at the practice</p><p class="q-opts"><span class="q-opts-label">Options:</span> Owner/Doctor &middot; Associate Doctor &middot; Office Manager &middot; Marketing Director &middot; Administrative Staff &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Email Address</span> <span class="q-type">Email address</span> <span class="opt">Optional</span></div><p class="q-hint">Your email address, if you would like to provide it</p></li>
+</ol>
+<h3 class="q-section">Software Experience</h3>
+<p class="q-hint">Usage details</p>
+<ol class="qlist" start="6">
+<li><div class="q-head"><span class="q-label">Name of Referral Marketing Software</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Being evaluated</p></li>
+<li><div class="q-head"><span class="q-label">How long have you used this software</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How long the practice has used this software</p><p class="q-opts"><span class="q-opts-label">Options:</span> Currently evaluating &middot; Less than 1 month &middot; 1-3 months &middot; 4-6 months &middot; 7-12 months &middot; More than 1 year</p></li>
+<li><div class="q-head"><span class="q-label">Current Evaluation Stage</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Where you are in the evaluation or use of the software</p><p class="q-opts"><span class="q-opts-label">Options:</span> Initial research &middot; Demo completed &middot; Trial period &middot; Implementation &middot; Active use &middot; Discontinued use</p></li>
+</ol>
+<h3 class="q-section">Features Evaluation</h3>
+<p class="q-hint">Rate each feature</p>
+<ol class="qlist" start="9">
+<li><div class="q-head"><span class="q-label">Ease of Use</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate how easy the software is to learn and use</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor</p></li>
+<li><div class="q-head"><span class="q-label">Referral Tracking Capability</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the referral tracking features</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Patient Communication Tools</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the tools for communicating with patients</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Reporting and Analytics</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the reporting and analytics features</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Integration with Other Systems</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">EHR, practice management</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not applicable</p></li>
+<li><div class="q-head"><span class="q-label">Automation Features</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the automation features</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Mobile Accessibility</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate how well the software works on mobile devices</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Customer Support</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the vendor&#x27;s customer support</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; Not used</p></li>
+<li><div class="q-head"><span class="q-label">Value for Money</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the software&#x27;s value for its price</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor</p></li>
+</ol>
+<h3 class="q-section">Impact Assessment</h3>
+<p class="q-hint">Results achieved</p>
+<ol class="qlist" start="18">
+<li><div class="q-head"><span class="q-label">Has the software increased patient referrals</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Whether the software has helped bring in more patient referrals</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, significantly &middot; Yes, moderately &middot; Yes, slightly &middot; No change &middot; Decreased &middot; Too soon to tell</p></li>
+<li><div class="q-head"><span class="q-label">Impact on Patient Engagement</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How the software has affected patient engagement</p><p class="q-opts"><span class="q-opts-label">Options:</span> Significantly improved &middot; Moderately improved &middot; Slightly improved &middot; No change &middot; Decreased</p></li>
+<li><div class="q-head"><span class="q-label">Time Savings for Staff</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How much staff time the software saves</p><p class="q-opts"><span class="q-opts-label">Options:</span> Significant savings &middot; Moderate savings &middot; Slight savings &middot; No change &middot; More time required</p></li>
+<li><div class="q-head"><span class="q-label">Return on Investment</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Whether the investment in the software has paid off</p><p class="q-opts"><span class="q-opts-label">Options:</span> Exceeded expectations &middot; Met expectations &middot; Below expectations &middot; No ROI yet &middot; Negative ROI &middot; Not measured</p></li>
+</ol>
+<h3 class="q-section">Implementation Experience</h3>
+<p class="q-hint">Setup and onboarding</p>
+<ol class="qlist" start="22">
+<li><div class="q-head"><span class="q-label">Ease of Implementation</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate how easy setup and onboarding were</p><p class="q-opts"><span class="q-opts-label">Options:</span> Very easy &middot; Somewhat easy &middot; Neutral &middot; Somewhat difficult &middot; Very difficult</p></li>
+<li><div class="q-head"><span class="q-label">Quality of Training Provided</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Rate the training the vendor provided</p><p class="q-opts"><span class="q-opts-label">Options:</span> Excellent &middot; Very Good &middot; Good &middot; Fair &middot; Poor &middot; No training received</p></li>
+<li><div class="q-head"><span class="q-label">Implementation Time</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How long implementation took</p><p class="q-opts"><span class="q-opts-label">Options:</span> Less than 1 week &middot; 1-2 weeks &middot; 3-4 weeks &middot; 1-2 months &middot; More than 2 months &middot; Still implementing</p></li>
+<li><div class="q-head"><span class="q-label">Technical Issues Encountered</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How many technical issues you encountered</p><p class="q-opts"><span class="q-opts-label">Options:</span> None &middot; Minor issues &middot; Moderate issues &middot; Significant issues &middot; Major problems</p></li>
+</ol>
+<h3 class="q-section">Satisfaction Rating</h3>
+<p class="q-hint">Overall satisfaction</p>
+<ol class="qlist" start="26">
+<li><div class="q-head"><span class="q-label">Overall Satisfaction</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Your overall satisfaction with the software</p><p class="q-opts"><span class="q-opts-label">Options:</span> Very Satisfied &middot; Satisfied &middot; Neutral &middot; Dissatisfied &middot; Very Dissatisfied</p></li>
+<li><div class="q-head"><span class="q-label">Would you recommend this software to other chiropractors</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Your honest recommendation to other practices</p><p class="q-opts"><span class="q-opts-label">Options:</span> Definitely yes &middot; Probably yes &middot; Not sure &middot; Probably no &middot; Definitely no</p></li>
+<li><div class="q-head"><span class="q-label">Would you renew or continue using this software</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Would you continue using or renew this software</p><p class="q-opts"><span class="q-opts-label">Options:</span> Definitely yes &middot; Probably yes &middot; Not sure &middot; Probably no &middot; Definitely no &middot; Already discontinued</p></li>
+<li><div class="q-head"><span class="q-label">What are the software&#x27;s greatest strengths</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">What the software does best</p></li>
+<li><div class="q-head"><span class="q-label">What are the software&#x27;s greatest weaknesses</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Areas for improvement</p></li>
+<li><div class="q-head"><span class="q-label">What features are missing that you need</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Features you need that the software does not have</p></li>
+<li><div class="q-head"><span class="q-label">Additional Comments</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Any other feedback</p></li>
+<li><div class="q-head"><span class="q-label">May we contact you for follow-up</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Whether we may contact you to follow up on this review</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes &middot; No</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=referral_form_templates/023_chiropractic_referral_marketing_software_evaluation_form--referral_form_templates.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/referral-form-templates.html">Referral Form Templates</a></p>
+        <h2>Related referral form templates templates</h2>
+        <ul class="list"><li><a href="/guides/014-contractor-referral-form-referral-form-templates.html">Contractor Referral Form</a> <span class="muted small">11 fields</span></li><li><a href="/guides/040-childcare-pediatric-referral-form-referral-form-templates.html">Childcare Pediatric Referral Form</a> <span class="muted small">32 fields</span></li></ul>
+        <p class="small"><a href="/categories/referral-form-templates.html">All referral form templates</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Chiropractic Referral Marketing Software Evaluation Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Chiropractic Referral Marketing Software Evaluation Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +271,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

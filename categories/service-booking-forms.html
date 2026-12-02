@@ -10,7 +10,10 @@
   <meta property="og:title" content="Service Booking Forms Templates | GIC Forms">
   <meta property="og:description" content="Browse curated service booking forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.">
   <meta property="og:url" content="https://forms.gic.mx/categories/service-booking-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Service Booking Forms Templates | GIC Forms">
+  <meta name="twitter:description" content="Browse curated service booking forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +21,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +33,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,6 +94,34 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
@@ -111,7 +145,7 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
       <span class="eyebrow">Category Landing Page</span>
@@ -125,27 +159,27 @@
     <section class="cards">
       
         <article class="card">
+          <h3>Creative Collaboration Meeting Booking Form</h3>
+          <p>Note: Some fields are marked as optional, and you only need to fill in the required information for the form to be submitted successfully.</p>
+          <p><a href="/guides/009-creative-collaboration-meeting-booking-form-service-booking-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
           <h3>Birth Doula New Client Intake</h3>
-          <p>This form is designed to collect information from new clients who are seeking doula services for their childbirth experience.</p>
+          <p>Birth Doula New Client Intake - Help Guide Purpose This form is designed to collect information from new clients who are seeking doula services for their childbirth experience. How To Complete This Form To complete this...</p>
           <p><a href="/guides/033-birth-doula-new-client-intake-service-booking-forms.html">Open guide</a></p>
         </article>
 
         <article class="card">
           <h3>Cleaning Service Online Booking and Scheduling</h3>
-          <p>The &quot;Cleaning Service Online Booking and Scheduling&quot; form is designed to collect information from customers to provide them with a personalized cleaning service. It helps the service provider understa</p>
+          <p>Note: This is not an exhaustive list, but rather a guide. Please fill out the form carefully and ask questions if unsure about any of the fields.</p>
           <p><a href="/guides/033-cleaning-service-online-bookingscheduling-service-booking-forms.html">Open guide</a></p>
         </article>
 
         <article class="card">
           <h3>Braiding Service Registration Form</h3>
-          <p>The Braiding Service Registration Form is a comprehensive form designed to gather essential information from clients interested in booking braiding services. It helps the stylist understand the client</p>
+          <p>Braiding Service Registration Form - Help Guide Purpose The Braiding Service Registration Form is a comprehensive form designed to gather essential information from clients interested in booking braiding services. It...</p>
           <p><a href="/guides/044-braiding-service-registration-form-service-booking-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Creative Collaboration Meeting Booking Form</h3>
-          <p>This form is used to book and organize creative collaboration meetings. It is intended for employees to provide information about meeting details, attendees, and other relevant data to facilitate effi</p>
-          <p><a href="/guides/009-creative-collaboration-meeting-booking-form-service-booking-forms.html">Open guide</a></p>
         </article>
 
     </section>

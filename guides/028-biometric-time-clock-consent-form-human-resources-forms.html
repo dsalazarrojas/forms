@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biometric Time Clock Consent Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Biometric Time Clock Consent Form: a free human resources forms form template with 37 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Biometric Time Clock Consent Form Template | GIC Forms</title>
+  <meta name="description" content="Free Biometric Time Clock Consent Form with 32 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <link rel="canonical" href="https://forms.gic.mx/guides/028-biometric-time-clock-consent-form-human-resources-forms.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Biometric Time Clock Consent Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Biometric Time Clock Consent Form: a free human resources forms form template with 37 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Biometric Time Clock Consent Form Template | GIC Forms">
+  <meta property="og:description" content="Free Biometric Time Clock Consent Form with 32 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <meta property="og:url" content="https://forms.gic.mx/guides/028-biometric-time-clock-consent-form-human-resources-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Biometric Time Clock Consent Form Template | GIC Forms">
+  <meta name="twitter:description" content="Free Biometric Time Clock Consent Form with 32 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Biometric Time Clock Consent Form", "item": "https://forms.gic.mx/guides/028-biometric-time-clock-consent-form-human-resources-forms.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Biometric Time Clock Consent Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Biometric Time Clock Consent Form", "description": "Free Biometric Time Clock Consent Form with 32 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.", "url": "https://forms.gic.mx/guides/028-biometric-time-clock-consent-form-human-resources-forms.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Human Resources Forms"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Biometric Time Clock Consent Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Biometric Time Clock Consent Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,106 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Human Resources Forms Guide</span>
+      <span class="eyebrow">Human Resources Forms template</span>
       <h1>Biometric Time Clock Consent Form</h1>
-      <p class="lede">Biometric Time Clock Consent Form is a reusable human resources forms template with 37 fields. Use it as a starting point when you need a structured workflow rather than building a form from scratch.</p>
+      <p class="lede">Biometric Time Clock Consent Form is a reusable human resources forms template with 37 fields.</p>
+      <p class="meta"><span class="pill">32 questions</span> <span class="pill">about 7 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>The current schema includes field types such as date, email, select one, text. Review labels, required fields, and any organization-specific wording before publishing.</p>
-        <ul class="list">
-          <li>37 fields in the current schema</li>
-          <li>Common input types: date, email, select one, text</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Human Resources Forms</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">32 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <h3 class="q-section">Employee Information</h3>
+<p class="q-hint">Enter your personal details</p>
+<ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">First Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your first name</p></li>
+<li><div class="q-head"><span class="q-label">Last Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your last name</p></li>
+<li><div class="q-head"><span class="q-label">Employee ID</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your employee identification number</p></li>
+<li><div class="q-head"><span class="q-label">Department</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your department or division</p></li>
+<li><div class="q-head"><span class="q-label">Position Title</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your job title</p></li>
+<li><div class="q-head"><span class="q-label">Hire Date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Date of hire</p></li>
+<li><div class="q-head"><span class="q-label">Work Email</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">Your company email</p></li>
+<li><div class="q-head"><span class="q-label">Work Phone</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Contact number</p></li>
+</ol>
+<h3 class="q-section">Biometric System Information</h3>
+<p class="q-hint">Learn about the biometric time clock system</p>
+<h3 class="q-section">System Description</h3>
+<p class="q-hint">Description of the biometric system</p>
+<ol class="qlist" start="9">
+<li><div class="q-head"><span class="q-label">Biometric Type Used</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">What biometric data will be collected</p><p class="q-opts"><span class="q-opts-label">Options:</span> Fingerprint &middot; Facial Recognition &middot; Hand Geometry &middot; Palm Print &middot; Iris Scan &middot; Voice Pattern</p></li>
+<li><div class="q-head"><span class="q-label">Purpose of Data Collection</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Why biometric data is collected</p><p class="q-opts"><span class="q-opts-label">Options:</span> Time and Attendance Tracking &middot; Access Control &middot; Both Time Tracking and Access &middot; Payroll Processing</p></li>
+<li><div class="q-head"><span class="q-label">Data Storage Location</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Where is your data stored</p><p class="q-opts"><span class="q-opts-label">Options:</span> On-Premises Secure Server &middot; Encrypted Cloud Storage &middot; Local Device Storage &middot; Third-Party Secure Facility</p></li>
+<li><div class="q-head"><span class="q-label">Data Retention Period</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How long is data kept</p><p class="q-opts"><span class="q-opts-label">Options:</span> Duration of Employment Plus 3 Years &middot; Duration of Employment Plus 5 Years &middot; Indefinitely Until Requested Deletion &middot; As Required by Law</p></li>
+</ol>
+<h3 class="q-section">Consent Declaration</h3>
+<p class="q-hint">Provide your consent</p>
+<ol class="qlist" start="13">
+<li><div class="q-head"><span class="q-label">Voluntary Consent</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Is your consent voluntary</p><p class="q-opts"><span class="q-opts-label">Options:</span> I voluntarily consent to biometric data collection &middot; I understand consent is a condition of employment &middot; I have alternative options available</p></li>
+<li><div class="q-head"><span class="q-label">Data Usage Consent</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How your data may be used</p><p class="q-opts"><span class="q-opts-label">Options:</span> I consent to use of biometric data for time tracking only &middot; I consent to use for time tracking and access control &middot; I limit consent to time tracking only</p></li>
+<li><div class="q-head"><span class="q-label">Data Sharing Consent</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Can your data be shared</p><p class="q-opts"><span class="q-opts-label">Options:</span> I do not consent to sharing with third parties &middot; I consent to sharing with authorized vendors only &middot; I consent as required by law</p></li>
+<li><div class="q-head"><span class="q-label">Privacy Rights Understanding</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Understand your privacy rights</p><p class="q-opts"><span class="q-opts-label">Options:</span> I understand my privacy rights regarding biometric data &middot; I understand I can request data deletion upon termination</p></li>
+<li><div class="q-head"><span class="q-label">Data Security Understanding</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Understand security measures</p><p class="q-opts"><span class="q-opts-label">Options:</span> I understand data is encrypted and secured &middot; I understand security protocols in place</p></li>
+<li><div class="q-head"><span class="q-label">Withdrawal Rights</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Understand your right to withdraw</p><p class="q-opts"><span class="q-opts-label">Options:</span> I understand I can withdraw consent with written notice &middot; I understand withdrawal may affect employment options</p></li>
+<li><div class="q-head"><span class="q-label">Alternative Methods</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Are alternatives available</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Traditional Time Card Available &middot; Yes - PIN Entry Available &middot; Yes - Mobile App Available &middot; No - Biometric Required for Position</p></li>
+<li><div class="q-head"><span class="q-label">Alternative Method Selected</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">If declining biometric</p><p class="q-opts"><span class="q-opts-label">Options:</span> Not Applicable - Consenting to Biometric &middot; Traditional Time Card &middot; PIN Entry System &middot; Mobile Application &middot; Supervisor Verification</p></li>
+</ol>
+<h3 class="q-section">Employee Acknowledgments</h3>
+<p class="q-hint">Acknowledge understanding</p>
+<ol class="qlist" start="21">
+<li><div class="q-head"><span class="q-label">Accuracy Acknowledgment</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Confirm information accuracy</p><p class="q-opts"><span class="q-opts-label">Options:</span> I have read and understood this consent form &middot; I have had opportunity to ask questions</p></li>
+<li><div class="q-head"><span class="q-label">Questions Addressed</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Were your questions answered</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - All Questions Answered &middot; No Questions &middot; Some Questions Remain</p></li>
+<li><div class="q-head"><span class="q-label">Remaining Questions</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">List any unanswered questions</p></li>
+<li><div class="q-head"><span class="q-label">Employee Signature</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Sign to confirm consent</p><p class="q-opts"><span class="q-opts-label">Options:</span> I provide my consent electronically &middot; I agree to the terms stated above</p></li>
+<li><div class="q-head"><span class="q-label">Date of Consent</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Date you are signing</p></li>
+<li><div class="q-head"><span class="q-label">Witness Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">HR representative or witness</p></li>
+<li><div class="q-head"><span class="q-label">Witness Signature</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Witness confirmation</p><p class="q-opts"><span class="q-opts-label">Options:</span> Witnessed &middot; Not Required</p></li>
+<li><div class="q-head"><span class="q-label">Witness Date</span> <span class="q-type">Date</span> <span class="opt">Optional</span></div><p class="q-hint">Date of witnessing</p></li>
+<li><div class="q-head"><span class="q-label">Employer Acknowledgment</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Employer confirms receipt</p><p class="q-opts"><span class="q-opts-label">Options:</span> Received and Accepted &middot; Pending Review</p></li>
+<li><div class="q-head"><span class="q-label">HR Contact Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">HR representative for questions</p></li>
+<li><div class="q-head"><span class="q-label">HR Contact Email</span> <span class="q-type">Email address</span> <span class="opt">Optional</span></div><p class="q-hint">Email for questions</p></li>
+<li><div class="q-head"><span class="q-label">HR Contact Phone</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Phone for questions</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=human_resources_forms/028_biometric_time_clock_consent_form--human_resources_forms.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/human-resources-forms.html">Human Resources Forms</a></p>
+        <h2>Related human resources forms templates</h2>
+        <ul class="list"><li><a href="/guides/044-childcare-provider-background-check-human-resources-forms.html">Childcare Provider Background Check</a> <span class="muted small">36 fields</span></li><li><a href="/guides/033-company-credit-card-issuance-form-human-resources-forms.html">Company Credit Card Issuance Form</a> <span class="muted small">39 fields</span></li><li><a href="/guides/016-dtr-datc-human-resources-forms.html">Dtr Datc</a> <span class="muted small">40 fields</span></li><li><a href="/guides/016-recruiting-intake-form-human-resources-forms.html">Recruiting Intake Form</a> <span class="muted small">15 fields</span></li></ul>
+        <p class="small"><a href="/categories/human-resources-forms.html">All human resources forms</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Biometric Time Clock Consent Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Biometric Time Clock Consent Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +264,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

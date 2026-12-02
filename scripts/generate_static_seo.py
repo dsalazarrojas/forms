@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import argparse
 import html
 import json
+import math
+import os
 import re
+import sys
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover - PyYAML is required for question lists
+    yaml = None
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +25,32 @@ GUIDES_DIR = ROOT / "guides"
 CATEGORIES_DIR = ROOT / "categories"
 SITE_URL = "https://forms.gic.mx"
 TODAY = date.today().isoformat()
+
+# Same shape as index.html's policy, plus the GA4 collection hosts that gtag.js uses.
+GUIDE_CSP = (
+    "default-src 'self'; "
+    "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; "
+    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+    "font-src 'self' https://fonts.gstatic.com; "
+    "img-src 'self' data: https:; "
+    "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com "
+    "https://*.analytics.google.com https://www.googletagmanager.com; "
+    "frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+)
+
+# Tiny click tracker: reads data-cta on guide links and calls window.gicTrack (a no-op without consent).
+GUIDE_TRACK_SCRIPT = """
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>"""
 
 MAX_GUIDES = 400
 MAX_PER_CATEGORY = 8
@@ -58,7 +93,9 @@ def strip_markdown(text: str) -> str:
     text = re.sub(r"`{1,3}([^`]*)`{1,3}", r"\1", text)
     text = re.sub(r"!\[[^\]]*\]\([^)]+\)", " ", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
-    text = re.sub(r"^\s{0,3}#{1,6}\s*", "", text, flags=re.M)
+    # Keep paragraph boundaries around headings. ``\s`` also matches newlines,
+    # which previously merged text such as "Purpose" into the next section.
+    text = re.sub(r"^[ \t]{0,3}#{1,6}[ \t]*", "", text, flags=re.M)
     text = re.sub(r"^\s*[-*+]\s+", "", text, flags=re.M)
     text = re.sub(r"^\s*\d+\.\s+", "", text, flags=re.M)
     text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
@@ -151,13 +188,424 @@ def build_default_paragraphs(title: str, category_label: str, qcount: int, quest
     ]
 
 
-def meta_description(form: dict, category_label: str) -> str:
+ANALYTICS_ID = "G-KE41D4D58D"
+
+TYPE_LABELS = {
+    "text": "Short text",
+    "integer": "Whole number",
+    "decimal": "Decimal number",
+    "number": "Number",
+    "email": "Email address",
+    "date": "Date",
+    "time": "Time",
+    "datetime": "Date and time",
+    "select_one": "Pick one",
+    "select_multiple": "Pick several",
+    "rating": "Rating",
+    "note": "Note",
+    "file": "File upload",
+    "image": "Photo",
+    "audio": "Audio recording",
+    "video": "Video",
+    "signature": "Signature",
+    "geopoint": "GPS location",
+    "geoshape": "Map area (GPS shape)",
+    "geotrace": "GPS trace (line)",
+    "trigger": "Acknowledgement",
+    "payment": "Payment",
+    "checkbox": "Checkbox",
+}
+
+# Rough seconds a person needs per answer, by question type.
+TYPE_SECONDS = {
+    "text": 25, "integer": 12, "decimal": 12, "number": 12, "email": 15,
+    "date": 10, "time": 10, "datetime": 15, "select_one": 8, "select_multiple": 15,
+    "rating": 6, "note": 0, "file": 30, "image": 30, "audio": 30, "video": 45,
+    "signature": 20, "geopoint": 15, "geoshape": 40, "geotrace": 40, "trigger": 3,
+    "payment": 40, "checkbox": 5,
+}
+
+OPTIONS_COLLAPSE_AT = 8
+GENERIC_LABEL_TOKENS = {
+    "name", "email", "phone", "telephone", "mobile", "address", "date", "time", "signature",
+    "comment", "comments", "notes", "note", "title", "department", "consent", "id", "city",
+    "state", "zip", "country", "first", "last", "age", "gender", "other", "report", "description",
+    "details", "summary", "reference", "number",
+}
+QUESTION_STARTERS = ("is ", "are ", "do ", "does ", "have ", "has ", "was ", "were ", "did ", "please ",
+                     "reporter", "contact", "your ", "date of", "time of", "describe", "list ", "additional")
+
+
+def type_label(qtype: str) -> str:
+    qtype = str(qtype or "text").strip().lower()
+    return TYPE_LABELS.get(qtype, qtype.replace("_", " ").capitalize() or "Short text")
+
+
+def _option_text(option) -> str:
+    if isinstance(option, dict):
+        for key in ("label", "name", "value", "text"):
+            if option.get(key) not in (None, ""):
+                return str(option[key]).strip()
+        return ""
+    return str(option).strip() if option is not None else ""
+
+
+def _is_required(value) -> bool:
+    if isinstance(value, str):
+        return value.strip().lower() in {"true", "yes", "1"}
+    return bool(value)
+
+
+def _normalize_questions(raw) -> list[dict] | None:
+    if not isinstance(raw, list):
+        return None
+    items: list[dict] = []
+    for entry in raw:
+        if not isinstance(entry, dict):
+            continue
+        label = re.sub(r"\s+", " ", str(entry.get("label") or entry.get("text") or entry.get("name") or "")).strip()
+        if not label:
+            continue
+        qtype = str(entry.get("type") or "text").strip().lower()
+        hint = re.sub(r"\s+", " ", str(entry.get("hint") or entry.get("help") or "")).strip()
+        options = [o for o in (_option_text(o) for o in (entry.get("options") or entry.get("choices") or [])) if o]
+        items.append({
+            "label": label,
+            "type": qtype,
+            "hint": hint,
+            "options": options,
+            "required": _is_required(entry.get("required")),
+        })
+    return items
+
+
+def parse_questions(yaml_text: str) -> list[dict] | None:
+    """Return the ordered question list, or None when the YAML cannot be parsed
+    or does not match either known template shape."""
+    if yaml is None:
+        return None
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    try:
+        data = yaml.load(yaml_text, Loader=loader)
+    except Exception:
+        return None
+    raw = None
+    if isinstance(data, dict):
+        schema = data.get("inputSchema")
+        if isinstance(schema, dict) and isinstance(schema.get("properties"), dict):
+            raw = schema["properties"].get("pages")
+        if raw is None:
+            raw = data.get("questions")
+    elif isinstance(data, list):
+        raw = data
+    items = _normalize_questions(raw)
+    return items or None
+
+
+def load_questions(form_path: str) -> list[dict] | None:
+    path = ROOT / form_path
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError as exc:
+        print(f"[seo] cannot read {form_path}: {exc}", file=sys.stderr)
+        return None
+    items = parse_questions(text)
+    if items is None:
+        print(f"[seo] question list skipped (unparseable or unknown shape): {form_path}", file=sys.stderr)
+    return items
+
+
+def answerable(items: list[dict]) -> list[dict]:
+    return [q for q in items if q["type"] != "note"]
+
+
+def estimate_time(items: list[dict]) -> str:
+    seconds = sum(TYPE_SECONDS.get(q["type"], 15) for q in items)
+    if seconds < 60:
+        return "under a minute"
+    minutes = max(1, int(round(seconds / 60)))
+    return f"about {minutes} minute" + ("" if minutes == 1 else "s")
+
+
+def _short_label(label: str) -> str:
+    label = re.sub(r"\([^)]*\)", "", label)
+    label = re.sub(r"[?:]+$", "", label).strip()
+    words = []
+    for word in label.split():
+        words.append(word if any(c.isupper() for c in word[1:]) else word.lower())
+    return " ".join(words)
+
+
+def topic_labels(items: list[dict], limit: int = 8) -> list[str]:
+    """Distinctive field names for descriptions: skip generic contact/date fields."""
+    candidates = []
+    for q in answerable(items):
+        raw = re.sub(r"\([^)]*\)", "", q["label"]).strip()
+        if not raw or len(raw) > 30 or raw.lower().startswith(QUESTION_STARTERS):
+            continue
+        tokens = re.findall(r"[a-z]+", raw.lower())
+        if len(tokens) <= 3 and any(t in GENERIC_LABEL_TOKENS for t in tokens):
+            continue
+        short = _short_label(raw)
+        if short and short not in candidates:
+            candidates.append(short)
+    if len(candidates) <= limit:
+        return candidates
+    step = len(candidates) / limit
+    return [candidates[int(i * step)] for i in range(limit)]
+
+
+def build_title(name: str) -> str:
+    for template in (
+        "Free {n} Template | Edit & Publish Online",
+        "Free {n} Template | Edit & Publish",
+        "Free {n} Template | GIC Forms",
+        "Free {n} Template",
+        "{n} Template",
+    ):
+        candidate = template.format(n=name)
+        if len(candidate) <= 60:
+            return candidate
+    return f"Free {name} Template"
+
+
+def build_description(name: str, count: int, labels: list[str], has_xlsx: bool) -> str:
+    limit = 155
+    if count:
+        head = f"Free {name} with {count} questions"
+    else:
+        head = f"Free {name} template"
+    tails = [
+        "Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use." if has_xlsx
+        else "Publish a shareable link or deploy to Cloudflare.",
+        "Share online, deploy to Cloudflare, or use offline." if has_xlsx else "Publish online or deploy to Cloudflare.",
+        "Publish online or use offline." if has_xlsx else "Publish online free.",
+    ]
+    best = None
+    for tail in tails:
+        chosen: list[str] = []
+        for label in labels:
+            trial = ": " + ", ".join(chosen + [label]) + "."
+            if len(head + trial + " " + tail) <= limit:
+                chosen.append(label)
+            else:
+                break
+        text = head + (": " + ", ".join(chosen) + "." if chosen else ".") + " " + tail
+        if len(text) <= limit and (len(chosen) >= 3 or not labels):
+            return text
+        if len(text) <= limit and best is None:
+            best = text
+    if best:
+        return best
+    return (head + ". " + tails[-1])[:limit].rstrip()
+
+
+def meta_description(form: dict, category_label: str, items: list[dict] | None = None, has_xlsx: bool = True) -> str:
     title = clean_title(form.get("title", "Untitled Form"))
+    if items:
+        return build_description(title, len(answerable(items)), topic_labels(items), has_xlsx)
     qcount = int(form.get("questionCount") or 0)
+    return build_description(title, qcount, [], has_xlsx)
+
+
+def build_intro(title: str, paragraphs: list[str], category_label: str, items: list[dict] | None, count: int) -> str:
+    """One task-focused sentence: prefer the hand-written purpose line from the help guide."""
+    if paragraphs:
+        first = re.sub(r"^(Purpose|Overview|About)\s+(?=[A-Z])", "", paragraphs[0]).strip()
+        sentence = re.split(r"(?<=[.!?])\s+", first)[0].strip()
+        if 40 <= len(sentence) <= 240 and not looks_overly_programmatic(sentence):
+            return sentence if sentence[-1] in ".!?" else sentence + "."
+    labels = topic_labels(items or [], 4)
+    covers = f" covering {', '.join(labels)}" if len(labels) >= 2 else ""
     return (
-        f"{title}: a free {category_label.lower()} form template with {qcount} fields, "
-        "completion guidance, downloads, and a live preview."
+        f"Use this {category_label.lower()} template when you need a ready-made form{covers} "
+        "instead of building one from scratch."
     )
+
+
+def related_forms(form: dict, siblings: list[dict], limit: int = 5) -> list[dict]:
+    ordered = sorted(siblings, key=lambda f: clean_title(f["title"]).lower())
+    ids = [f["id"] for f in ordered]
+    if form["id"] not in ids:
+        return ordered[:limit]
+    start = ids.index(form["id"])
+    rotated = ordered[start + 1:] + ordered[:start]
+    return rotated[:limit]
+
+
+def render_option_list(options: list[str]) -> str:
+    if not options:
+        return ""
+    if len(options) > OPTIONS_COLLAPSE_AT:
+        items = "".join(f"<li>{html.escape(o)}</li>" for o in options)
+        return (
+            f'<details class="opts"><summary>{len(options)} options</summary>'
+            f'<ul class="opt-list">{items}</ul></details>'
+        )
+    return '<p class="q-opts"><span class="q-opts-label">Options:</span> ' + " &middot; ".join(html.escape(o) for o in options) + "</p>"
+
+
+def render_question_list(items: list[dict]) -> str:
+    parts: list[str] = []
+    open_list = False
+    number = 0
+    for q in items:
+        if q["type"] == "note":
+            if open_list:
+                parts.append("</ol>")
+                open_list = False
+            parts.append(f'<h3 class="q-section">{html.escape(q["label"])}</h3>')
+            if q["hint"]:
+                parts.append(f'<p class="q-hint">{html.escape(q["hint"])}</p>')
+            continue
+        if not open_list:
+            parts.append(f'<ol class="qlist" start="{number + 1}">')
+            open_list = True
+        number += 1
+        required = '<span class="req">Required</span>' if q["required"] else '<span class="opt">Optional</span>'
+        hint = f'<p class="q-hint">{html.escape(q["hint"])}</p>' if q["hint"] else ""
+        parts.append(
+            f'<li><div class="q-head"><span class="q-label">{html.escape(q["label"])}</span> '
+            f'<span class="q-type">{html.escape(type_label(q["type"]))}</span> {required}</div>'
+            f'{hint}{render_option_list(q["options"])}</li>'
+        )
+    if open_list:
+        parts.append("</ol>")
+    return "\n".join(parts)
+
+
+def build_faq(title: str, has_xlsx: bool) -> list[tuple[str, str]]:
+    offline = (
+        "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data "
+        "offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. "
+        "The shareable link and Cloudflare options need an internet connection."
+        if has_xlsx else
+        "The shareable link and Cloudflare options need an internet connection. No XLSForm file is listed for "
+        "this template yet; open it in the editor to export it to KoboToolbox or ONA for offline collection."
+    )
+    return [
+        (
+            f"Is the {title} template free?",
+            "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. "
+            "Templates are licensed CC BY 4.0, so you can adapt them for your own use.",
+        ),
+        (f"Can I use the {title} offline?", offline),
+        (
+            "Where are the responses stored?",
+            "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner "
+            "views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database "
+            "in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, "
+            "Google Forms or Formbricks, responses are stored by that platform.",
+        ),
+    ]
+
+
+def build_guide_body(form: dict, title: str, category_label: str, category_link: str, intro: str,
+                     items: list[dict] | None, count: int, has_xlsx: bool, xlsx_path: str,
+                     related: list[dict], when_text: str, faq: list[tuple[str, str]]) -> str:
+    form_path = form["filePath"]
+    base = f"/preview.html?form={quote(form_path)}"
+    href_use = html.escape(f"{base}&open=publish&src=guide")
+    href_preview = html.escape(f"{base}&src=guide")
+    href_cf = html.escape(f"{base}&open=cloudflare&src=guide")
+    href_export = html.escape(f"{base}&open=export&src=guide")
+    raw = "https://raw.githubusercontent.com/dsalazarrojas/forms/main/"
+    href_yaml = html.escape(raw + form_path)
+    xlsx_link = (
+        f'<a data-cta="download_xlsform" href="{html.escape(raw + xlsx_path)}">Download XLSForm</a> '
+        '<span class="muted">(offline: KoboCollect, ODK Collect)</span>'
+        if has_xlsx else ""
+    )
+    if items:
+        meta = f'<span class="pill">{count} questions</span> <span class="pill">{html.escape(estimate_time(items))} to complete</span> <span class="pill">Free</span>'
+    else:
+        meta = (f'<span class="pill">{count} questions</span> ' if count else "") + '<span class="pill">Free</span>'
+
+    other = [
+        f'<a data-cta="cloudflare" href="{href_cf}">Deploy to your own Cloudflare (free)</a>',
+        f'<a data-cta="export" href="{href_export}">Export to Tally, Google Forms or Formbricks</a>',
+    ]
+    if xlsx_link:
+        other.append(xlsx_link)
+    other.append(f'<a data-cta="download_yaml" href="{href_yaml}">Download YAML</a>')
+    other_html = "".join(f"<li>{o}</li>" for o in other)
+
+    if items:
+        qsection = f"""
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">{count} questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      {render_question_list(items)}
+    </section>"""
+    else:
+        qsection = ""
+
+    steps = f"""
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      {"<p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>" if has_xlsx else ""}
+    </section>"""
+
+    related_html = ""
+    if related:
+        links = "".join(
+            f'<li><a href="{html.escape(r["guideUrl"])}">{html.escape(clean_title(r["title"]))}</a>'
+            f' <span class="muted small">{int(r.get("questionCount") or 0)} fields</span></li>'
+            for r in related
+        )
+        related_html = f"""
+      <article class="card">
+        <h2>Related {html.escape(category_label.lower())} templates</h2>
+        <ul class="list">{links}</ul>
+        <p class="small"><a href="{category_link}">All {html.escape(category_label.lower())}</a></p>
+      </article>"""
+
+    when_html = f"\n      <p>{html.escape(when_text)}</p>" if when_text else ""
+    checklist = f"""
+      <article class="card">
+        <h2>Before you publish</h2>{when_html}
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
+      </article>"""
+
+    faq_html = "".join(
+        f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in faq
+    )
+    return f"""
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">{html.escape(category_label)} template</span>
+      <h1>{html.escape(title)}</h1>
+      <p class="lede">{html.escape(intro)}</p>
+      <p class="meta">{meta}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" data-cta="use_free" href="{href_use}">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="{href_preview}">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list">{other_html}</ul>
+      </div>
+    </section>{qsection}{steps}
+    <section class="section grid grid-2">{checklist}{related_html}
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      {faq_html}
+    </section>
+  </main>
+"""
 
 
 def category_intro(category_label: str, count: int) -> str:
@@ -179,16 +627,23 @@ def breadcrumb_ld(items: list[tuple[str, str]]) -> str:
     return json.dumps(payload, ensure_ascii=True)
 
 
-def page_shell(*, title: str, description: str, canonical_path: str, body: str, json_ld: list[str]) -> str:
+def page_shell(*, title: str, description: str, canonical_path: str, body: str, json_ld: list[str],
+               analytics: bool = False, body_end: str = "", body_attrs: str = "") -> str:
     canonical_url = f"{SITE_URL}{canonical_path}"
     scripts = "\n".join(
         f'  <script type="application/ld+json">{payload}</script>' for payload in json_ld
     )
+    analytics_head = ""
+    if analytics:
+        analytics_head = f"""
+  <meta http-equiv="Content-Security-Policy" content="{html.escape(GUIDE_CSP)}">
+  <script>window.GIC_ANALYTICS_ID='{ANALYTICS_ID}';</script>
+  <script src="/docs/assets/consent.js"></script>"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">{analytics_head}
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
   <link rel="canonical" href="{html.escape(canonical_url)}">
@@ -196,7 +651,10 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{html.escape(canonical_url)}">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{html.escape(title)}">
+  <meta name="twitter:description" content="{html.escape(description)}">
   <style>
     :root {{
       --bg: #f8fafc;
@@ -284,6 +742,27 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
       border: 1px solid var(--line); font-weight: 700;
     }}
     .pager .current {{ background: var(--brand); color: #fff; border-color: var(--brand); }}
+    .meta {{ display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }}
+    .other-ways {{ margin-top: 1.25rem; }}
+    .other-ways p {{ margin: 0 0 .35rem; }}
+    .other-list {{ display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }}
+    .qlist {{ margin: 0 0 1rem; padding-left: 1.6rem; }}
+    .qlist > li {{ padding: .55rem 0; border-top: 1px solid var(--line); }}
+    .qlist > li:first-child {{ border-top: 0; }}
+    .q-head {{ display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }}
+    .q-label {{ font-weight: 700; color: var(--text); }}
+    .q-type {{ font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }}
+    .req {{ font-size: .78rem; font-weight: 700; color: var(--brand); }}
+    .opt {{ font-size: .78rem; color: #94a3b8; }}
+    .q-hint {{ margin: .15rem 0 0; font-size: .9rem; color: #64748b; }}
+    .q-opts {{ margin: .25rem 0 0; font-size: .9rem; }}
+    .q-opts-label {{ font-weight: 600; }}
+    .opts {{ margin-top: .25rem; font-size: .9rem; }}
+    .opts summary {{ cursor: pointer; color: var(--brand); font-weight: 600; }}
+    .opt-list {{ columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }}
+    .q-section {{ margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }}
+    .steps {{ padding-left: 1.3rem; }}
+    .steps li {{ margin-bottom: .35rem; }}
     @media (max-width: 720px) {{
       .topbar-inner {{ align-items: flex-start; padding: .8rem 0; flex-direction: column; }}
       .hero {{ padding-top: 2.5rem; }}
@@ -291,7 +770,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
   </style>
 {scripts}
 </head>
-<body>
+<body{body_attrs}>
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="{SITE_URL}/">
@@ -307,7 +786,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
       </nav>
     </div>
   </header>
-  {body}
+{body}
   <footer>
     <div class="wrap small">
       <p>GIC Forms publishes YAML form templates, guides, and deployment resources for data collection workflows. Forms are licensed under CC BY 4.0 and code is licensed under MIT.</p>
@@ -318,13 +797,25 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
         <a href="https://github.com/dsalazarrojas/forms">GitHub</a>
       </p>
     </div>
-  </footer>
+  </footer>{body_end}
 </body>
 </html>
 """
 
 
 def select_guides(forms: list[dict]) -> list[dict]:
+    # Once URLs have been submitted, the sitemap is the canonical guide set.
+    # Rebuild content and indexes around those exact pages rather than letting
+    # later quality-score changes silently replace indexed URLs.
+    sitemap_path = ROOT / "sitemap.xml"
+    if sitemap_path.exists():
+        sitemap = sitemap_path.read_text(encoding="utf-8")
+        submitted_slugs = re.findall(r"<loc>https://forms\.gic\.mx/guides/([^/<]+)\.html</loc>", sitemap)
+        forms_by_slug = {slugify(form.get("id", "")): form for form in forms}
+        submitted = [forms_by_slug[slug] for slug in submitted_slugs if slug in forms_by_slug]
+        if submitted:
+            return submitted
+
     selected = []
     per_category: Counter[str] = Counter()
 
@@ -364,150 +855,110 @@ def write_page(path: Path, html_text: str) -> None:
     path.write_text(html_text, encoding="utf-8")
 
 
-def build_guides(forms: list[dict]) -> tuple[list[dict], dict[str, list[dict]]]:
+def render_guide_page(form: dict, items: list[dict] | None, paragraphs: list[str], category_label: str,
+                      category_link: str, related: list[dict], has_xlsx: bool) -> tuple[str, str, str]:
+    """Return (title_tag, meta_description, page_html) for one guide."""
+    title = clean_title(form["title"])
+    form_path = form["filePath"]
+    xlsx_path = form.get("xlsxPath") or ""
+    count = len(answerable(items)) if items else int(form.get("questionCount") or 0)
+    page_title = build_title(title)
+    description = meta_description(form, category_label, items, has_xlsx)
+    intro = build_intro(title, paragraphs, category_label, items, count)
+    when_text = ""
+    if len(paragraphs) > 2:
+        candidate = paragraphs[2]
+        if candidate.startswith(("Use ", "When ")) and not looks_overly_programmatic(candidate):
+            when_text = candidate
+    faq = build_faq(title, has_xlsx)
+    body = build_guide_body(form, title, category_label, category_link, intro, items, count, has_xlsx,
+                            xlsx_path, related, when_text, faq)
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq
+        ],
+    }
+    work_ld = {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": title,
+        "description": description,
+        "url": SITE_URL + form["guideUrl"],
+        "inLanguage": form.get("language") or "en",
+        "isAccessibleForFree": True,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "genre": category_label,
+    }
+    page = page_shell(
+        title=page_title,
+        description=description,
+        canonical_path=form["guideUrl"],
+        body=body,
+        json_ld=[
+            breadcrumb_ld(
+                [
+                    ("Home", SITE_URL + "/"),
+                    ("Guides", SITE_URL + "/guides/"),
+                    (title, SITE_URL + form["guideUrl"]),
+                ]
+            ),
+            json.dumps(work_ld, ensure_ascii=True),
+            json.dumps(faq_ld, ensure_ascii=True),
+        ],
+        analytics=True,
+        body_end=GUIDE_TRACK_SCRIPT,
+        body_attrs=f' data-form-path="{html.escape(form_path)}"',
+    )
+    return page_title, description, page
+
+
+def build_guides(forms: list[dict], write_guides: bool = True) -> tuple[list[dict], dict[str, list[dict]]]:
     selected = select_guides(forms)
     by_category: dict[str, list[dict]] = defaultdict(list)
     category_counts: Counter[str] = Counter(form.get("category") or "other_forms" for form in selected)
 
+    for form in selected:
+        slug = slugify(form["id"])
+        form["guideSlug"] = slug
+        form["guideUrl"] = f"/guides/{slug}.html"
+        by_category[form["category"]].append(form)
+
+    stats = {"question_lists": 0, "question_list_skipped": 0}
     for form in selected:
         title = clean_title(form["title"])
         category = form["category"]
         category_label = humanize_category(category)
         form_path = form["filePath"]
         xlsx_path = form.get("xlsxPath") or ""
+        has_xlsx = bool(xlsx_path) and (ROOT / xlsx_path).exists()
         help_path = ROOT / form_path.replace(".yaml", ".help.md").replace(".yml", ".help.md")
         paragraphs = extract_paragraphs(help_path, form.get("helpSnippet", ""))
         types = [str(t).replace("_", " ") for t in form.get("questionTypes", [])[:5]]
         question_types = ", ".join(types) if types else "text"
-        qcount = int(form.get("questionCount") or 0)
-        lang = (form.get("language") or "en").upper()
-        default_paragraphs = build_default_paragraphs(title, category_label, qcount, question_types)
-        if not paragraphs:
-            paragraphs = default_paragraphs
-        else:
-            normalized = []
-            for i in range(3):
-                paragraph = paragraphs[i] if i < len(paragraphs) else ""
-                if not paragraph or looks_overly_programmatic(paragraph):
-                    paragraph = default_paragraphs[i]
-                normalized.append(paragraph)
-            paragraphs = normalized
-        slug = slugify(form["id"])
-        form["guideSlug"] = slug
-        form["guideUrl"] = f"/guides/{slug}.html"
-        by_category[category].append(form)
+        default_paragraphs = build_default_paragraphs(title, category_label, int(form.get("questionCount") or 0), question_types)
+        normalized = []
+        for i in range(3):
+            paragraph = paragraphs[i] if i < len(paragraphs) else ""
+            if not paragraph or looks_overly_programmatic(paragraph):
+                paragraph = default_paragraphs[i]
+            normalized.append(paragraph)
+        paragraphs = normalized if paragraphs else default_paragraphs
         category_link = (
             f"/categories/{slugify(category)}.html"
             if category_counts[category] >= MIN_CATEGORY_GUIDES
             else "/categories/"
         )
+        items = load_questions(form_path)
+        stats["question_lists" if items else "question_list_skipped"] += 1
+        related = related_forms(form, by_category[category])
+        _, _, page = render_guide_page(form, items, paragraphs, category_label, category_link, related, has_xlsx)
+        if write_guides:
+            write_page(GUIDES_DIR / f"{form['guideSlug']}.html", page)
 
-        body = f"""
-  <main class="wrap">
-    <section class="hero">
-      <span class="eyebrow">{html.escape(category_label)} Guide</span>
-      <h1>{html.escape(title)}</h1>
-      <p class="lede">{html.escape(paragraphs[0])}</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form={quote(form_path)}">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/{html.escape(form_path)}">Download YAML</a>
-        {f'<a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/{html.escape(xlsx_path)}">Download XLSForm</a>' if xlsx_path else ''}
-      </div>
-    </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>{html.escape(paragraphs[1] if len(paragraphs) > 1 else paragraphs[0])}</p>
-        <ul class="list">
-          <li>{qcount} fields in the current schema</li>
-          <li>Common input types: {html.escape(question_types)}</li>
-          <li>Language metadata: {html.escape(lang)}</li>
-          <li>Category: {html.escape(category_label)}</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
-    </section>
-    <section class="section grid grid-2">
-      <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>{html.escape(paragraphs[2] if len(paragraphs) > 2 else paragraphs[-1])}</p>
-      </article>
-      <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> {html.escape(form_path)}</p>
-        <p><span class="pill">Preview</span> /preview.html?form={html.escape(form_path)}</p>
-        <p><span class="pill">Category</span> <a href="{category_link}">{html.escape(category_label)}</a></p>
-      </article>
-    </section>
-  </main>
-"""
-
-        faq = {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": f"Can I adapt the {title} template?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": (
-                            "Yes. Review every question, label, and help note before publishing. "
-                            "Most teams should customize branding, contact details, and required fields."
-                        ),
-                    },
-                },
-                {
-                    "@type": "Question",
-                    "name": "Which formats are available?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": (
-                            "This guide links to the YAML source and, when available, the XLSForm file. "
-                            "You can also open the live preview to test the template before download."
-                        ),
-                    },
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is this the final version I should deploy?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": (
-                            "Treat it as a starting point. Validate wording, compliance requirements, "
-                            "option lists, and field logic for your actual workflow."
-                        ),
-                    },
-                },
-            ],
-        }
-
-        page = page_shell(
-            title=f"{title} Template Guide | GIC Forms",
-            description=meta_description(form, category_label),
-            canonical_path=form["guideUrl"],
-            body=body,
-            json_ld=[
-                breadcrumb_ld(
-                    [
-                        ("Home", SITE_URL + "/"),
-                        ("Guides", SITE_URL + "/guides/"),
-                        (title, SITE_URL + form["guideUrl"]),
-                    ]
-                ),
-                json.dumps(faq, ensure_ascii=True),
-            ],
-        )
-        write_page(GUIDES_DIR / f"{slug}.html", page)
-
+    build_guides.stats = stats  # type: ignore[attr-defined]
     return selected, by_category
 
 
@@ -696,18 +1147,27 @@ def build_sitemap(selected: list[dict], category_pages: list[tuple[str, str]]) -
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate static form guides, indexes, categories, and sitemap.")
+    parser.add_argument("--no-sitemap", action="store_true", help="Leave the submitted sitemap files byte-for-byte unchanged.")
+    parser.add_argument("--indexes-only", action="store_true", help="Refresh guide/category indexes without rewriting individual guide pages.")
+    args = parser.parse_args()
     data = json.loads(DOCS_INDEX.read_text(encoding="utf-8"))
     forms = data["forms"]
-    selected, by_category = build_guides(forms)
+    selected, by_category = build_guides(forms, write_guides=not args.indexes_only)
     build_guide_index(selected)
     category_pages = build_categories(by_category)
-    build_sitemap(selected, category_pages)
+    if not args.no_sitemap:
+        build_sitemap(selected, category_pages)
     print(
         json.dumps(
             {
                 "guides": len(selected),
                 "categories": len(category_pages),
-                "sitemap_urls": len(selected) + len(category_pages) + 10,
+                "guide_pages_written": 0 if args.indexes_only else len(selected),
+                "question_lists_rendered": getattr(build_guides, "stats", {}).get("question_lists"),
+                "question_lists_skipped_unparseable": getattr(build_guides, "stats", {}).get("question_list_skipped"),
+                "sitemap": "unchanged" if args.no_sitemap else "rebuilt",
+                "sitemap_urls": None if args.no_sitemap else len(selected) + len(category_pages) + 10,
             },
             ensure_ascii=True,
         )

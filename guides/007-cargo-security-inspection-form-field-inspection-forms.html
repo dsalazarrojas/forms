@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cargo Security Inspection Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Cargo Security Inspection Form: a free field inspection forms form template with 36 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Cargo Security Inspection Form Template | GIC Forms</title>
+  <meta name="description" content="Free Cargo Security Inspection Form with 16 questions: facility or checkpoint, vehicle or container ID, seal condition. Publish online or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/007-cargo-security-inspection-form-field-inspection-forms.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Cargo Security Inspection Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Cargo Security Inspection Form: a free field inspection forms form template with 36 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Cargo Security Inspection Form Template | GIC Forms">
+  <meta property="og:description" content="Free Cargo Security Inspection Form with 16 questions: facility or checkpoint, vehicle or container ID, seal condition. Publish online or use offline.">
   <meta property="og:url" content="https://forms.gic.mx/guides/007-cargo-security-inspection-form-field-inspection-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Cargo Security Inspection Form Template | GIC Forms">
+  <meta name="twitter:description" content="Free Cargo Security Inspection Form with 16 questions: facility or checkpoint, vehicle or container ID, seal condition. Publish online or use offline.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Cargo Security Inspection Form", "item": "https://forms.gic.mx/guides/007-cargo-security-inspection-form-field-inspection-forms.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Cargo Security Inspection Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Cargo Security Inspection Form", "description": "Free Cargo Security Inspection Form with 16 questions: facility or checkpoint, vehicle or container ID, seal condition. Publish online or use offline.", "url": "https://forms.gic.mx/guides/007-cargo-security-inspection-form-field-inspection-forms.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Field Inspection Forms"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Cargo Security Inspection Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Cargo Security Inspection Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,75 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Field Inspection Forms Guide</span>
+      <span class="eyebrow">Field Inspection Forms template</span>
       <h1>Cargo Security Inspection Form</h1>
-      <p class="lede">This form is used to document security inspections of cargo during transportation. The purpose of this form is to ensure that all cargo is properly secured and inspected according to security protocols. This form should only be completed by certified inspectors and is a mandatory requirement for all cargo inspections.</p>
+      <p class="lede">Document cargo, seal, vehicle, access, and paperwork checks in one auditable inspection record with a clear disposition.</p>
+      <p class="meta"><span class="pill">16 questions</span> <span class="pill">about 5 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>The current schema includes field types such as date, number, select one, text, time. Review labels, required fields, and any organization-specific wording before publishing.</p>
-        <ul class="list">
-          <li>36 fields in the current schema</li>
-          <li>Common input types: date, number, select one, text, time</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Field Inspection Forms</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">16 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">Inspector name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Enter the person who physically completed the inspection.</p></li>
+<li><div class="q-head"><span class="q-label">Inspection date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Choose the date the cargo was checked.</p></li>
+<li><div class="q-head"><span class="q-label">Inspection time</span> <span class="q-type">Time</span> <span class="req">Required</span></div><p class="q-hint">Record the local time of inspection.</p></li>
+<li><div class="q-head"><span class="q-label">Facility or checkpoint</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Enter the site, gate, dock, or checkpoint name.</p></li>
+<li><div class="q-head"><span class="q-label">Cargo reference</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Enter the shipment, bill of lading, or booking reference.</p></li>
+<li><div class="q-head"><span class="q-label">Vehicle or container ID</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Enter the trailer, vehicle, or container identifier.</p></li>
+<li><div class="q-head"><span class="q-label">Seal number</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Enter the observed seal number, or explain why no seal applies.</p></li>
+<li><div class="q-head"><span class="q-label">Seal condition</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Compare the seal with the shipping record before opening.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Intact and matches &middot; Intact but does not match &middot; Damaged &middot; Missing &middot; Not applicable</p></li>
+<li><div class="q-head"><span class="q-label">Exterior condition</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Check for damage, tampering, unusual repairs, or hidden access points.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Pass &middot; Concern found &middot; Not inspected</p></li>
+<li><div class="q-head"><span class="q-label">Doors, hinges, and locks</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Confirm closures and hardware are secure.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Pass &middot; Concern found &middot; Not inspected</p></li>
+<li><div class="q-head"><span class="q-label">Cargo matches documentation</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Compare quantities, markings, and destination with available paperwork.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Matches &middot; Discrepancy &middot; Unable to verify</p></li>
+<li><div class="q-head"><span class="q-label">Signs of unauthorized access</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Record whether tampering or unauthorized entry is evident.</p><p class="q-opts"><span class="q-opts-label">Options:</span> No signs &middot; Possible signs &middot; Confirmed signs</p></li>
+<li><div class="q-head"><span class="q-label">Inspection photo</span> <span class="q-type">Photo</span> <span class="opt">Optional</span></div><p class="q-hint">Optional: capture the seal, identifier, or discrepancy according to site policy.</p></li>
+<li><div class="q-head"><span class="q-label">Discrepancies and evidence</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Describe exactly what was found, including location and identifiers.</p></li>
+<li><div class="q-head"><span class="q-label">Immediate action taken</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Record isolation, notification, resealing, rejection, or other action.</p></li>
+<li><div class="q-head"><span class="q-label">Inspection result</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Select the final disposition before cargo proceeds.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Cleared &middot; Cleared with note &middot; Held for review &middot; Rejected</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+      <p>Use at receiving, dispatch, transfer, or checkpoint handoffs where inspectors must record security condition before cargo moves.</p>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=field_inspection_forms/007_cargo_security_inspection_form--field_inspection_forms.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/">Field Inspection Forms</a></p>
+        <h2>Related field inspection forms templates</h2>
+        <ul class="list"><li><a href="/guides/033-utility-locating-field-report-field-inspection-forms.html">Utility Locating Field Report</a> <span class="muted small">36 fields</span></li></ul>
+        <p class="small"><a href="/categories/">All field inspection forms</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Cargo Security Inspection Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Cargo Security Inspection Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +233,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

@@ -10,41 +10,124 @@
   <meta property="og:title" content="Template Categories | GIC Forms">
   <meta property="og:description" content="Browse category landing pages for curated YAML form templates and related guides.">
   <meta property="og:url" content="https://forms.gic.mx/categories/">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Template Categories | GIC Forms">
+  <meta name="twitter:description" content="Browse category landing pages for curated YAML form templates and related guides.">
   <style>
-    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#475569; --line:#e2e8f0; --brand:#2563eb; --brand-soft:#eef2ff; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
+    }
     * { box-sizing: border-box; }
-    body { margin:0; font-family:"Public Sans","Segoe UI",sans-serif; color:var(--text);
-      background: radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem), linear-gradient(180deg,#fff,var(--bg));
-      line-height:1.6; }
+    body {
+      margin: 0;
+      font-family: "Public Sans", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
+        linear-gradient(180deg, #fff, var(--bg));
+      line-height: 1.6;
+    }
     a { color: var(--brand); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
-    .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: rgba(255,255,255,.88); border-bottom: 1px solid rgba(226,232,240,.9); }
-    .topbar-inner { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:4rem; }
-    .brand { display:inline-flex; align-items:center; gap:.75rem; font-weight:800; color:var(--text); }
-    .brand-badge { width:2rem; height:2rem; border-radius:.75rem; background:var(--brand); display:inline-flex; align-items:center; justify-content:center; color:#fff; font-size:1rem; }
-    .nav { display:flex; gap:1rem; flex-wrap:wrap; }
-    .nav a { color:var(--muted); font-weight:600; }
-    .hero { padding: 3rem 0 1.5rem; }
-    .eyebrow { display:inline-flex; align-items:center; gap:.5rem; font-size:.82rem; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:.45rem .8rem; border-radius:999px; }
-    h1 { font-size: clamp(1.8rem, 3.6vw, 3rem); line-height:1.1; margin:1rem 0; }
-    h3 { font-size:1.05rem; margin:0 0 .5rem; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,.88);
+      border-bottom: 1px solid rgba(226,232,240,.9);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      min-height: 4rem;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: .75rem; font-weight: 800; color: var(--text);
+    }
+    .brand-badge {
+      width: 2rem; height: 2rem; border-radius: .75rem; background: var(--brand);
+      display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 1rem;
+    }
+    .nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-weight: 600; }
+    .hero { padding: 4rem 0 2rem; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .5rem; font-size: .82rem; font-weight: 700;
+      color: var(--brand); background: var(--brand-soft); padding: .45rem .8rem; border-radius: 999px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.08; margin: 1rem 0; }
+    h2 { font-size: 1.35rem; margin: 0 0 .85rem; }
+    h3 { font-size: 1.05rem; margin: 0 0 .65rem; }
     p, li { color: var(--muted); }
     main { padding-bottom: 4rem; }
-    .lede { font-size:1.06rem; max-width:68ch; }
-    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:1rem; }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:1.25rem; padding:1.25rem; box-shadow: 0 18px 50px rgba(15,23,42,0.05); }
-    .pill { display:inline-block; padding:.22rem .55rem; border-radius:999px; font-size:.78rem; font-weight:700; background:#f1f5f9; color:#334155; }
-    .list-links { columns: 2; column-gap: 2rem; }
-    .list-links li { break-inside: avoid; margin-bottom: .4rem; }
-    .pager { display:flex; flex-wrap:wrap; gap:.5rem; margin: 2rem 0; }
-    .pager a, .pager span { display:inline-flex; align-items:center; justify-content:center; min-width:2.25rem; height:2.25rem; padding:0 .6rem; border-radius:.6rem; border:1px solid var(--line); font-weight:700; }
-    .pager .current { background:var(--brand); color:#fff; border-color:var(--brand); }
-    footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--muted); }
-    .small { font-size:.92rem; }
-    @media (max-width:720px) { .list-links { columns: 1; } }
+    .grid { display: grid; gap: 1.25rem; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 1.25rem;
+      padding: 1.25rem; box-shadow: 0 18px 50px rgba(15, 23, 42, 0.05);
+    }
+    .pill {
+      display: inline-block; padding: .22rem .55rem; border-radius: 999px;
+      font-size: .78rem; font-weight: 700; background: #f1f5f9; color: #334155;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+      border-radius: .9rem; padding: .85rem 1.05rem; font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-secondary { background: #fff; color: var(--text); border-color: var(--line); }
+    .list { margin: 0; padding-left: 1.1rem; }
+    .lede { font-size: 1.06rem; max-width: 68ch; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); }
+    .muted { color: var(--muted); }
+    .section { margin-top: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
+    @media (max-width: 720px) {
+      .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
+      .hero { padding-top: 2.5rem; }
+    }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Categories", "item": "https://forms.gic.mx/categories/"}]}</script>
 </head>
 <body>
   <header class="topbar">
@@ -67,330 +150,331 @@
     <section class="hero">
       <span class="eyebrow">Category Hubs</span>
       <h1>Category Pages Built From The Best Existing Templates</h1>
-      <p class="lede">These landing pages give search engines and visitors a cleaner overview than the generic JS filter view alone. 53 categories.</p>
+      <p class="lede">These landing pages give search engines and visitors a cleaner overview than the generic JS filter view alone.</p>
     </section>
     <section class="cards">
       
         <article class="card">
-          <h3>Registration Forms Templates</h3>
-          <p>9 guides in this category.</p>
-          <p><a href="/categories/registration-forms.html">Browse registration forms templates</a></p>
+          <h3>Registration Forms</h3>
+          <p>Browse curated registration forms templates from the GIC Forms library. This page highlights 9 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/registration-forms.html">Browse registration forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Survey Templates Templates</h3>
-          <p>9 guides in this category.</p>
-          <p><a href="/categories/survey-templates.html">Browse survey templates templates</a></p>
+          <h3>Survey Templates</h3>
+          <p>Browse curated survey templates templates from the GIC Forms library. This page highlights 9 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/survey-templates.html">Browse survey templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Business Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/business-forms.html">Browse business forms templates</a></p>
+          <h3>Business Forms</h3>
+          <p>Browse curated business forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/business-forms.html">Browse business forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Consent Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/consent-forms.html">Browse consent forms templates</a></p>
+          <h3>Consent Forms</h3>
+          <p>Browse curated consent forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/consent-forms.html">Browse consent forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Education Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/education-forms.html">Browse education forms templates</a></p>
+          <h3>Education Forms</h3>
+          <p>Browse curated education forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/education-forms.html">Browse education forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Healthcare Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/healthcare-forms.html">Browse healthcare forms templates</a></p>
+          <h3>Healthcare Forms</h3>
+          <p>Browse curated healthcare forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/healthcare-forms.html">Browse healthcare forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Order Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/order-forms.html">Browse order forms templates</a></p>
+          <h3>Order Forms</h3>
+          <p>Browse curated order forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/order-forms.html">Browse order forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Payment Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/payment-forms.html">Browse payment forms templates</a></p>
+          <h3>Payment Forms</h3>
+          <p>Browse curated payment forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/payment-forms.html">Browse payment forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Physician Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/physician-forms.html">Browse physician forms templates</a></p>
+          <h3>Physician Forms</h3>
+          <p>Browse curated physician forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/physician-forms.html">Browse physician forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Questionnaire Templates Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/questionnaire-templates.html">Browse questionnaire templates templates</a></p>
+          <h3>Questionnaire Templates</h3>
+          <p>Browse curated questionnaire templates templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/questionnaire-templates.html">Browse questionnaire templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Report Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/report-forms.html">Browse report forms templates</a></p>
+          <h3>Report Forms</h3>
+          <p>Browse curated report forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/report-forms.html">Browse report forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Request Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/request-forms.html">Browse request forms templates</a></p>
+          <h3>Request Forms</h3>
+          <p>Browse curated request forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/request-forms.html">Browse request forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Services Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/services-forms.html">Browse services forms templates</a></p>
+          <h3>Services Forms</h3>
+          <p>Browse curated services forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/services-forms.html">Browse services forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Sports Forms Templates</h3>
-          <p>8 guides in this category.</p>
-          <p><a href="/categories/sports-forms.html">Browse sports forms templates</a></p>
+          <h3>Sports Forms</h3>
+          <p>Browse curated sports forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/sports-forms.html">Browse sports forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Checklist Forms Templates</h3>
-          <p>7 guides in this category.</p>
-          <p><a href="/categories/checklist-forms.html">Browse checklist forms templates</a></p>
+          <h3>Checklist Forms</h3>
+          <p>Browse curated checklist forms templates from the GIC Forms library. This page highlights 7 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/checklist-forms.html">Browse checklist forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Event Registration Forms Templates</h3>
-          <p>7 guides in this category.</p>
-          <p><a href="/categories/event-registration-forms.html">Browse event registration forms templates</a></p>
+          <h3>Event Registration Forms</h3>
+          <p>Browse curated event registration forms templates from the GIC Forms library. This page highlights 7 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/event-registration-forms.html">Browse event registration forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Tracking Forms Templates</h3>
-          <p>7 guides in this category.</p>
-          <p><a href="/categories/tracking-forms.html">Browse tracking forms templates</a></p>
+          <h3>Tracking Forms</h3>
+          <p>Browse curated tracking forms templates from the GIC Forms library. This page highlights 7 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/tracking-forms.html">Browse tracking forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Real Estate Forms Templates</h3>
-          <p>6 guides in this category.</p>
-          <p><a href="/categories/real-estate-forms.html">Browse real estate forms templates</a></p>
+          <h3>Real Estate Forms</h3>
+          <p>Browse curated real estate forms templates from the GIC Forms library. This page highlights 6 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/real-estate-forms.html">Browse real estate forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Volunteer Registration Forms Templates</h3>
-          <p>6 guides in this category.</p>
-          <p><a href="/categories/volunteer-registration-forms.html">Browse volunteer registration forms templates</a></p>
+          <h3>Volunteer Registration Forms</h3>
+          <p>Browse curated volunteer registration forms templates from the GIC Forms library. This page highlights 6 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/volunteer-registration-forms.html">Browse volunteer registration forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Automotive Forms Templates</h3>
-          <p>5 guides in this category.</p>
-          <p><a href="/categories/automotive-forms.html">Browse automotive forms templates</a></p>
+          <h3>Automotive Forms</h3>
+          <p>Browse curated automotive forms templates from the GIC Forms library. This page highlights 5 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/automotive-forms.html">Browse automotive forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Human Resources Forms Templates</h3>
-          <p>5 guides in this category.</p>
-          <p><a href="/categories/human-resources-forms.html">Browse human resources forms templates</a></p>
+          <h3>Human Resources Forms</h3>
+          <p>Browse curated human resources forms templates from the GIC Forms library. This page highlights 5 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/human-resources-forms.html">Browse human resources forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Summer Camps Templates</h3>
-          <p>5 guides in this category.</p>
-          <p><a href="/categories/summer-camps.html">Browse summer camps templates</a></p>
+          <h3>Summer Camps</h3>
+          <p>Browse curated summer camps templates from the GIC Forms library. This page highlights 5 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/summer-camps.html">Browse summer camps</a></p>
         </article>
 
         <article class="card">
-          <h3>Workshop Registration Form Templates Templates</h3>
-          <p>5 guides in this category.</p>
-          <p><a href="/categories/workshop-registration-form-templates.html">Browse workshop registration form templates templates</a></p>
+          <h3>Workshop Registration Form Templates</h3>
+          <p>Browse curated workshop registration form templates templates from the GIC Forms library. This page highlights 5 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/workshop-registration-form-templates.html">Browse workshop registration form templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Assessment Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/assessment-forms.html">Browse assessment forms templates</a></p>
+          <h3>Assessment Forms</h3>
+          <p>Browse curated assessment forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/assessment-forms.html">Browse assessment forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Coronavirus Response Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/coronavirus-response-forms.html">Browse coronavirus response forms templates</a></p>
+          <h3>Coronavirus Response Forms</h3>
+          <p>Browse curated coronavirus response forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/coronavirus-response-forms.html">Browse coronavirus response forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Inspection Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/inspection-forms.html">Browse inspection forms templates</a></p>
+          <h3>Inspection Forms</h3>
+          <p>Browse curated inspection forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/inspection-forms.html">Browse inspection forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Product Surveys Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/product-surveys.html">Browse product surveys templates</a></p>
+          <h3>Product Surveys</h3>
+          <p>Browse curated product surveys templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/product-surveys.html">Browse product surveys</a></p>
         </article>
 
         <article class="card">
-          <h3>Service Booking Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/service-booking-forms.html">Browse service booking forms templates</a></p>
+          <h3>Service Booking Forms</h3>
+          <p>Browse curated service booking forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/service-booking-forms.html">Browse service booking forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Signup Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/signup-forms.html">Browse signup forms templates</a></p>
+          <h3>Signup Forms</h3>
+          <p>Browse curated signup forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/signup-forms.html">Browse signup forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Sponsorship Form Templates Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/sponsorship-form-templates.html">Browse sponsorship form templates templates</a></p>
+          <h3>Sponsorship Form Templates</h3>
+          <p>Browse curated sponsorship form templates templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/sponsorship-form-templates.html">Browse sponsorship form templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Student Registration Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/student-registration-forms.html">Browse student registration forms templates</a></p>
+          <h3>Student Registration Forms</h3>
+          <p>Browse curated student registration forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/student-registration-forms.html">Browse student registration forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Veterinarian Forms Templates</h3>
-          <p>4 guides in this category.</p>
-          <p><a href="/categories/veterinarian-forms.html">Browse veterinarian forms templates</a></p>
+          <h3>Veterinarian Forms</h3>
+          <p>Browse curated veterinarian forms templates from the GIC Forms library. This page highlights 4 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/veterinarian-forms.html">Browse veterinarian forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Cleaning Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/cleaning-forms.html">Browse cleaning forms templates</a></p>
+          <h3>Cleaning Forms</h3>
+          <p>Browse curated cleaning forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/cleaning-forms.html">Browse cleaning forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Feedback Surveys Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/feedback-surveys.html">Browse feedback surveys templates</a></p>
+          <h3>Feedback Surveys</h3>
+          <p>Browse curated feedback surveys templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/feedback-surveys.html">Browse feedback surveys</a></p>
         </article>
 
         <article class="card">
-          <h3>Information Request Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/information-request-forms.html">Browse information request forms templates</a></p>
+          <h3>Information Request Forms</h3>
+          <p>Browse curated information request forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/information-request-forms.html">Browse information request forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Informed Consent Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/informed-consent-forms.html">Browse informed consent forms templates</a></p>
+          <h3>Informed Consent Forms</h3>
+          <p>Browse curated informed consent forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/informed-consent-forms.html">Browse informed consent forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Job Application Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/job-application-forms.html">Browse job application forms templates</a></p>
+          <h3>Job Application Forms</h3>
+          <p>Browse curated job application forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/job-application-forms.html">Browse job application forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Performance Tracking Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/performance-tracking-forms.html">Browse performance tracking forms templates</a></p>
+          <h3>Performance Tracking Forms</h3>
+          <p>Browse curated performance tracking forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/performance-tracking-forms.html">Browse performance tracking forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Pharmacy Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/pharmacy-forms.html">Browse pharmacy forms templates</a></p>
+          <h3>Pharmacy Forms</h3>
+          <p>Browse curated pharmacy forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/pharmacy-forms.html">Browse pharmacy forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Product Order Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/product-order-forms.html">Browse product order forms templates</a></p>
+          <h3>Product Order Forms</h3>
+          <p>Browse curated product order forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/product-order-forms.html">Browse product order forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Quizzes Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/quizzes.html">Browse quizzes templates</a></p>
+          <h3>Quizzes</h3>
+          <p>Browse curated quizzes templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/quizzes.html">Browse quizzes</a></p>
         </article>
 
         <article class="card">
-          <h3>Quote Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/quote-forms.html">Browse quote forms templates</a></p>
+          <h3>Quote Forms</h3>
+          <p>Browse curated quote forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/quote-forms.html">Browse quote forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Referral Form Templates Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/referral-form-templates.html">Browse referral form templates templates</a></p>
+          <h3>Referral Form Templates</h3>
+          <p>Browse curated referral form templates templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/referral-form-templates.html">Browse referral form templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Release Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/release-forms.html">Browse release forms templates</a></p>
+          <h3>Release Forms</h3>
+          <p>Browse curated release forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/release-forms.html">Browse release forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Rental Application Form Templates Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/rental-application-form-templates.html">Browse rental application form templates templates</a></p>
+          <h3>Rental Application Form Templates</h3>
+          <p>Browse curated rental application form templates templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/rental-application-form-templates.html">Browse rental application form templates</a></p>
         </article>
 
         <article class="card">
-          <h3>Reservation Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/reservation-forms.html">Browse reservation forms templates</a></p>
+          <h3>Reservation Forms</h3>
+          <p>Browse curated reservation forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/reservation-forms.html">Browse reservation forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Rsvp Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/rsvp-forms.html">Browse rsvp forms templates</a></p>
+          <h3>Rsvp Forms</h3>
+          <p>Browse curated rsvp forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/rsvp-forms.html">Browse rsvp forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Safety Inspection Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/safety-inspection-forms.html">Browse safety inspection forms templates</a></p>
+          <h3>Safety Inspection Forms</h3>
+          <p>Browse curated safety inspection forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/safety-inspection-forms.html">Browse safety inspection forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Salesforce Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/salesforce-forms.html">Browse salesforce forms templates</a></p>
+          <h3>Salesforce Forms</h3>
+          <p>Browse curated salesforce forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/salesforce-forms.html">Browse salesforce forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Satisfaction Surveys Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/satisfaction-surveys.html">Browse satisfaction surveys templates</a></p>
+          <h3>Satisfaction Surveys</h3>
+          <p>Browse curated satisfaction surveys templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/satisfaction-surveys.html">Browse satisfaction surveys</a></p>
         </article>
 
         <article class="card">
-          <h3>School Surveys Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/school-surveys.html">Browse school surveys templates</a></p>
+          <h3>School Surveys</h3>
+          <p>Browse curated school surveys templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/school-surveys.html">Browse school surveys</a></p>
         </article>
 
         <article class="card">
-          <h3>Social Worker Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/social-worker-forms.html">Browse social worker forms templates</a></p>
+          <h3>Social Worker Forms</h3>
+          <p>Browse curated social worker forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/social-worker-forms.html">Browse social worker forms</a></p>
         </article>
 
         <article class="card">
-          <h3>Technician Forms Templates</h3>
-          <p>3 guides in this category.</p>
-          <p><a href="/categories/technician-forms.html">Browse technician forms templates</a></p>
+          <h3>Technician Forms</h3>
+          <p>Browse curated technician forms templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.</p>
+          <p><a href="/categories/technician-forms.html">Browse technician forms</a></p>
         </article>
 
     </section>
   </main>
+
   <footer>
     <div class="wrap small">
       <p>GIC Forms publishes YAML form templates, guides, and deployment resources for data collection workflows. Forms are licensed under CC BY 4.0 and code is licensed under MIT.</p>

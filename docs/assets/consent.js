@@ -28,6 +28,8 @@
     updateBannerVisibility();
     if (value === ANALYTICS_GRANTED) {
       enableAnalytics();
+    } else {
+      trackQueue.length = 0;
     }
   }
 
@@ -78,7 +80,74 @@
     window.gtag('js', new Date());
     window.gtag('config', measurementId, { anonymize_ip: true });
     window.__gicAnalyticsConfigured = measurementId;
+    flushTrackQueue();
   }
+
+  // ── Event tracking helper ────────────────────────────────────────────────
+  // window.gicTrack(name, params): no-op without gtag or a measurement id.
+  // Events are only sent after analytics consent is granted. While the visitor
+  // has not decided yet they are held in a small in-memory queue (flushed on
+  // grant, discarded on deny); nothing is written to dataLayer before consent.
+  const TRACK_QUEUE_MAX = 20;
+  const trackQueue = [];
+  const BLOCKED_PARAM = /token|secret|password|email|key|auth|answer|phone/i;
+
+  function sanitizeTrackParams(params) {
+    const out = {};
+    if (!params || typeof params !== 'object') {
+      return out;
+    }
+    Object.keys(params).forEach(key => {
+      if (!/^[a-z][a-z0-9_]{0,39}$/.test(key) || BLOCKED_PARAM.test(key)) {
+        return;
+      }
+      const value = params[key];
+      if (typeof value === 'number' && Number.isFinite(value)) {
+        out[key] = value;
+      } else if (typeof value === 'boolean') {
+        out[key] = value;
+      } else if (typeof value === 'string' && value) {
+        out[key] = value.slice(0, 100);
+      }
+    });
+    return out;
+  }
+
+  function sendTrackEvent(name, params) {
+    try {
+      window.gtag('event', name, params);
+    } catch (_) {
+      // analytics must never break the page
+    }
+  }
+
+  function flushTrackQueue() {
+    if (!hasAnalyticsConsent() || typeof window.gtag !== 'function') {
+      return;
+    }
+    while (trackQueue.length) {
+      const item = trackQueue.shift();
+      sendTrackEvent(item.name, item.params);
+    }
+  }
+
+  function gicTrack(name, params) {
+    if (typeof name !== 'string' || !/^[a-z][a-z0-9_]{0,39}$/.test(name)) {
+      return;
+    }
+    if (typeof window.gtag !== 'function' || !String(window.GIC_ANALYTICS_ID || '').trim()) {
+      return;
+    }
+    const clean = sanitizeTrackParams(params);
+    const consent = getConsentValue();
+    if (consent === ANALYTICS_GRANTED) {
+      sendTrackEvent(name, clean);
+    } else if (consent === '' && trackQueue.length < TRACK_QUEUE_MAX) {
+      trackQueue.push({ name, params: clean });
+    }
+  }
+
+  window.gicTrack = gicTrack;
 
   function ensureBannerStyles() {
     if (document.getElementById('gic-consent-style')) {
@@ -197,7 +266,7 @@
           <strong>Analytics are optional.</strong>
           <p>
             GIC Forms uses Google Analytics only if you opt in. Declining keeps analytics disabled.
-            See the <a href="privacy.html">Privacy Policy</a> for details.
+            See the <a href="/privacy.html">Privacy Policy</a> for details.
           </p>
         </div>
         <div class="gic-consent-actions">

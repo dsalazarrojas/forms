@@ -10,41 +10,124 @@
   <meta property="og:title" content="Template Guides (Page 6) | GIC Forms">
   <meta property="og:description" content="Browse curated form template guides with clearer summaries, live preview links, and download paths.">
   <meta property="og:url" content="https://forms.gic.mx/guides/page-6.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Template Guides (Page 6) | GIC Forms">
+  <meta name="twitter:description" content="Browse curated form template guides with clearer summaries, live preview links, and download paths.">
   <style>
-    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#475569; --line:#e2e8f0; --brand:#2563eb; --brand-soft:#eef2ff; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
+    }
     * { box-sizing: border-box; }
-    body { margin:0; font-family:"Public Sans","Segoe UI",sans-serif; color:var(--text);
-      background: radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem), linear-gradient(180deg,#fff,var(--bg));
-      line-height:1.6; }
+    body {
+      margin: 0;
+      font-family: "Public Sans", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
+        linear-gradient(180deg, #fff, var(--bg));
+      line-height: 1.6;
+    }
     a { color: var(--brand); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
-    .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: rgba(255,255,255,.88); border-bottom: 1px solid rgba(226,232,240,.9); }
-    .topbar-inner { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:4rem; }
-    .brand { display:inline-flex; align-items:center; gap:.75rem; font-weight:800; color:var(--text); }
-    .brand-badge { width:2rem; height:2rem; border-radius:.75rem; background:var(--brand); display:inline-flex; align-items:center; justify-content:center; color:#fff; font-size:1rem; }
-    .nav { display:flex; gap:1rem; flex-wrap:wrap; }
-    .nav a { color:var(--muted); font-weight:600; }
-    .hero { padding: 3rem 0 1.5rem; }
-    .eyebrow { display:inline-flex; align-items:center; gap:.5rem; font-size:.82rem; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:.45rem .8rem; border-radius:999px; }
-    h1 { font-size: clamp(1.8rem, 3.6vw, 3rem); line-height:1.1; margin:1rem 0; }
-    h3 { font-size:1.05rem; margin:0 0 .5rem; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,.88);
+      border-bottom: 1px solid rgba(226,232,240,.9);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      min-height: 4rem;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: .75rem; font-weight: 800; color: var(--text);
+    }
+    .brand-badge {
+      width: 2rem; height: 2rem; border-radius: .75rem; background: var(--brand);
+      display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 1rem;
+    }
+    .nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-weight: 600; }
+    .hero { padding: 4rem 0 2rem; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .5rem; font-size: .82rem; font-weight: 700;
+      color: var(--brand); background: var(--brand-soft); padding: .45rem .8rem; border-radius: 999px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.08; margin: 1rem 0; }
+    h2 { font-size: 1.35rem; margin: 0 0 .85rem; }
+    h3 { font-size: 1.05rem; margin: 0 0 .65rem; }
     p, li { color: var(--muted); }
     main { padding-bottom: 4rem; }
-    .lede { font-size:1.06rem; max-width:68ch; }
-    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:1rem; }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:1.25rem; padding:1.25rem; box-shadow: 0 18px 50px rgba(15,23,42,0.05); }
-    .pill { display:inline-block; padding:.22rem .55rem; border-radius:999px; font-size:.78rem; font-weight:700; background:#f1f5f9; color:#334155; }
-    .list-links { columns: 2; column-gap: 2rem; }
-    .list-links li { break-inside: avoid; margin-bottom: .4rem; }
-    .pager { display:flex; flex-wrap:wrap; gap:.5rem; margin: 2rem 0; }
-    .pager a, .pager span { display:inline-flex; align-items:center; justify-content:center; min-width:2.25rem; height:2.25rem; padding:0 .6rem; border-radius:.6rem; border:1px solid var(--line); font-weight:700; }
-    .pager .current { background:var(--brand); color:#fff; border-color:var(--brand); }
-    footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--muted); }
-    .small { font-size:.92rem; }
-    @media (max-width:720px) { .list-links { columns: 1; } }
+    .grid { display: grid; gap: 1.25rem; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 1.25rem;
+      padding: 1.25rem; box-shadow: 0 18px 50px rgba(15, 23, 42, 0.05);
+    }
+    .pill {
+      display: inline-block; padding: .22rem .55rem; border-radius: 999px;
+      font-size: .78rem; font-weight: 700; background: #f1f5f9; color: #334155;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+      border-radius: .9rem; padding: .85rem 1.05rem; font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-secondary { background: #fff; color: var(--text); border-color: var(--line); }
+    .list { margin: 0; padding-left: 1.1rem; }
+    .lede { font-size: 1.06rem; max-width: 68ch; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); }
+    .muted { color: var(--muted); }
+    .section { margin-top: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
+    @media (max-width: 720px) {
+      .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
+      .hero { padding-top: 2.5rem; }
+    }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}]}</script>
 </head>
 <body>
   <header class="topbar">
@@ -75,210 +158,210 @@
         <article class="card">
           <p class="pill">Travel Agent Forms</p>
           <h3>Client Dream Trip Inquiry</h3>
-          <p>Client Dream Trip Inquiry is a reusable travel agent forms template with 31 fields. Use it as a starting point when you need a structured workflow rather than b</p>
+          <p>Client Dream Trip Inquiry - Help Guide Purpose The Client Dream Trip Inquiry form is designed to collect information about your upcoming travel plans. Please fill out this form to help us better understand your needs...</p>
           <p><a href="/guides/022-client-dream-trip-inquiry-travel-agent-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Medical Surveys Questionnaires</p>
           <h3>Client Health Questionnaire</h3>
-          <p>Client Health Questionnaire is a reusable medical surveys questionnaires template with 37 fields. Use it as a starting point when you need a structured workflow</p>
+          <p>Client Health Questionnaire - Help Guide Purpose The Client Health Questionnaire is designed to collect comprehensive medical information from clients, including their demographics, medical history, and lifestyle...</p>
           <p><a href="/guides/039-client-health-questionnaire-medical-surveys-questionnaires.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Satisfaction Surveys</p>
           <h3>Client Satisfaction With Advisory Insight Survey</h3>
-          <p>Client Satisfaction With Advisory Insight Survey is a reusable satisfaction surveys template with 33 fields. Use it as a starting point when you need a structur</p>
+          <p>Client Satisfaction With Advisory Insight Survey - Help Guide Purpose The purpose of this survey is to gather feedback from clients on their experience with our advisory services. We value your opinions and insights to...</p>
           <p><a href="/guides/015-client-satisfaction-with-advisory-insight-survey-satisfaction-surveys.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Course Evaluation Forms</p>
           <h3>Clil Course Evaluation</h3>
-          <p>Clil Course Evaluation is a reusable course evaluation forms template with 37 fields. Use it as a starting point when you need a structured workflow rather than</p>
+          <p>By completing this form, you&#x27;re helping Clil improve its courses and services. Your feedback is greatly appreciated!</p>
           <p><a href="/guides/041-clil-course-evaluation-course-evaluation-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Healthcare Forms</p>
           <h3>Clinical Research Assessment Form</h3>
-          <p>This form is designed for clinical research assessments, typically used by medical professionals or researchers to collect patient eligibility and medical histo</p>
+          <p>This form is designed for clinical research assessments, typically used by medical professionals or researchers to collect patient eligibility and medical history data for clinical trials. This form ensures that...</p>
           <p><a href="/guides/026-clinical-research-assessment-form-healthcare-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Physician Forms</p>
           <h3>Clinical Trial Informed Consent Form</h3>
-          <p>Clinical Trial Informed Consent Form is a reusable physician forms template with 35 fields. Use it as a starting point when you need a structured workflow rathe</p>
+          <p>Note: This guide is intended to assist users in filling out the Clinical Trial Informed Consent Form. If you have any questions or concerns, please do not hesitate to ask the investigator or the institution conducting...</p>
           <p><a href="/guides/034-clinical-trial-informed-consent-form-physician-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Healthcare Forms</p>
           <h3>Clinical Trials Referral Form</h3>
-          <p>Clinical Trials Referral Form is a reusable healthcare forms template with 38 fields. Use it as a starting point when you need a structured workflow rather than</p>
+          <p>Note: Please ensure that you have the necessary information and resources to complete this form accurately and thoroughly before submitting it. If you have any questions or need clarification on any field, please...</p>
           <p><a href="/guides/037-clinical-trials-referral-form-healthcare-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Recording Consent Forms</p>
           <h3>Clinical Workflow Research Recording Consent Form</h3>
-          <p>&gt; &lt;thinking&gt; This form, &quot;Clinical Workflow Research Recording Consent Form&quot;, is intended to obtain informed consent from participants in clinical research studi</p>
+          <p>&gt; &lt;thinking&gt; This form, &quot;Clinical Workflow Research Recording Consent Form&quot;, is intended to obtain informed consent from participants in clinical research studies. The form is designed to cover various aspects of the...</p>
           <p><a href="/guides/039-clinical-workflow-research-recording-consent-form-recording-consent-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Checklist Forms</p>
           <h3>Closing Checklist</h3>
-          <p>Closing Checklist is a reusable checklist forms template with 39 fields. Use it as a starting point when you need a structured workflow rather than building a f</p>
+          <p>&lt;/thinking&gt; Closing Checklist - Help Guide Purpose The Closing Checklist is a comprehensive form used to ensure that a retail store is properly closed at the end of the shift. This form helps to document and confirm...</p>
           <p><a href="/guides/050-closing-checklist-checklist-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Payment Forms</p>
           <h3>Cold Storage Container Order Form</h3>
-          <p>Cold Storage Container Order Form is a reusable payment forms template with 31 fields. Use it as a starting point when you need a structured workflow rather tha</p>
+          <p>Note: This guide assumes that all fields are filled out as accurately and completely as possible. If you have any questions or concerns, contact the customer support team for assistance.</p>
           <p><a href="/guides/008-cold-storage-container-order-form-payment-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Tracking Forms</p>
           <h3>Cold Transport Audit Registration Form</h3>
-          <p>Cold Transport Audit Registration Form is a reusable tracking forms template with 38 fields. Use it as a starting point when you need a structured workflow rath</p>
+          <p>&lt;/thinking&gt; Cold Transport Audit Registration Form - Help Guide Purpose This form is designed to collect information related to cold transport audits conducted on vehicles. It helps track and monitor compliance with...</p>
           <p><a href="/guides/010-cold-transport-audit-registration-form-tracking-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Request Forms</p>
           <h3>Cold Transport Validation Request Form</h3>
-          <p>Cold Transport Validation Request Form is a reusable request forms template with 34 fields. Use it as a starting point when you need a structured workflow rathe</p>
+          <p>Cold Transport Validation Request Form - Help Guide Purpose This form is used to request the validation of a cold transport shipment to ensure that all necessary safety and regulatory requirements are met. How To...</p>
           <p><a href="/guides/012-cold-transport-validation-request-form-request-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Product Order Forms</p>
           <h3>Collar Order Form</h3>
-          <p>Collar Order Form is a reusable product order forms template with 31 fields. Use it as a starting point when you need a structured workflow rather than building</p>
+          <p>Collar Order Form - Help Guide Purpose This form is designed to help customers order custom-made collars with various options such as collar type, fabric, and shipping information. How To Complete This Form To complete...</p>
           <p><a href="/guides/022-collar-order-form-product-order-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Approval Forms</p>
           <h3>Collections Approval Request</h3>
-          <p>Collections Approval Request is a reusable approval forms template with 37 fields. Use it as a starting point when you need a structured workflow rather than bu</p>
+          <p>Collections Approval Request - Help Guide Purpose The Collections Approval Request form is used to request approval for collections actions on outstanding debts. This form captures essential information about the...</p>
           <p><a href="/guides/027-collections-approval-request-approval-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Payment Forms</p>
           <h3>Collections Management Form</h3>
-          <p>Collections Management Form is a reusable payment forms template with 34 fields. Use it as a starting point when you need a structured workflow rather than buil</p>
+          <p>Collections Management Form - Help Guide Purpose This form is used to manage and track collections data for customers with outstanding invoices. It provides a structured and organized way to gather information about a...</p>
           <p><a href="/guides/028-collections-management-form-payment-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">School Application Forms</p>
           <h3>College Admission Recommendation Form</h3>
-          <p>This guide is for the College Admission Recommendation Form, which is a crucial document used in the college admission process. The form aims to help recommende</p>
+          <p>This guide is for the College Admission Recommendation Form, which is a crucial document used in the college admission process. The form aims to help recommenders (e.g., teachers, counselors, coaches) provide a thorough...</p>
           <p><a href="/guides/031-college-admission-recommendation-form-school-application-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Evaluation Forms</p>
           <h3>College Admissions Interview Evaluation Form</h3>
-          <p>College Admissions Interview Evaluation Form is a reusable evaluation forms template with 35 fields. Use it as a starting point when you need a structured workf</p>
+          <p>College Admissions Interview Evaluation Form - Help Guide Purpose The College Admissions Interview Evaluation Form is a tool used by interviewers to assess the fitment of applicants to our institution. It helps evaluate...</p>
           <p><a href="/guides/032-college-admissions-interview-evaluation-form-evaluation-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">School Surveys</p>
           <h3>College And Career Readiness Survey</h3>
-          <p>College And Career Readiness Survey is a reusable school surveys template with 35 fields. Use it as a starting point when you need a structured workflow rather </p>
+          <p>College And Career Readiness Survey - Help Guide Purpose The College And Career Readiness Survey is designed to help students assess their current level of college and career readiness. This survey asks students to...</p>
           <p><a href="/guides/033-college-and-career-readiness-survey-school-surveys.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Education Forms</p>
           <h3>College Application Intake Form</h3>
-          <p>College Application Intake Form is a reusable education forms template with 38 fields. Use it as a starting point when you need a structured workflow rather tha</p>
+          <p>College Application Intake Form - Help Guide Purpose The &quot;College Application Intake Form&quot; is a required form for students who are applying to college. This form is designed to gather information about the applicant&#x27;s...</p>
           <p><a href="/guides/037-college-application-intake-form-education-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Registration Forms</p>
           <h3>College Camp Registration Form</h3>
-          <p>College Camp Registration Form is a reusable registration forms template with 40 fields. Use it as a starting point when you need a structured workflow rather t</p>
+          <p>College Camp Registration Form - Help Guide Purpose The College Camp Registration Form is a comprehensive form used to collect information from students registering for the college camp. This form is used to ensure that...</p>
           <p><a href="/guides/040-college-camp-registration-form-registration-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Services Forms</p>
           <h3>Command Directed Behavioral Health Evaluation Form</h3>
-          <p>Command Directed Behavioral Health Evaluation Form is a reusable services forms template with 36 fields. Use it as a starting point when you need a structured w</p>
+          <p>Command Directed Behavioral Health Evaluation Form - Help Guide Purpose This form is designed to assess a service member&#x27;s behavioral health, focusing on areas such as mental health, substance use, and relationships....</p>
           <p><a href="/guides/023-command-directed-behavioral-health-evaluation-form-services-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Driver Forms</p>
           <h3>Commercial Driver Application Form</h3>
-          <p>Commercial Driver Application Form is a reusable driver forms template with 37 fields. Use it as a starting point when you need a structured workflow rather tha</p>
+          <p>Commercial Driver Application Form - Help Guide Purpose This form is designed to collect information from applicants interested in becoming commercial drivers for our transportation company. It assesses your...</p>
           <p><a href="/guides/035-commercial-driver-application-form-driver-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Legal Forms</p>
           <h3>Commercial Exchange Agreement</h3>
-          <p>Commercial Exchange Agreement is a reusable legal forms template with 38 fields. Use it as a starting point when you need a structured workflow rather than buil</p>
+          <p>Note: This guide is based on the provided YAML fields and explains the purpose, how to complete the form, and each field&#x27;s meaning.</p>
           <p><a href="/guides/038-commercial-exchange-agreement-legal-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Quote Forms</p>
           <h3>Commercial Insurance Questionnaire</h3>
-          <p>Commercial Insurance Questionnaire is a reusable quote forms template with 35 fields. Use it as a starting point when you need a structured workflow rather than</p>
+          <p>Commercial Insurance Questionnaire - Help Guide Purpose This form is designed to collect essential business information for commercial insurance coverage purposes. It helps us understand your business operations, risks...</p>
           <p><a href="/guides/043-commercial-insurance-questionnaire-quote-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Volunteer Forms</p>
           <h3>Community Service Hours Tracking Form</h3>
-          <p>Community Service Hours Tracking Form is a reusable volunteer forms template with 32 fields. Use it as a starting point when you need a structured workflow rath</p>
+          <p>Community Service Hours Tracking Form - Help Guide Purpose</p>
           <p><a href="/guides/038-community-service-hours-tracking-form-volunteer-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Consent Forms</p>
           <h3>Community Service Waiver Form</h3>
-          <p>The Community Service Waiver Form is a document that requires participants to provide consent for their participation in a community service activity.</p>
+          <p>Community Service Waiver Form - Help Guide Purpose</p>
           <p><a href="/guides/042-community-service-waiver-form-consent-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Shift Report Forms</p>
           <h3>Community Shift Report</h3>
-          <p>Community Shift Report is a reusable shift report forms template with 34 fields. Use it as a starting point when you need a structured workflow rather than buil</p>
+          <p>Community Shift Report - Help Guide Purpose The Community Shift Report form is used to gather information from shift workers to report their activities, issues, and other important details after their shifts. This form...</p>
           <p><a href="/guides/046-community-shift-report-shift-report-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Volunteer Application Forms</p>
           <h3>Community Sustainability Application</h3>
-          <p>Community Sustainability Application is a reusable volunteer application forms template with 34 fields. Use it as a starting point when you need a structured wo</p>
+          <p>This help guide will assist you in filling out the Community Sustainability Application form. Remember to review and edit your answers carefully and ensure all required fields are completed accurately. Good luck with...</p>
           <p><a href="/guides/010-community-sustainability-application-volunteer-application-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Administrative Forms</p>
           <h3>Company Asset Purchase Request Form</h3>
-          <p>Company Asset Purchase Request Form is a reusable administrative forms template with 40 fields. Use it as a starting point when you need a structured workflow r</p>
+          <p>Company Asset Purchase Request Form - Help Guide Purpose The Company Asset Purchase Request Form is a crucial tool for employees to request company assets for work-related purposes. It helps ensure that all necessary...</p>
           <p><a href="/guides/030-company-asset-purchase-request-form-administrative-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Human Resources Forms</p>
           <h3>Company Credit Card Issuance Form</h3>
-          <p>Company Credit Card Issuance Form is a reusable human resources forms template with 39 fields. Use it as a starting point when you need a structured workflow ra</p>
+          <p>Company Credit Card Issuance Form - Help Guide Purpose This form is used to request a company credit card for business use. How To Complete This Form To complete this form, follow these steps: Enter your full name...</p>
           <p><a href="/guides/033-company-credit-card-issuance-form-human-resources-forms.html">Read guide</a></p>
         </article>
 
@@ -292,139 +375,140 @@
         <article class="card">
           <p class="pill">Medical Consent Forms</p>
           <h3>Complementary Medicine Treatment Consent</h3>
-          <p>Complementary Medicine Treatment Consent is a reusable medical consent forms template with 36 fields. Use it as a starting point when you need a structured work</p>
+          <p>Complementary Medicine Treatment Consent - Help Guide Purpose</p>
           <p><a href="/guides/043-complementary-medicine-treatment-consent-medical-consent-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Checklist Forms</p>
           <h3>Conference Planning Checklist</h3>
-          <p>Conference Planning Checklist is a reusable checklist forms template with 35 fields. Use it as a starting point when you need a structured workflow rather than </p>
+          <p>Conference Planning Checklist - Help Guide Purpose This guide will walk you through the Conference Planning Checklist, a tool designed to help conference planners manage and track the various tasks involved in planning...</p>
           <p><a href="/guides/049-conference-planning-checklist-checklist-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Workshop Registration Form Templates</p>
           <h3>Conference Registration Form Including Air And Hotel For VIP Speakers</h3>
-          <p>Conference Registration Form Including Air And Hotel For VIP Speakers is a reusable workshop registration form templates template with 31 fields. Use it as a st</p>
+          <p>Conference Registration Form Including Air And Hotel For VIP Speakers - Help Guide Purpose This form is designed to collect information from VIP speakers for a conference or workshop. The form covers speaker details...</p>
           <p><a href="/guides/016-conference-registration-form-including-air-and-hotel-for-vip-speakers-workshop-registration-form-templates.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Physician Forms</p>
           <h3>Confidential Morbidity Report Form</h3>
-          <p>Confidential Morbidity Report Form is a reusable physician forms template with 33 fields. Use it as a starting point when you need a structured workflow rather </p>
+          <p>Confidential Morbidity Report Form - Help Guide Purpose The purpose of this form is for healthcare providers to report morbidity data to public health departments. It collects demographic and clinical information about...</p>
           <p><a href="/guides/039-confidential-morbidity-report-form-physician-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Salesforce Forms</p>
           <h3>Confidential Patient Information Form</h3>
-          <p>Confidential Patient Information Form is a reusable salesforce forms template with 38 fields. Use it as a starting point when you need a structured workflow rat</p>
+          <p>Confidential Patient Information Form - Help Guide Purpose The Confidential Patient Information Form is a collection of personal and medical information about the patient. This form is used to gather essential data that...</p>
           <p><a href="/guides/040-confidential-patient-information-form-salesforce-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Business Forms</p>
           <h3>Confidentiality And Non-Compete Agreement</h3>
-          <p>Confidentiality And Non-Compete Agreement is a reusable business forms template with 38 fields. Use it as a starting point when you need a structured workflow r</p>
+          <p>Confidentiality And Non-Compete Agreement - Help Guide Purpose This form is used to collect information and ensure that employees understand their confidentiality and non-compete agreements with the company. How To...</p>
           <p><a href="/guides/048-confidentiality-and-non-compete-agreement-business-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Report Forms</p>
           <h3>Consent Refusal Report Form</h3>
-          <p>Consent Refusal Report Form is a reusable report forms template with 34 fields. Use it as a starting point when you need a structured workflow rather than build</p>
+          <p>Note: This help guide is for the user to understand the purpose and requirements of the form, as well as the specific fields and their corresponding explanations.</p>
           <p><a href="/guides/030-consent-refusal-report-form-report-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Physician Forms</p>
           <h3>Consent To Point Of Care Testing POCT For Covid 19</h3>
-          <p>Consent To Point Of Care Testing POCT For Covid 19 is a reusable physician forms template with 31 fields. Use it as a starting point when you need a structured </p>
+          <p>Consent To Point Of Care Testing POCT For Covid 19 - Help Guide Purpose The purpose of this form is to obtain consent from patients for Point of Care (POC) testing for COVID-19. This includes gathering information about...</p>
           <p><a href="/guides/034-consent-to-point-of-care-testing-poct-for-covid-19-physician-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Police Officer Forms</p>
           <h3>Consent To Search Form</h3>
-          <p>Consent To Search Form is a reusable police officer forms template with 34 fields. Use it as a starting point when you need a structured workflow rather than bu</p>
+          <p>Note: This form is designed to ensure that the person giving consent understands their rights and has given their consent freely and voluntarily. The officer and witness (if present) are also required to sign the form...</p>
           <p><a href="/guides/035-consent-to-search-form-police-officer-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Sponsorship Form Templates</p>
           <h3>Conservation Fundraiser Sponsorship Form</h3>
-          <p>Conservation Fundraiser Sponsorship Form is a reusable sponsorship form templates template with 30 fields. Use it as a starting point when you need a structured</p>
+          <p>Conservation Fundraiser Sponsorship Form - Help Guide Purpose The Conservation Fundraiser Sponsorship Form is a crucial document that helps us understand your contribution to our conservation efforts. By completing this...</p>
           <p><a href="/guides/041-conservation-fundraiser-sponsorship-form-sponsorship-form-templates.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Volunteer Registration Forms</p>
           <h3>Conservation Heroes Registration</h3>
-          <p>Conservation Heroes Registration is a reusable volunteer registration forms template with 35 fields. Use it as a starting point when you need a structured workf</p>
+          <p>Conservation Heroes Registration - Help Guide Purpose This form is designed to register volunteers for conservation activities. It helps us understand your contact information, motivation, availability, skills, and...</p>
           <p><a href="/guides/042-conservation-heroes-registration-volunteer-registration-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Order Forms</p>
           <h3>Conservation Tracking Devices Requisition Form</h3>
-          <p>Conservation Tracking Devices Requisition Form is a reusable order forms template with 37 fields. Use it as a starting point when you need a structured workflow</p>
+          <p>Conservation Tracking Devices Requisition Form - Help Guide Purpose This form is used to submit a request for conservation tracking devices. It is required for all researchers and scientists to provide accurate and...</p>
           <p><a href="/guides/043-conservation-tracking-devices-requisition-form-order-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Signup Forms</p>
           <h3>Consignment Sale Sign Up Form</h3>
-          <p>Consignment Sale Sign Up Form is a reusable signup forms template with 32 fields. Use it as a starting point when you need a structured workflow rather than bui</p>
+          <p>Consignment Sale Sign Up Form - Help Guide Purpose This form is for consignors (vendors) to sign up for a consignment sale event. It is used to collect information about the consignor, their sale event preferences, and...</p>
           <p><a href="/guides/048-consignment-sale-sign-up-form-signup-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Payment Forms</p>
           <h3>Construction Services Payment Form</h3>
-          <p>Construction Services Payment Form is a reusable payment forms template with 31 fields. Use it as a starting point when you need a structured workflow rather th</p>
+          <p>Note: Ensure all fields that are marked as required are filled out before submission.</p>
           <p><a href="/guides/031-construction-services-payment-form-payment-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Tracking Forms</p>
           <h3>Construction Time Sheet Form</h3>
-          <p>Construction Time Sheet Form is a reusable tracking forms template with 39 fields. Use it as a starting point when you need a structured workflow rather than bu</p>
+          <p>Construction Time Sheet Form - Help Guide Purpose The Construction Time Sheet Form is used to track employee work hours and pay periods for a week-long period. It includes fields for employee and supervisor signatures...</p>
           <p><a href="/guides/045-construction-time-sheet-form-tracking-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Real Estate Feedback Forms</p>
           <h3>Construction Waiver Form</h3>
-          <p>Construction Waiver Form is a reusable real estate feedback forms template with 30 fields. Use it as a starting point when you need a structured workflow rather</p>
+          <p>Please ensure that all information is accurate and complete before submitting the form. If you have any questions or concerns, please don&#x27;t hesitate to reach out to us.</p>
           <p><a href="/guides/049-construction-waiver-form-real-estate-feedback-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Quote Forms</p>
-          <h3>Consulting Proposal</h3>
-          <p>Consulting Proposal is a reusable quote forms template with 37 fields. Use it as a starting point when you need a structured workflow rather than building a for</p>
+          <h3>Consulting Proposal Intake Form</h3>
+          <p>Turn an early consulting opportunity into a proposal brief covering the business problem, outcomes, scope, stakeholders, timing, budget, and decision path.</p>
           <p><a href="/guides/022-consulting-proposal-quote-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Report Forms</p>
           <h3>Content Engagement Monthly Metrics Report</h3>
-          <p>&lt;thinking&gt; To create a user-facing help guide for this form, I&#x27;ll first need to determine the purpose and scope of the &quot;Content Engagement Monthly Metrics Repor</p>
+          <p>&lt;thinking&gt; To create a user-facing help guide for this form, I&#x27;ll first need to determine the purpose and scope of the &quot;Content Engagement Monthly Metrics Report&quot; form. Based on the input schema, it appears that this...</p>
           <p><a href="/guides/028-content-engagement-monthly-metrics-report-report-forms.html">Read guide</a></p>
         </article>
 
         <article class="card">
           <p class="pill">Real Estate Forms</p>
           <h3>Contract To Close</h3>
-          <p>Contract To Close is a reusable real estate forms template with 40 fields. Use it as a starting point when you need a structured workflow rather than building a</p>
+          <p>Contract To Close - Help Guide Purpose The Contract To Close form is used to collect essential details about a real estate transaction, including buyer and seller information, property details, financing, and closing...</p>
           <p><a href="/guides/050-contract-to-close-real-estate-forms.html">Read guide</a></p>
         </article>
 
     </section>
     <nav class="pager" aria-label="Guide pages"><a href="/guides/page-5.html">&laquo; Prev</a><a href="/guides/">1</a><a href="/guides/page-2.html">2</a><a href="/guides/page-3.html">3</a><a href="/guides/page-4.html">4</a><a href="/guides/page-5.html">5</a><span class="current">6</span><a href="/guides/page-7.html">7</a><a href="/guides/page-8.html">8</a><a href="/guides/page-7.html">Next &raquo;</a></nav>
   </main>
+
   <footer>
     <div class="wrap small">
       <p>GIC Forms publishes YAML form templates, guides, and deployment resources for data collection workflows. Forms are licensed under CC BY 4.0 and code is licensed under MIT.</p>

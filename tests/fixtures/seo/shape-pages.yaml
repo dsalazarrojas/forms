@@ -1,0 +1,47 @@
+inputSchema:
+  type: object
+  properties:
+    title: Spill Fixture Form
+    pages:
+    - id: 1
+      name: section_a
+      label: Reporter Details
+      hint: Who is filing this report
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: substance
+      label: Substance Name
+      hint: Name of spilled substance
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: category
+      label: Substance Category
+      hint: Type of substance
+      type: select_one
+      options: [Acid, Base, Solvent, Oil, Fuel, Pesticide, Heavy metal, Organic compound, Gas, Other]
+      required: true
+    - id: 4
+      name: containment
+      label: Containment Status
+      hint: ''
+      type: select_one
+      options: [Contained, Not contained]
+      required: false
+    - id: 5
+      name: photo
+      label: Scene Photo
+      hint: ''
+      type: image
+      options: []
+      required: false
+    - id: 6
+      name: where
+      label: Spill Location
+      hint: ''
+      type: geopoint
+      options: []
+      required: true
