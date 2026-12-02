@@ -3,6 +3,10 @@ name: Deploy to Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'growth/**'
+      - 'scripts/fetch_*.mjs'
+      - '.gitignore'
   workflow_dispatch:
 
 permissions:
@@ -44,6 +48,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+      - name: Wait for artifact metadata indexing
+        run: sleep 10
 
       - id: deployment
         uses: actions/deploy-pages@v4
