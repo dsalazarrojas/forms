@@ -21,6 +21,16 @@ const REVIEW_PROFILE = process.env.ASC_REVIEW_PROFILE || 'testflight';
 const mxDay = offset => new Date(Date.now() - 6 * 3600e3 - offset * 86400e3).toISOString().slice(0, 10);
 const todayStr = mxDay(0);
 
+// ISO 8601 week (YYYYWW), the same shape GA4 returns for `yearWeek`.
+function isoWeekOf(dateStr) {
+  const d = new Date(`${dateStr}T00:00:00Z`);
+  const day = d.getUTCDay() || 7;
+  d.setUTCDate(d.getUTCDate() + 4 - day);
+  const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+  const week = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+  return `${d.getUTCFullYear()}${String(week).padStart(2, '0')}`;
+}
+
 const APPS = [
   { id: '1485932698', name: 'GIC Collect', suite: 'giccollect' },
   { id: '6754113283', name: 'GIC XLSForm Creation', suite: 'giccollect' },
@@ -246,6 +256,16 @@ function fetchSubscriptionEvents(days = EVENT_WINDOW_DAYS) {
   const inPaidClusters = paidClusters.reduce((n, c) => n + c.starts, 0);
   const byCountry = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, 15);
 
+  // Week × country for the activity view (merged with GA4 by build_activity_weekly.mjs).
+  const weekMap = new Map();
+  const weekRow = (week, country) => {
+    const key = `${week}|${country}`;
+    if (!weekMap.has(key)) weekMap.set(key, { week, country, trials: 0, firstPaid: 0 });
+    return weekMap.get(key);
+  };
+  for (const r of starts.trials) weekRow(isoWeekOf(r.date), r.country).trials += r.qty;
+  for (const r of starts.paid) weekRow(isoWeekOf(r.date), r.country).firstPaid += r.qty;
+
   return {
     days,
     teamWindowDays: TEAM_WINDOW_DAYS,
@@ -257,6 +277,7 @@ function fetchSubscriptionEvents(days = EVENT_WINDOW_DAYS) {
     retryRecoveryRate: resolved > 0 ? Number(((100 * acc.recovered) / resolved).toFixed(1)) : null,
     firstPaidByCountry: byCountry(paidByCountry),
     trialsByCountry: byCountry(trialByCountry),
+    weeklyByCountry: [...weekMap.values()].sort((a, b) => b.week.localeCompare(a.week) || (b.trials + b.firstPaid) - (a.trials + a.firstPaid)),
     teamSignals: {
       windowDays: TEAM_WINDOW_DAYS,
       paidStartsInWindow: totalPaid,

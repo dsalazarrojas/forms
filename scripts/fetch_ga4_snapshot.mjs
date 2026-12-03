@@ -106,8 +106,57 @@ async function runReport(token, propertyPath, payload) {
   }));
 }
 
+const APP_PROPERTY = process.env.GA4_APP_PROPERTY || 'properties/422954061';
+const WEEKS = Math.min(26, Math.max(4, parseInt(process.env.GA4_WEEKS || '12', 10) || 12));
+
+// Weekly activity by country for the app property. This is how a campaign peak shows up
+// (several users, same country, same week, real submissions) without any new event.
+async function fetchCountryWeekly(token, prop, weeks = WEEKS) {
+  const dateRanges = [{ startDate: `${weeks * 7}daysAgo`, endDate: 'today' }];
+  // countryId = ISO-3166 alpha-2, the same code Apple reports, so the merge with ASC
+  // (which uses 'NG', 'SC', …) works. `country` would give "Nigeria" and never match.
+  const dims = [{ name: 'yearWeek' }, { name: 'countryId' }];
+  const evFilter = name => ({ filter: { fieldName: 'eventName', stringFilter: { matchType: 'EXACT', value: name } } });
+  const [base, capture, submit] = await Promise.all([
+    runReport(token, prop.property, {
+      dateRanges, dimensions: dims, limit: 5000,
+      metrics: [{ name: 'activeUsers' }, { name: 'newUsers' }, { name: 'sessions' }],
+      orderBys: [{ dimension: { dimensionName: 'yearWeek' }, desc: true }],
+    }),
+    runReport(token, prop.property, {
+      dateRanges, dimensions: dims, limit: 5000,
+      metrics: [{ name: 'totalUsers' }], dimensionFilter: evFilter('NewInstances'),
+    }),
+    runReport(token, prop.property, {
+      dateRanges, dimensions: dims, limit: 5000,
+      metrics: [{ name: 'totalUsers' }], dimensionFilter: evFilter('SendInstances'),
+    }),
+  ]);
+  if (!Array.isArray(base)) return { weeks, error: base?.error || 'country weekly failed' };
+
+  const map = new Map();
+  const touch = (week, country) => {
+    const key = `${week}|${country}`;
+    if (!map.has(key)) map.set(key, { week, country, users: 0, newUsers: 0, sessions: 0, captureUsers: 0, submitUsers: 0 });
+    return map.get(key);
+  };
+  for (const r of base) {
+    const [week, country] = r.dims;
+    const row = touch(week, country);
+    row.users = r.metrics[0] || 0;
+    row.newUsers = r.metrics[1] || 0;
+    row.sessions = r.metrics[2] || 0;
+  }
+  if (Array.isArray(capture)) for (const r of capture) touch(r.dims[0], r.dims[1]).captureUsers = r.metrics[0] || 0;
+  if (Array.isArray(submit)) for (const r of submit) touch(r.dims[0], r.dims[1]).submitUsers = r.metrics[0] || 0;
+
+  const rows = [...map.values()].filter(r => r.users > 0).sort((a, b) => b.week.localeCompare(a.week) || b.users - a.users);
+  return { weeks, from: rows.length ? rows[rows.length - 1].week : null, to: rows.length ? rows[0].week : null, rows };
+}
+
 async function fetchPropertyReport(token, prop) {
-  const [summary, events, sources, screens] = await Promise.all([
+  const isApp = prop.property === APP_PROPERTY;
+  const [summary, events, sources, screens, countryWeekly] = await Promise.all([
     runReport(token, prop.property, {
       metrics: [{ name: 'activeUsers' }, { name: 'sessions' }, { name: 'eventCount' }],
     }),
@@ -115,7 +164,7 @@ async function fetchPropertyReport(token, prop) {
       dimensions: [{ name: 'eventName' }],
       metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }],
       orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }],
-      limit: 30,
+      limit: 250,
     }),
     runReport(token, prop.property, {
       dimensions: [{ name: 'sessionSourceMedium' }],
@@ -129,6 +178,7 @@ async function fetchPropertyReport(token, prop) {
       orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
       limit: 20,
     }),
+    isApp ? fetchCountryWeekly(token, prop) : Promise.resolve(null),
   ]);
 
   const totalsRow = Array.isArray(summary) && summary[0] ? summary[0].metrics : [0, 0, 0];
@@ -148,6 +198,7 @@ async function fetchPropertyReport(token, prop) {
     topScreens: Array.isArray(screens)
       ? screens.map(r => ({ screen: r.dims[0], views: r.metrics[0], users: r.metrics[1] }))
       : screens,
+    ...(countryWeekly ? { countryWeekly } : {}),
   };
 }
 
