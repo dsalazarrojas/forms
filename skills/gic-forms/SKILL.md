@@ -1,3 +1,8 @@
+---
+name: gic-forms
+description: Generate, publish, share, revise, and retrieve responses to questionnaires on GIC Forms and supported external platforms.
+---
+
 # GIC Forms Skill
 
 Create, publish, revise, collect, import, and send GIC Forms with the zero-dependency CLI.
@@ -14,6 +19,12 @@ Create, publish, revise, collect, import, and send GIC Forms with the zero-depen
 > when you deploy to or transform with your own Cloudflare account, and — on the
 > web — short-lived tokens issued after Stripe checkout. Credentials you bring
 > stay on your machine or in your browser; GIC never stores them server-side.
+
+## Publish from one instruction
+
+For a request to generate and publish, run the bundled CLI once:
+`node scripts/gic-forms.js generate-publish "Survey prompt" --to gic`.
+The default destination is GIC. For tally, kobo, ona, or formbricks, supply the chosen provider's token in GIC_DESTINATION_TOKEN in the execution environment. For cloudflare, supply GIC_DESTINATION_TOKEN, CLOUDFLARE_ACCOUNT_ID and GIC_RESPONSES_PASSWORD. For Kobo EU, set GIC_KOBO_SERVER. Return the respondent URL. The CLI retains the hosted management token locally. For a request to draft only, use create without publication.
 
 ## Commands
 

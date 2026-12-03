@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publish a questionnaire · GIC Forms</title>
+<style>
+:root{font:17px system-ui;color:#17252f;background:#f5f7f8}main{max-width:34rem;margin:4vh auto;padding:1.5rem}label{display:block;margin:1rem 0 .4rem}input,textarea,select,button{box-sizing:border-box;font:inherit;width:100%;padding:.75rem;border:1px solid #9daeb4;border-radius:.5rem;background:white}button{margin-top:1rem;background:#155466;color:white;font-weight:600}button:disabled{opacity:.6}a{overflow-wrap:anywhere}
+</style></head><body><main><h1>Publish a questionnaire</h1>
+<form id="composer"><label for="prompt">Describe the questionnaire</label><textarea id="prompt" required rows="4"></textarea>
+<label for="destination">Publish to</label><select id="destination"><option value="gic">GIC Forms</option><option value="cloudflare">My Cloudflare account</option><option value="tally">Tally</option><option value="kobo">KoboToolbox</option><option value="ona">Ona</option><option value="formbricks">Formbricks</option></select>
+<div id="authentication" hidden><label for="token">Destination API token</label><input type="password" id="token" autocomplete="off"></div>
+<div id="cloud" hidden><label for="account">Cloudflare account ID</label><input id="account"><label for="password">Password for viewing responses</label><input type="password" id="password" minlength="10"></div>
+<button id="publish">Generate and publish</button></form>
+<p role="status" id="status"></p><a id="result" hidden></a><button type="button" id="share" hidden>Share link</button>
+</main>
+<script src="docs/assets/deploy-integrations.js"></script><script src="docs/assets/quick-publish.js"></script></body></html>

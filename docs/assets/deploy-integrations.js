@@ -836,6 +836,7 @@
     createGoogleSheet,
     // AI
     aiCreate,
+    generateAndPublish: payload => fetchAuthedBridgeJson('/ai/publish', payload, {}, true),
     aiCreateStream,
     checkBridgeHealth,
     getLastAiDiagnostics: () => _lastAiDiagnostics ? { ..._lastAiDiagnostics } : null,
