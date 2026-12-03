@@ -1351,6 +1351,7 @@ Environment variables:
   GIC_BRIDGE_URL  Optional. Override bridge URL.
 
   Commands (user):
+  generate-publish "<idea>" [--to gic|cloudflare|tally|kobo|ona|formbricks]
   create       "<idea>" [--publish] [--title <title>]
   revise       <formId> "<instruction>" [--mgmt-token <token>]
   results      <formId> [--mgmt-token <token>]
@@ -1389,6 +1390,27 @@ Commands (admin — requires gic_admin_* key):
   let result;
 
   switch (command) {
+    case 'generate-publish': {
+      const destination = flags.to || 'gic';
+      const tokenFields = { cloudflare: 'apiToken', tally: 'tallyToken', kobo: 'koboToken', ona: 'onaToken', formbricks: 'formbricksKey' };
+      if (!positional[0]) throw new Error('Provide a questionnaire prompt');
+      const credentials = {};
+      if (destination !== 'gic') {
+        if (!Object.hasOwn(tokenFields, destination)) throw new Error('Unsupported destination: ' + destination);
+        if (!process.env.GIC_DESTINATION_TOKEN) throw new Error('Set GIC_DESTINATION_TOKEN');
+        credentials[tokenFields[destination]] = process.env.GIC_DESTINATION_TOKEN;
+        if (destination === 'cloudflare') {
+          credentials.accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
+          credentials.password = process.env.GIC_RESPONSES_PASSWORD;
+          if (!credentials.accountId || !credentials.password) throw new Error('Set CLOUDFLARE_ACCOUNT_ID and GIC_RESPONSES_PASSWORD');
+        }
+        if (destination === 'kobo' && process.env.GIC_KOBO_SERVER) credentials.koboServer = process.env.GIC_KOBO_SERVER;
+      }
+      const publication = await bridgePost('/ai/publish', { prompt: positional[0], destination, credentials });
+      if (publication.mgmtToken) storeMgmtToken(publication.formId, publication.mgmtToken);
+      result = { url: publication.url, id: publication.formId || publication.externalId };
+      break;
+    }
     case 'create':
       result = await highLevelCreate(positional[0], { publish: Boolean(flags.publish), title: flags.title });
       if (result.publish && result.publish.formId && result.publish.mgmtToken) storeMgmtToken(result.publish.formId, result.publish.mgmtToken);
