@@ -143,16 +143,52 @@ function fetchSubscriptionsSummary() {
 
 // Rolling window of SUBSCRIPTION_EVENT reports: separates new paid starts, renewals,
 // voluntary cancellations and the billing-retry leak (the metric that decides growth).
+// It also detects "team signals": 3+ starts in the same country inside 7 days, which is
+// how a group/campaign buys (several devices, same week), without needing app logs.
+const TEAM_WINDOW_DAYS = Math.min(180, Math.max(28, parseInt(process.env.ASC_TEAM_DAYS || '90', 10) || 90));
+
+// Apple groups identical rows and reports how many subscribers they cover in `Quantity`.
+// Counting rows instead of quantities understates trials, cancels and retries.
+function qtyOf(r) {
+  const n = parseInt(r['Quantity'], 10);
+  return Number.isFinite(n) && n > 0 ? n : 1;
+}
+
+function bestClusterWindow(list, gapDays = 7, minCount = 3) {
+  const dates = [...new Set(list.map(r => r.date))].sort();
+  let best = null;
+  for (let i = 0; i < dates.length; i++) {
+    const end = new Date(Date.parse(dates[i]) + gapDays * 864e5).toISOString().slice(0, 10);
+    const inWindow = list.filter(r => r.date >= dates[i] && r.date <= end);
+    const count = inWindow.reduce((n, r) => n + (r.qty || 1), 0);
+    if (!best || count > best.count) best = { from: dates[i], to: end, count, rows: inWindow };
+  }
+  if (!best || best.count < minCount) return null;
+  const plans = {};
+  for (const r of best.rows) plans[r.plan || '?'] = (plans[r.plan || '?'] || 0) + (r.qty || 1);
+  return { starts: best.count, rows: best.rows.length, from: best.from, to: best.to, plans };
+}
+
+function clusterByCountry(rows, gapDays = 7, minCount = 3) {
+  const by = new Map();
+  for (const r of rows) {
+    if (!by.has(r.country)) by.set(r.country, []);
+    by.get(r.country).push(r);
+  }
+  const out = [];
+  for (const [country, list] of by) {
+    const c = bestClusterWindow(list, gapDays, minCount);
+    if (c) out.push({ country, ...c });
+  }
+  return out.sort((a, b) => b.starts - a.starts);
+}
+
 function fetchSubscriptionEvents(days = EVENT_WINDOW_DAYS) {
-  const acc = {
-    trialsStarted: 0, firstPaid: 0, renewals: 0, recovered: 0,
-    enteredRetry: 0, canceledFromRetry: 0, voluntaryCancels: 0,
-    reactivations: 0, refunds: 0,
-  };
-  const byCountry = {};
+  const maxDays = Math.max(days, TEAM_WINDOW_DAYS);
+  const rowsInWindow = [];
   const covered = [];
   const skipped = [];
-  for (let off = 2; off < 2 + days; off++) {
+  for (let off = 2; off < 2 + maxDays; off++) {
     const date = mxDay(off);
     const report = downloadSalesReport('SUBSCRIPTION_EVENT', 'SUMMARY', date, 'evt');
     if (!report.ok) {
@@ -161,32 +197,74 @@ function fetchSubscriptionEvents(days = EVENT_WINDOW_DAYS) {
     }
     covered.push(date);
     for (const r of report.rows) {
-      const ev = r['Event'] || '';
-      const country = r['Country'] || '??';
-      if (ev === 'Start Introductory Offer') acc.trialsStarted += 1;
-      else if (ev === 'Paid Subscription from Introductory Offer' || ev === 'Paid Subscription from Promotional Offer' || ev === 'Subscribe') acc.firstPaid += 1;
-      else if (ev === 'Renew') acc.renewals += 1;
-      else if (ev === 'Renewal from Billing Retry') acc.recovered += 1;
-      else if (ev === 'Canceled from Billing Retry') acc.canceledFromRetry += 1;
-      else if (ev === 'Cancel') acc.voluntaryCancels += 1;
-      else if (ev === 'Refund') acc.refunds += 1;
-      if (ev.startsWith('Reactivat')) acc.reactivations += 1;
-      if (ev.startsWith('Billing Retry')) acc.enteredRetry += 1;
-      if (ev === 'Start Introductory Offer' || ev.startsWith('Paid Subscription') || ev === 'Subscribe') {
-        byCountry[country] = (byCountry[country] || 0) + 1;
-      }
+      rowsInWindow.push({
+        date,
+        event: r['Event'] || '',
+        country: r['Country'] || '??',
+        plan: r['Subscription Name'] || '',
+        qty: qtyOf(r),
+      });
     }
   }
+
+  const retentionFrom = mxDay(days + 1);
+  const acc = {
+    trialsStarted: 0, firstPaid: 0, renewals: 0, recovered: 0,
+    enteredRetry: 0, canceledFromRetry: 0, voluntaryCancels: 0,
+    reactivations: 0, refunds: 0,
+  };
+  const starts = { paid: [], trials: [] };
+  const paidByCountry = {}, trialByCountry = {};
+
+  for (const r of rowsInWindow) {
+    const ev = r.event;
+    const q = r.qty;
+    const inRetention = r.date >= retentionFrom;
+    if (ev === 'Start Introductory Offer') {
+      if (inRetention) acc.trialsStarted += q;
+      starts.trials.push(r);
+      if (inRetention) trialByCountry[r.country] = (trialByCountry[r.country] || 0) + q;
+    } else if (ev === 'Paid Subscription from Introductory Offer' || ev === 'Paid Subscription from Promotional Offer' || ev === 'Subscribe') {
+      if (inRetention) acc.firstPaid += q;
+      starts.paid.push(r);
+      if (inRetention) paidByCountry[r.country] = (paidByCountry[r.country] || 0) + q;
+    }
+    else if (ev === 'Renew') { if (inRetention) acc.renewals += q; }
+    else if (ev === 'Renewal from Billing Retry') { if (inRetention) acc.recovered += q; }
+    else if (ev === 'Canceled from Billing Retry') { if (inRetention) acc.canceledFromRetry += q; }
+    else if (ev === 'Cancel') { if (inRetention) acc.voluntaryCancels += q; }
+    else if (ev === 'Refund') { if (inRetention) acc.refunds += q; }
+    if (inRetention && ev.startsWith('Reactivat')) acc.reactivations += q;
+    if (inRetention && ev.startsWith('Billing Retry')) acc.enteredRetry += q;
+  }
+
   const resolved = acc.recovered + acc.canceledFromRetry;
+  const paidClusters = clusterByCountry(starts.paid);
+  const trialClusters = clusterByCountry(starts.trials);
+  const totalPaid = starts.paid.reduce((n, r) => n + r.qty, 0);
+  const totalTrials = starts.trials.reduce((n, r) => n + r.qty, 0);
+  const inPaidClusters = paidClusters.reduce((n, c) => n + c.starts, 0);
+  const byCountry = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, 15);
+
   return {
     days,
+    teamWindowDays: TEAM_WINDOW_DAYS,
     from: covered.length ? covered[covered.length - 1] : null,
     to: covered.length ? covered[0] : null,
     daysCovered: covered.length,
     daysSkipped: skipped.length,
     ...acc,
     retryRecoveryRate: resolved > 0 ? Number(((100 * acc.recovered) / resolved).toFixed(1)) : null,
-    paidStartsByCountry: Object.entries(byCountry).sort((a, b) => b[1] - a[1]).slice(0, 15),
+    firstPaidByCountry: byCountry(paidByCountry),
+    trialsByCountry: byCountry(trialByCountry),
+    teamSignals: {
+      windowDays: TEAM_WINDOW_DAYS,
+      paidStartsInWindow: totalPaid,
+      trialsInWindow: totalTrials,
+      clusters: paidClusters.slice(0, 10),
+      clusterSharePct: totalPaid > 0 ? Number(((100 * inPaidClusters) / totalPaid).toFixed(1)) : null,
+      trialClusters: trialClusters.slice(0, 10),
+    },
   };
 }
 
@@ -275,8 +353,18 @@ function main() {
   }
   if (subscriptionEvents.daysCovered > 0) {
     console.log(
-      `Retención ${subscriptionEvents.days}d (${subscriptionEvents.from} → ${subscriptionEvents.to}): trials=${subscriptionEvents.trialsStarted}, primerPago=${subscriptionEvents.firstPaid}, retryIn=${subscriptionEvents.enteredRetry}, recuperados=${subscriptionEvents.recovered}, perdidos=${subscriptionEvents.canceledFromRetry} (recuperación ${subscriptionEvents.retryRecoveryRate ?? '—'}%), cancels=${subscriptionEvents.voluntaryCancels}, reactivaciones=${subscriptionEvents.reactivations}, refunds=${subscriptionEvents.refunds}\n`
+      `Retención ${subscriptionEvents.days}d (${subscriptionEvents.from} → ${subscriptionEvents.to}): trials=${subscriptionEvents.trialsStarted}, primerPago=${subscriptionEvents.firstPaid}, retryIn=${subscriptionEvents.enteredRetry}, recuperados=${subscriptionEvents.recovered}, perdidos=${subscriptionEvents.canceledFromRetry} (recuperación ${subscriptionEvents.retryRecoveryRate ?? '—'}%), cancels=${subscriptionEvents.voluntaryCancels}, reactivaciones=${subscriptionEvents.reactivations}, refunds=${subscriptionEvents.refunds}`
     );
+    const ts = subscriptionEvents.teamSignals;
+    const fmt = c => `${c.country} ${c.starts} (${c.from}→${c.to})`;
+    console.log(
+      `Equipos ${ts.windowDays}d: ${subscriptionEvents.trialsStarted} trials y ${subscriptionEvents.firstPaid} primeros pagos (ventana ${ts.windowDays}d: ${ts.trialsInWindow} y ${ts.paidStartsInWindow}); ${ts.clusterSharePct ?? 0}% de los pagos en grupos de 3+ en 7 días${ts.clusters.length ? ' — ' + ts.clusters.slice(0, 5).map(fmt).join(' | ') : ''}`
+    );
+    if (ts.trialClusters.length) {
+      console.log(`Trials en grupo: ${ts.trialClusters.slice(0, 4).map(fmt).join(' | ')}\n`);
+    } else {
+      console.log('');
+    }
   } else {
     console.log(`Retención ${subscriptionEvents.days}d: sin reportes de eventos disponibles (${subscriptionEvents.daysSkipped} fechas vacías)\n`);
   }
