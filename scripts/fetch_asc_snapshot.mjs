@@ -155,7 +155,7 @@ function fetchSubscriptionsSummary() {
 // voluntary cancellations and the billing-retry leak (the metric that decides growth).
 // It also detects "team signals": 3+ starts in the same country inside 7 days, which is
 // how a group/campaign buys (several devices, same week), without needing app logs.
-const TEAM_WINDOW_DAYS = Math.min(180, Math.max(28, parseInt(process.env.ASC_TEAM_DAYS || '90', 10) || 90));
+const TEAM_WINDOW_DAYS = Math.min(120, Math.max(28, parseInt(process.env.ASC_TEAM_DAYS || '56', 10) || 56));
 
 // Apple groups identical rows and reports how many subscribers they cover in `Quantity`.
 // Counting rows instead of quantities understates trials, cancels and retries.
@@ -197,25 +197,31 @@ function fetchSubscriptionEvents(days = EVENT_WINDOW_DAYS) {
   const maxDays = Math.max(days, TEAM_WINDOW_DAYS);
   const rowsInWindow = [];
   const covered = [];
-  const skipped = [];
-  for (let off = 2; off < 2 + maxDays; off++) {
-    const date = mxDay(off);
-    const report = downloadSalesReport('SUBSCRIPTION_EVENT', 'SUMMARY', date, 'evt');
-    if (!report.ok) {
-      skipped.push(date);
-      continue;
-    }
-    covered.push(date);
-    for (const r of report.rows) {
-      rowsInWindow.push({
-        date,
-        event: r['Event'] || '',
-        country: r['Country'] || '??',
-        plan: r['Subscription Name'] || '',
-        qty: qtyOf(r),
-      });
+  const dates = [];
+  for (let off = 2; off < 2 + maxDays; off++) dates.push(mxDay(off));
+
+  // Apple lags or times out on individual days; skipping them silently undercounts every
+  // metric (24 of 90 days were lost before this retry pass).
+  const ok = new Set();
+  for (let attempt = 0; attempt < 2; attempt++) {
+    for (const date of dates) {
+      if (ok.has(date)) continue;
+      const report = downloadSalesReport('SUBSCRIPTION_EVENT', 'SUMMARY', date, 'evt');
+      if (!report.ok) continue;
+      ok.add(date);
+      covered.push(date);
+      for (const r of report.rows) {
+        rowsInWindow.push({
+          date,
+          event: r['Event'] || '',
+          country: r['Country'] || '??',
+          plan: r['Subscription Name'] || '',
+          qty: qtyOf(r),
+        });
+      }
     }
   }
+  const skipped = dates.filter(d => !ok.has(d));
 
   const retentionFrom = mxDay(days + 1);
   const acc = {
