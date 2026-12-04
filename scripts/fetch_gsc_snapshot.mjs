@@ -164,6 +164,12 @@ async function main() {
     } catch {}
   }
 
+  // Keep configured hosts visible in the snapshot even before they have data.
+  // excel.gic.mx is a new storefront: it should show as 0, not disappear.
+  for (const target of TARGET_HOSTS) {
+    if (!hostCounts[target.host]) hostCounts[target.host] = { clicks: 0, impressions: 0, pages: 0 };
+  }
+
   const reports = {};
   for (const target of TARGET_HOSTS) {
     reports[target.key] = await fetchHostReport(token, target);
