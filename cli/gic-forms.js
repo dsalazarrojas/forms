@@ -8,6 +8,7 @@
  *
  * Usage (as CLI):
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js createForm "My prompt"
+ *   CF_ACCOUNT_ID=... CF_API_TOKEN=... GIC_RESPONSES_PASSWORD=... node cli/gic-forms.js deploy-cloudflare ./form.yaml   (free, no GIC key)
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js validateForm ./form.yaml
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js deployToTally ./form.yaml --tally-token $TALLY_TOKEN
  *   GIC_API_KEY=gic_admin_xxx node cli/gic-forms.js adminCreateKey --label "Maria" --plan business --note "sister"
@@ -910,6 +911,159 @@ function parseYamlToForm(yamlText) {
   return form;
 }
 
+// Free path: deploy straight to the user's own Cloudflare account -------------
+// No GIC account, key, or bridge involved. The Worker generator is the same browser
+// code the site uses (docs/assets/cloudflare-worker.js); it runs here in a vm sandbox
+// and the Cloudflare REST API is called directly (Node has no CORS restriction).
+const CF_API_BASE = 'https://api.cloudflare.com/client/v4';
+const ASSET_BASE_URL = 'https://forms.gic.mx/docs/assets';
+const CF_SETUP_HELP = [
+  'Cloudflare credentials are missing. The free path needs your own Cloudflare account (no GIC account or key):',
+  '  1. Sign up free at https://dash.cloudflare.com and copy your Account ID (Workers & Pages overview, right sidebar).',
+  '  2. My Profile > API Tokens > Create Token > Create Custom Token, with permissions:',
+  '       Account · Workers Scripts · Edit    and    Account · D1 · Edit',
+  '  3. export CF_ACCOUNT_ID=<account id>  CF_API_TOKEN=<token>  GIC_RESPONSES_PASSWORD="<10+ char password for /responses>"',
+  'Then re-run: gic-forms deploy-cloudflare form.yaml'
+].join('\n');
+const QUESTIONS_NEEDING_OPTIONS = new Set(['select_one', 'select_multiple']);
+
+/** Offline structural validation (no bridge call). Returns { valid, errors, form }. */
+function validateFormLocal(yamlText) {
+  const errors = [];
+  let form = null;
+  try { form = parseYamlToForm(yamlText); } catch (err) { errors.push('Could not parse YAML: ' + err.message); }
+  if (form) {
+    const known = new Set(GICQuestionSchema.QUESTION_TYPES.map(type => type.value));
+    if (!form.title || form.title === 'Untitled Survey') errors.push('Missing top-level "title".');
+    if (!form.questions.length) errors.push('No questions found. Use a "pages:" (or "questions:") list of items with name, label, and type.');
+    const seen = new Set();
+    form.questions.forEach((question, index) => {
+      const where = `Question ${index + 1} (${question.name || question.label || 'unnamed'})`;
+      if (!question.label) errors.push(`${where}: missing "label".`);
+      if (!known.has(question.type)) errors.push(`${where}: unknown type "${question.type}".`);
+      if (QUESTIONS_NEEDING_OPTIONS.has(question.type) && !(question.options || []).length) errors.push(`${where}: ${question.type} needs at least one option.`);
+      if (question.name) {
+        if (seen.has(question.name)) errors.push(`${where}: duplicate name "${question.name}".`);
+        seen.add(question.name);
+      }
+    });
+  }
+  return { valid: errors.length === 0, errors, form };
+}
+
+async function loadBrowserAsset(file, options = {}) {
+  const dirs = options.assetDirs || [
+    path.join(__dirname, '..', 'docs', 'assets'),
+    path.join(__dirname, 'assets'),
+    path.join(__dirname, '..', 'shared'),
+    __dirname
+  ];
+  for (const dir of dirs) {
+    const candidate = path.join(dir, file);
+    if (fs.existsSync(candidate)) return fs.readFileSync(candidate, 'utf8');
+  }
+  const fetchImpl = options.fetch || globalThis.fetch;
+  const base = (options.assetBase || process.env.GIC_ASSET_BASE || ASSET_BASE_URL).replace(/\/$/, '');
+  if (typeof fetchImpl !== 'function') throw new Error(`Cannot find ${file} next to the CLI and no fetch is available (Node 18+ required).`);
+  const response = await fetchImpl(`${base}/${file}`);
+  if (!response.ok) throw new Error(`Could not download ${file} from ${base} (HTTP ${response.status}).`);
+  return response.text();
+}
+
+/** Loads the browser Worker generator (yaml-codec, gic-expr, cloudflare-worker) into a vm sandbox. */
+async function loadCloudflareHost(options = {}) {
+  const vm = require('vm');
+  const sources = {};
+  for (const file of ['yaml-codec.js', 'gic-expr.js', 'cloudflare-worker.js']) sources[file] = await loadBrowserAsset(file, options);
+  const sandbox = { console, URL, TextEncoder, TextDecoder, btoa, atob, FormData, Blob };
+  sandbox.window = { crypto: globalThis.crypto, location: { href: 'https://forms.gic.mx/' } };
+  sandbox.globalThis = sandbox;
+  vm.createContext(sandbox);
+  for (const file of ['yaml-codec.js', 'gic-expr.js', 'cloudflare-worker.js']) vm.runInContext(sources[file], sandbox, { filename: file });
+  if (!sandbox.window.GICCloudflareWorker) throw new Error('cloudflare-worker.js did not initialise.');
+  return sandbox.window.GICCloudflareWorker;
+}
+
+/** Direct Cloudflare REST calls shaped like the bridge ops the browser host expects. */
+function createCloudflareCaller(token, fetchImpl) {
+  const redact = text => String(text).split(token).join('[redacted]');
+  return async function cloudflareCall(op, params) {
+    const account = `${CF_API_BASE}/accounts/${encodeURIComponent(params.accountId)}`;
+    const headers = { Authorization: `Bearer ${token}` };
+    let method = 'GET';
+    let url;
+    let body;
+    if (op === 'd1_list') url = `${account}/d1/database?name=${encodeURIComponent(params.name)}&per_page=100`;
+    else if (op === 'd1_create') { method = 'POST'; url = `${account}/d1/database`; headers['Content-Type'] = 'application/json'; body = JSON.stringify({ name: params.name }); }
+    else if (op === 'subdomain_get') url = `${account}/workers/subdomain`;
+    else if (op === 'script_subdomain_enable') { method = 'POST'; url = `${account}/workers/scripts/${encodeURIComponent(params.workerName)}/subdomain`; headers['Content-Type'] = 'application/json'; body = JSON.stringify({ enabled: true }); }
+    else if (op === 'script_upload') {
+      method = 'PUT';
+      url = `${account}/workers/scripts/${encodeURIComponent(params.workerName)}`;
+      const form = new FormData();
+      form.append('metadata', JSON.stringify(params.metadata));
+      form.append(params.metadata.main_module, new Blob([params.script], { type: 'application/javascript+module' }), params.metadata.main_module);
+      body = form;
+    } else throw new Error(`Unsupported Cloudflare operation: ${op}`);
+    const response = await fetchImpl(url, { method, headers, body });
+    let payload = null;
+    try { payload = await response.json(); } catch (_) { payload = null; }
+    if (payload && Array.isArray(payload.errors)) payload.errors = payload.errors.map(item => ({ ...item, message: redact((item && item.message) || '') }));
+    return { status: response.status, ok: response.ok, body: payload || {} };
+  };
+}
+
+function slugifyWorkerName(text) {
+  return String(text || 'form').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/g, '') || 'form';
+}
+
+/**
+ * Deploy a local form YAML to the caller's own Cloudflare account (Worker + D1).
+ * options: { name, password, accountId, apiToken, fetch, assetDirs, assetBase }
+ */
+async function deployCloudflare(yamlOrPath, options = {}) {
+  const yaml = await resolveYamlInput(yamlOrPath);
+  const checked = validateFormLocal(yaml);
+  if (!checked.valid) {
+    const error = new Error('Form YAML is not valid:\n  - ' + checked.errors.join('\n  - '));
+    error.validation = checked.errors;
+    throw error;
+  }
+  const env = process.env;
+  const accountId = options.accountId || env.CF_ACCOUNT_ID || env.CLOUDFLARE_ACCOUNT_ID || '';
+  const apiToken = options.apiToken || env.CF_API_TOKEN || env.CLOUDFLARE_API_TOKEN || '';
+  const password = options.password || env.GIC_RESPONSES_PASSWORD || '';
+  if (!accountId || !apiToken) throw new Error(CF_SETUP_HELP);
+  if (!/^[0-9a-f]{32}$/i.test(accountId)) throw new Error('CF_ACCOUNT_ID should be the 32-character hex Account ID from the Cloudflare dashboard.');
+  if (!password) throw new Error('Set a password for the /responses page: pass --password or export GIC_RESPONSES_PASSWORD (at least 10 characters).');
+  const fetchImpl = options.fetch || globalThis.fetch;
+  if (typeof fetchImpl !== 'function') throw new Error('This command needs Node 18+ (global fetch).');
+  const name = String(options.name || slugifyWorkerName(checked.form.title)).toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{0,62}$/.test(name)) throw new Error('Worker name must be lowercase letters, digits and hyphens (max 63 characters).');
+
+  const host = await loadCloudflareHost({ ...options, fetch: fetchImpl });
+  if (password.length < host.OWNER_PASSWORD_MIN_LENGTH) throw new Error(`The responses password must be at least ${host.OWNER_PASSWORD_MIN_LENGTH} characters.`);
+  const script = host.createWorkerScript(checked.form, { yaml });
+  const call = createCloudflareCaller(apiToken, fetchImpl);
+  const deployed = await host.deployWorker({ cfRequest: call, accountId, apiToken, workerName: name, script, password, crypto: globalThis.crypto });
+  const base = deployed.subdomain ? `https://${name}.${deployed.subdomain}.workers.dev` : '';
+  const result = {
+    ok: true,
+    name,
+    title: checked.form.title,
+    questionCount: checked.form.questions.length,
+    url: base || null,
+    responsesUrl: base ? `${base}/responses` : null,
+    csvUrl: base ? `${base}/responses.csv` : null,
+    yamlUrl: base ? `${base}/form.yaml` : null,
+    database: deployed.database,
+    workersDevEnabled: deployed.workersDevEnabled
+  };
+  if (!base) result.note = 'Deployed, but the workers.dev subdomain could not be read. Open Workers & Pages in the Cloudflare dashboard (it asks you to pick a free *.workers.dev subdomain once), then open the Worker URL shown there.';
+  else if (!deployed.workersDevEnabled) result.note = `Deployed, but the workers.dev route could not be enabled automatically. Enable it in the dashboard under Workers & Pages > ${name} > Settings > Domains & Routes.`;
+  return result;
+}
+
 // Hosted lifecycle API -------------------------------------------------------
 function formRoute(action) { return `/forms/${action}`; }
 function responseRoute(action) { return `/forms/responses/${action}`; }
@@ -1346,8 +1500,14 @@ async function runCli(argv) {
   if (!command || command === 'help' || command === '--help') {
     console.log(`GIC Forms CLI
 
-Environment variables:
-  GIC_API_KEY     Required. Your API key (gic_live_* or gic_admin_*)
+Free path (no GIC account or key): write form YAML, then publish it on YOUR Cloudflare.
+  CF_ACCOUNT_ID, CF_API_TOKEN   Cloudflare Account ID + token (Workers Scripts:Edit, D1:Edit)
+  GIC_RESPONSES_PASSWORD        Password (10+ chars) for the /responses page
+  deploy-cloudflare <form.yaml|-> [--name <worker-name>] [--password <pw>]
+  validate-local    <form.yaml|->   (offline check, no network)
+
+Hosted GIC path and connectors:
+  GIC_API_KEY     Your API key (gic_live_* or gic_admin_*) for the commands below
   GIC_BRIDGE_URL  Optional. Override bridge URL.
 
   Commands (user):
@@ -1390,8 +1550,21 @@ Commands (admin — requires gic_admin_* key):
   let result;
 
   switch (command) {
+    case 'deploy-cloudflare':
+    case 'deployCloudflare':
+      result = await deployCloudflare(positional[0], { name: flags.name, password: typeof flags.password === 'string' ? flags.password : undefined });
+      break;
+    case 'validate-local':
+    case 'validateLocal': {
+      const checked = validateFormLocal(await resolveYamlInput(positional[0]));
+      result = { valid: checked.valid, errors: checked.errors, title: checked.form && checked.form.title, questionCount: checked.form ? checked.form.questions.length : 0 };
+      break;
+    }
     case 'generate-publish': {
       const destination = flags.to || 'gic';
+      if (destination === 'cloudflare' && !getApiKey()) {
+        throw new Error('generate-publish uses the GIC bridge and needs GIC_API_KEY. To publish on your own Cloudflare for free (no GIC account), write the form YAML yourself (see skills/gic-forms/examples/*.yaml) and run:\n  gic-forms deploy-cloudflare form.yaml\n' + CF_SETUP_HELP);
+      }
       const tokenFields = { cloudflare: 'apiToken', tally: 'tallyToken', kobo: 'koboToken', ona: 'onaToken', formbricks: 'formbricksKey' };
       if (!positional[0]) throw new Error('Provide a questionnaire prompt');
       const credentials = {};
@@ -1567,6 +1740,9 @@ module.exports = {
   createForm,
   editForm,
   validateForm,
+  deployCloudflare,
+  validateFormLocal,
+  loadCloudflareHost,
   deployToTally,
   deployToFormbricks,
   uploadToONA,

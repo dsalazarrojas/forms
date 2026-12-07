@@ -1,204 +1,159 @@
+---
+name: gic-forms
+description: Create, validate, and publish forms, surveys, questionnaires, and XLSForm-compatible data collection for free on your own Cloudflare account (Workers + D1), with no GIC account needed. Write the form YAML, run deploy-cloudflare, and return a live URL; responses stay in your account. Optional hosted GIC publishing and connectors for Tally, KoboToolbox, ONA, Formbricks, and SurveyMonkey.
+---
+
 # GIC Forms Skill
 
-Programmatic access to GIC Forms via the bridge worker API.
-Follows the shared GIC skill shape (`docs/GIC_SKILL_SHAPE.md`).
+Make a form, survey, or questionnaire and publish it as a live URL. **Default path: free, on the user's own Cloudflare account, no GIC account or key.** Hosted GIC publishing and the connectors (Tally, KoboToolbox, ONA, Formbricks, SurveyMonkey) remain available as alternatives.
 
-## Prerequisites / Auth
+## Default path: write YAML, validate, deploy-cloudflare, return the URL
 
-Set your API key in the environment:
-```bash
-export GIC_API_KEY=gic_live_xxxx   # subscriber or gift key
-# OR
-export GIC_API_KEY=gic_admin_xxxx  # admin key (full access)
-```
+1. **Write the form YAML yourself** (no API call). Copy the format from `examples/*.yaml` (`gic-contact-request.yaml`, `gic-services-interest.yaml`): a `title`, then `pages:` with items that have `id`, `name`, `label`, `type`, `required`, and `options` (`name` + `label`) for `select_one` / `select_multiple`. Types include text, email, integer, decimal, date, select_one, select_multiple, rating, signature, file, geopoint and more. Optional `visible_when:` and `calculate:` expressions are supported.
+   Minimal example (if `examples/` is not installed):
+   ```yaml
+   title: "Volunteer signup"
+   pages:
+     - id: 1
+       name: full_name
+       label: "Your name"
+       type: text
+       required: true
+     - id: 2
+       name: email
+       label: "Email address"
+       type: email
+       required: true
+     - id: 3
+       name: availability
+       label: "When can you help?"
+       type: select_multiple
+       required: false
+       options:
+         - name: weekday
+           label: "Weekdays"
+         - name: weekend
+           label: "Weekends"
+   ```
+2. **Validate offline:** `node scripts/gic-forms.js validate-local form.yaml` (prints `{"valid": true, ...}` or the list of problems). Fix and repeat until valid.
+3. **Publish to the user's Cloudflare:**
+   ```bash
+   node scripts/gic-forms.js deploy-cloudflare form.yaml --name volunteer-signup
+   ```
+   It builds a self-contained Worker, creates a D1 database (`gic-form-<name>`), uploads the Worker, and turns on the `workers.dev` route. Re-running with the same `--name` updates the form and keeps its responses.
+4. **Return the output to the user:** `url` (share with respondents), `responsesUrl` (owner login with the responses password), `csvUrl` (CSV download after login). Tell them the responses password they chose.
 
-Or store it once in the shared GIC credentials file
-`~/.config/gic/credentials.json` (chmod 600):
-```json
-{ "gicApiKey": { "forms": "gic_live_xxxx" } }
-```
-The env var wins over the file. Credentials are sent only to the GIC Forms
-bridge as the `X-GIC-API-Key` header and are never stored server-side.
+Requirements: Node 18+, and these environment variables (never print or store them):
 
-Optionally override the bridge URL (leave unset to use production):
-```bash
-export GIC_BRIDGE_URL=https://your-worker.workers.dev
-```
+| Variable | Meaning |
+|---|---|
+| `CF_ACCOUNT_ID` | Cloudflare Account ID (also accepts `CLOUDFLARE_ACCOUNT_ID`) |
+| `CF_API_TOKEN` | Cloudflare API token (also accepts `CLOUDFLARE_API_TOKEN`) |
+| `GIC_RESPONSES_PASSWORD` | Password for the `/responses` page, 10+ characters (or `--password`) |
 
-The canonical hosted bridge is `https://f.gic.mx` when `GIC_BRIDGE_URL` is unset.
+This path never contacts the GIC bridge and never needs `GIC_API_KEY`. If credentials are missing the command prints the setup steps below; relay them to the user instead of guessing values.
 
-Get a key from: GIC Forms → Settings → API Keys (requires Pro/Business subscription).
-Or ask the admin to create a gift key for you.
+### 60-second Cloudflare setup (one time)
 
-**Google Forms/Sheets are NOT available via API key** — they require browser OAuth.
+1. Create a free account at <https://dash.cloudflare.com> (no credit card).
+2. Find the **Account ID**: Workers & Pages overview, right sidebar (or the dashboard URL).
+3. **My Profile > API Tokens > Create Token > Create Custom Token.** Add two permissions: **Account · Workers Scripts · Edit** and **Account · D1 · Edit**. Scope it to the one account. Create it and copy the token.
+4. Export the variables:
+   ```bash
+   export CF_ACCOUNT_ID=your_32_char_account_id
+   export CF_API_TOKEN=your_token
+   export GIC_RESPONSES_PASSWORD="a long password for the responses page"
+   ```
+5. If Cloudflare asks you to pick a free `*.workers.dev` subdomain on first use (Workers & Pages), do that once.
+
+What it costs: nothing on Cloudflare's free plan, which covers roughly 100,000 Worker requests per day plus D1's free storage and read/write allowance, plenty for typical forms. Responses are stored in the user's own D1 database in their own Cloudflare account; GIC never receives them. Every generated form shows a small footer ("Hosted free on your Cloudflare - Built with GIC Forms") with a "Clone this form" link to `/form.yaml`.
+
+## Alternative: hosted GIC (needs `GIC_API_KEY`)
+
+Use this only when the user asks for GIC-hosted forms (`f.gic.mx`) or has a key. `GIC_API_KEY` is read from the environment first, then from `~/.config/gic/credentials.json` at `gicApiKey.forms`, and is sent as `X-GIC-API-Key`. Get a key from **GIC Forms > Settings > API Keys**. `GIC_BRIDGE_URL` optionally overrides the production bridge. `login --key` validates and stores the key. Anonymous hosted publishes also store their `mgmtToken` in the same file at `mgmtTokens.<formId>` (mode `0600`); pass `--mgmt-token` to override it.
+
+For a one-shot prompt-to-URL flow (the bridge writes the form with AI):
+`node scripts/gic-forms.js generate-publish "Survey prompt" --to gic`.
+The default destination is GIC. For tally, kobo, ona, or formbricks, supply the provider token in `GIC_DESTINATION_TOKEN`. `--to cloudflare` through the bridge also needs `GIC_API_KEY`, `GIC_DESTINATION_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `GIC_RESPONSES_PASSWORD`; without a GIC key, use the free default path above instead. For Kobo EU, set `GIC_KOBO_SERVER`. For a request to draft only, use `create` without publication.
+
+## Alternative: connectors (Tally, KoboToolbox, ONA, Formbricks, SurveyMonkey)
+
+Connectors are a permanent feature. Use them when the user wants the form on another platform or wants to bring an existing survey in. They use the platform's own token (`--credential`, never persisted) and need `GIC_API_KEY`. See `connectors`, `import --from <connector>`, `send --to <connector>`, and the per-provider commands in the table below. Never remove or hide them; just do not ask for external credentials unless the user wants a connector.
+
+> **How GIC apps handle access.** No accounts, no passwords. Three lightweight
+> keys cover everything: a `GIC_API_KEY` for programmatic access to a product's
+> bridge, your own Cloudflare credentials (`CF_ACCOUNT_ID` / `CF_API_TOKEN`)
+> when you deploy to or transform with your own Cloudflare account, and - on the
+> web - short-lived tokens issued after Stripe checkout. Credentials you bring
+> stay on your machine or in your browser; GIC never stores them server-side.
 
 ## Commands
 
-### Hosted lifecycle
+Use `node cli/gic-forms.js <command>` (or the bundled script path described below).
 
-Publish and manage hosted forms with readable names (the older camelCase commands remain available):
+| Command | Example |
+|---|---|
+| `deploy-cloudflare` / `validate-local` (free, no GIC key) | `deploy-cloudflare form.yaml --name my-form [--password ...]`; `validate-local form.yaml` |
+| `create` | `create "Employee onboarding" --publish --title "Onboarding"` |
+| `revise` | `revise FORM_ID "Add a required email" --mgmt-token TOKEN` |
+| `results` | `results FORM_ID --mgmt-token TOKEN` |
+| `login` | `login --key gic_live_xxx` |
+| `connectors` | `connectors` |
+| `import` connector | `import --from surveymonkey --id SURVEY_ID --credential TOKEN` |
+| `send` | `send --to tally FORM_ID --credential TOKEN --include-responses` |
+| `createForm` / `editForm` / `validateForm` | `createForm "Feedback" --output yaml`; `editForm form.yaml "Add email"`; `validateForm form.yaml` |
+| `publish` / `forms-list` / `update` | `publish form.yaml --slug feedback`; `forms-list`; `update FORM_ID form.yaml` |
+| `pause` / `resume` / `delete` | `pause FORM_ID`; `resume FORM_ID`; `delete FORM_ID` |
+| `responses-list` / `responses-delete` / `responses-export` | `responses-list FORM_ID`; `responses-delete FORM_ID RESPONSE_KEY`; `responses-export FORM_ID --out responses.csv` |
+| `embed` | `embed FORM_ID --mode button --label "Open feedback"` |
+| `site-inspect` / `site-install` / `site-remove` / `site-verify` | `site-install --file README.md --url https://f.gic.mx/f/FORM_ID --mode link` |
+| bare `import` | `import form.yaml`; `import https://example.com/form --authorize-remote` |
+| `deployToTally` / `deployToFormbricks` | `deployToTally form.yaml --tally-token TOKEN`; `deployToFormbricks form.yaml --formbricks-key KEY --formbricks-env ENV` |
+| `uploadToONA` / `uploadToKobo` | `uploadToONA form.yaml --ona-token TOKEN`; `uploadToKobo form.yaml --kobo-token TOKEN` |
+| `smListSurveys` / `smImport` | `smListSurveys --sm-token TOKEN`; `smImport --sm-token TOKEN --survey-id ID` |
+| `adminCreateKey` / `adminListKeys` / `adminRevokeKey` | `adminCreateKey --label Maria --plan pro`; `adminListKeys`; `adminRevokeKey KEY_ID` |
+
+The per-provider `smImport`, `deployToTally`, `deployToFormbricks`, `uploadToONA`, and `uploadToKobo` commands remain supported legacy aliases/integrations. The generic connector commands use `--credential` (or `--token`; SurveyMonkey also accepts `--sm-token`).
+
+## Workflow example
+
 ```bash
-node cli/gic-forms.js publish form.yaml --slug employee-onboarding
-node cli/gic-forms.js forms-list --status published
-node cli/gic-forms.js update FORM_ID form.updated.yaml
-node cli/gic-forms.js pause FORM_ID
-node cli/gic-forms.js resume FORM_ID
-node cli/gic-forms.js delete FORM_ID
-node cli/gic-forms.js responses-list FORM_ID
-node cli/gic-forms.js responses-delete FORM_ID RESPONSE_KEY
-node cli/gic-forms.js responses-export FORM_ID --out responses.csv
-```
-Use `--output json` for structured output. CSV export is written verbatim to `--out`; secrets are redacted from JSON output.
+# Free path: the agent writes form.yaml (see examples/*.yaml), then:
+node scripts/gic-forms.js validate-local form.yaml
+node scripts/gic-forms.js deploy-cloudflare form.yaml --name volunteer-signup
+# -> {"ok": true, "url": "https://volunteer-signup.<you>.workers.dev", "responsesUrl": ".../responses", "csvUrl": ".../responses.csv", ...}
 
-### Embeds
-
-Generate accessible HTML as a link, button, or lazy iframe:
-```bash
-node cli/gic-forms.js embed FORM_ID --mode link
-node cli/gic-forms.js embed FORM_ID --mode button --label "Apply now"
-node cli/gic-forms.js embed FORM_ID --mode iframe --label "Employee onboarding"
-```
-
-### Install into a site file
-
-Target one Markdown or HTML file explicitly. Managed markers make repeated installs deterministic and idempotent; use `--dry-run` to preview. No git operation is performed.
-```bash
-node cli/gic-forms.js site-inspect --file README.md
-node cli/gic-forms.js site-install --file README.md --mode button --url https://f.gic.mx/f/FORM_ID
-node cli/gic-forms.js site-verify --file README.md
-node cli/gic-forms.js site-remove --file README.md --dry-run
-```
-
-### Import
-
-Import local GIC YAML/JSON or a public GIC Forms HTML URL. Generic remote URLs require an explicit ownership/authorization acknowledgement:
-```bash
-node cli/gic-forms.js import form.yaml
-node cli/gic-forms.js import https://f.gic.mx/f/FORM_ID
-node cli/gic-forms.js import https://example.com/form.html --authorize-remote
-```
-
-### Create a form from a prompt
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js createForm "Employee onboarding form with name, department, start date, and equipment needs"
-
-# Write raw YAML directly to a file:
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js createForm "Employee onboarding form" --output yaml > form.yaml
-```
-
-### Edit an existing form
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js editForm form.yaml "Add a required phone number field after the email field"
-
-# Write the updated YAML directly:
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js editForm form.yaml "Add a required phone number field after the email field" --output yaml > form.updated.yaml
-```
-
-### Validate a form
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js validateForm form.yaml
-# Or from stdin:
-cat form.yaml | GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js validateForm -
-```
-
-### Deploy to Tally
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js deployToTally form.yaml --tally-token $TALLY_TOKEN
-```
-
-### Deploy to Formbricks
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js deployToFormbricks form.yaml \
-  --formbricks-key $FORMBRICKS_KEY \
-  --formbricks-env $FORMBRICKS_ENV_ID
-```
-
-### Upload to ONA
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js uploadToONA form.yaml --ona-token $ONA_TOKEN
-```
-
-### Upload to KoboToolbox
-```bash
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js uploadToKobo form.yaml --kobo-token $KOBO_TOKEN
-```
-
-### SurveyMonkey (Pro/Business required)
-```bash
-# List surveys
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js smListSurveys --sm-token $SM_TOKEN
-
-# Import a survey as GIC YAML
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js smImport --sm-token $SM_TOKEN --survey-id 123456789
-```
-
-## Admin Commands (requires gic_admin_* key)
-
-### Create a gift key for someone
-```bash
-GIC_API_KEY=$GIC_ADMIN_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js adminCreateKey \
-  --label "Maria" \
-  --plan business \
-  --note "sister"
-# → Prints the raw key once. Share it with the recipient.
-```
-
-### List all keys
-```bash
-GIC_API_KEY=$GIC_ADMIN_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js adminListKeys
-```
-
-### Revoke a key
-```bash
-GIC_API_KEY=$GIC_ADMIN_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js adminRevokeKey gkid_abc123
-```
-
-## Workflow Examples
-
-### End-to-end: create, validate, deploy
-```bash
-# 1. Create
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js createForm "Patient intake form" --output yaml > /tmp/patient-intake.yaml
-
-# 2. Validate
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js validateForm /tmp/patient-intake.yaml
-
-# 3. Deploy
-GIC_API_KEY=$GIC_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js deployToTally /tmp/patient-intake.yaml --tally-token $TALLY_TOKEN
-```
-
-### Gift a key, then use it
-```bash
-# Admin creates gift key
-GIC_API_KEY=$GIC_ADMIN_API_KEY node $CLAUDE_PROJECT_PATH/cli/gic-forms.js adminCreateKey --label "TestUser" --plan business
-# → shows: { "rawKey": "gic_live_..." }
-
-# User uses the gift key
-GIC_API_KEY=gic_live_... node $CLAUDE_PROJECT_PATH/cli/gic-forms.js createForm "A simple survey"
+# Hosted alternative (GIC_API_KEY):
+node scripts/gic-forms.js login --key gic_live_xxx
+node scripts/gic-forms.js create "Volunteer signup with availability" --publish
 ```
 
 ## Errors
 
-| Status | Meaning | What to do |
+| Status | Meaning | What the agent does |
 |---|---|---|
-| 401 | Invalid/missing key | Get one from GIC Forms → Settings → API Keys, or ask the admin for a gift key |
-| 402 | Subscription required | This feature needs a Pro/Business plan |
-| 403 | Route not permitted for this key/plan | Explain the gate (e.g. SurveyMonkey import is Pro+) |
+| 401 | Invalid/missing key | Point to GIC Forms → Settings → API Keys |
+| 402 | Subscription required | Explain the plan gate |
+| 403 | Route/plan not permitted | Explain the specific gate |
+| 409 | Revision conflict | Re-run `revise` without a stale local copy |
 | 429 | Rate limit | Wait, retry once, then report honestly |
 | 5xx | Bridge/provider failure | Report; at most one retry |
 
 ## How Claude Should Use This Skill
 
-1. Check auth: `GIC_API_KEY` env var, then `~/.config/gic/credentials.json` (`gicApiKey.forms`). If missing, tell the user how to get a key.
-2. Run the appropriate CLI command using Bash.
-3. Parse the JSON output and explain results in plain language.
-4. For `createForm` or `editForm`, add `--output yaml` when the goal is to save or display raw YAML directly.
-5. On error, map through the table above and explain clearly.
+Default to the free Cloudflare path. Do not ask for a GIC key, and do not offer platform choices unless the user asks to import or send elsewhere.
+
+1. Write the YAML from the user's request (concise, sensible required fields, select options with `name` + `label`).
+2. Run `validate-local`; fix any reported problems.
+3. Check `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `GIC_RESPONSES_PASSWORD`. If missing, walk the user through the 60-second setup; never invent values or read secrets aloud.
+4. Run `deploy-cloudflare`, then reply with the respondent URL, the responses URL, and a one-line reminder that responses live in their own Cloudflare D1 database.
+5. To change a form later, edit the YAML and re-run `deploy-cloudflare` with the same `--name`.
+6. Use the hosted GIC path or connectors only when the user asks for them, mapping errors through the table above.
 
 ## Finding the CLI Path
 
-The CLI is at `cli/gic-forms.js` relative to the project root.
-Use `$CLAUDE_PROJECT_PATH` if set, or find it with:
+Inside an installed skill the CLI is `scripts/gic-forms.js` next to this file (for Claude Code: `.claude/skills/gic-forms/scripts/gic-forms.js`). The repository CLI is `cli/gic-forms.js`; the distributable copy is `skills/gic-forms/scripts/gic-forms.js`. The CLI needs no other files: when the site assets are not beside it, `deploy-cloudflare` downloads the Worker generator from `https://forms.gic.mx/docs/assets/` at runtime. Find the repository CLI with:
+
 ```bash
-find . -name "gic-forms.js" -path "*/cli/*" 2>/dev/null | head -1
+find . -path '*/cli/gic-forms.js' -print -quit
 ```

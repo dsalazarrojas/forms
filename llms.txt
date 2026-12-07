@@ -1,0 +1,29 @@
+# GIC Forms
+
+> GIC Forms (https://forms.gic.mx) lets people and AI agents create forms, surveys, and questionnaires (including XLSForm / ODK-compatible ones) and publish them for free on the user's own Cloudflare account. No GIC account or API key is needed for that path. Responses are stored in the user's own Cloudflare D1 database.
+
+## Agent skill (start here)
+- Skill page: https://forms.gic.mx/skill.html
+- SKILL.md (instructions for agents): https://forms.gic.mx/downloads/gic-forms-skill.md
+- CLI (single file, Node 18+, zero dependencies): https://forms.gic.mx/downloads/gic-forms.js
+
+Install for Claude Code:
+  mkdir -p .claude/skills/gic-forms/scripts
+  curl -o .claude/skills/gic-forms/SKILL.md https://forms.gic.mx/downloads/gic-forms-skill.md
+  curl -o .claude/skills/gic-forms/scripts/gic-forms.js https://forms.gic.mx/downloads/gic-forms.js
+
+## Free path: your own Cloudflare (default)
+1. Write the form as YAML (title, then pages with name, label, type, required, options). Format: see SKILL.md.
+2. Validate offline: node scripts/gic-forms.js validate-local form.yaml
+3. Publish: node scripts/gic-forms.js deploy-cloudflare form.yaml --name my-form
+   Needs CF_ACCOUNT_ID, CF_API_TOKEN (Account: Workers Scripts Edit + D1 Edit) and GIC_RESPONSES_PASSWORD (10+ chars).
+4. Output JSON has the respondent URL (https://<name>.<subdomain>.workers.dev), /responses (owner password) and /responses.csv.
+Cloudflare's free plan covers roughly 100,000 Worker requests per day and D1's free storage. The CLI talks directly to api.cloudflare.com and never to GIC servers on this path. Each published form serves its own YAML at /form.yaml so it can be cloned.
+
+## Alternatives
+- Hosted GIC forms on f.gic.mx and connectors (Tally, KoboToolbox, ONA, Formbricks, SurveyMonkey import/export) need a GIC_API_KEY. Connectors are a permanent feature.
+
+## Site
+- Template library (thousands of ready forms): https://forms.gic.mx/browse.html
+- Guides: https://forms.gic.mx/guides/
+- Editor: https://forms.gic.mx/preview.html

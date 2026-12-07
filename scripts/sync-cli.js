@@ -33,3 +33,8 @@ function injectSchema(file) {
 injectSchema(path.join(root, 'cli', 'gic-forms.js'));
 injectSchema(path.join(root, 'docs', 'assets', 'yaml-codec.js'));
 fs.copyFileSync(path.join(root, 'cli', 'gic-forms.js'), path.join(root, 'skills', 'gic-forms', 'scripts', 'gic-forms.js'));
+fs.copyFileSync(path.join(root, 'shared', 'gic-expr.js'), path.join(root, 'docs', 'assets', 'gic-expr.js'));
+for (const dir of ['downloads', path.join('docs', 'downloads')]) {
+  fs.copyFileSync(path.join(root, 'cli', 'gic-forms.js'), path.join(root, dir, 'gic-forms.js'));
+  fs.copyFileSync(path.join(root, 'skills', 'gic-forms', 'SKILL.md'), path.join(root, dir, 'gic-forms-skill.md'));
+}

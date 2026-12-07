@@ -41,9 +41,9 @@ jobs:
           cp -r about.html browse.html contact.html editorial-methodology.html \
                 index.html oauth-callback.html preview.html pricing.html privacy.html \
                 skill.html success.html terms.html \
-                CNAME BingSiteAuth.xml robots.txt app-ads.txt sitemap.xml \
+                CNAME BingSiteAuth.xml robots.txt llms.txt app-ads.txt sitemap.xml \
                 _site/
-          cp -r categories guides downloads docs _site/
+          cp -r categories guides downloads docs shared _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:

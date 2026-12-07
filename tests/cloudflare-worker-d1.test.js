@@ -435,3 +435,19 @@ test('download project: hash-password.mjs output is accepted by the generated wo
   assert.match(good.headers.get('set-cookie') || '', /gic_owner=/);
   assert.ok(!/gic_owner=/.test(bad.headers.get('set-cookie') || ''));
 });
+
+test('every page carries the footer, the YAML alternate link, and stays escaped', async () => {
+  const { worker, script } = await loadWorker({ form: Object.assign({}, FORM, { title: 'Intake <script>alert(1)</script>' }) });
+  const e = env();
+  const page = await (await worker.fetch(new Request('https://form.example.workers.dev/'), e, {})).text();
+  const idem = /name="_gic_idem" value="([^"]+)"/.exec(page)[1];
+  const thanks = await (await worker.fetch(post('/submit', Object.assign({ _gic_idem: idem }, VALID)), e, {})).text();
+  for (const html of [page, thanks]) {
+    assert.match(html, /<link rel="alternate" type="application\/yaml" href="\/form\.yaml">/);
+    assert.match(html, /Hosted free on your Cloudflare/);
+    assert.match(html, /href="\/form\.yaml">Clone this form</);
+    assert.match(html, /href="https:\/\/forms\.gic\.mx\/skill\.html\?utm_source=form_footer&amp;utm_medium=worker&amp;utm_campaign=byo_cloudflare"[^>]*>Make one with your AI agent</);
+    assert.doesNotMatch(html, /<script>alert\(1\)/);
+  }
+  assert.doesNotMatch(script, /fetch\(['"]https:\/\/forms\.gic\.mx/, 'footer is plain links, no outbound calls');
+});

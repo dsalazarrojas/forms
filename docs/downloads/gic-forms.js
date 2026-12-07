@@ -8,6 +8,7 @@
  *
  * Usage (as CLI):
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js createForm "My prompt"
+ *   CF_ACCOUNT_ID=... CF_API_TOKEN=... GIC_RESPONSES_PASSWORD=... node cli/gic-forms.js deploy-cloudflare ./form.yaml   (free, no GIC key)
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js validateForm ./form.yaml
  *   GIC_API_KEY=gic_live_xxx node cli/gic-forms.js deployToTally ./form.yaml --tally-token $TALLY_TOKEN
  *   GIC_API_KEY=gic_admin_xxx node cli/gic-forms.js adminCreateKey --label "Maria" --plan business --note "sister"
@@ -20,6 +21,266 @@
  */
 
 'use strict';
+// GIC_SCHEMA_BEGIN
+'use strict';
+
+// This file is intentionally usable in three contexts:
+//   * require('./gic-question-schema.js') in the zero-dependency CLI/tests
+//   * a plain <script> in the browser
+//   * an injected block in the CLI, browser codec, and Worker
+const GICQuestionSchema = (function () {
+const CORE_QUESTION_TYPES = [
+  { value: 'audio', label: 'Audio' },
+  { value: 'date', label: 'Date' },
+  { value: 'time', label: 'Time' },
+  { value: 'datetime', label: 'Date & Time' },
+  { value: 'decimal', label: 'Decimal' },
+  { value: 'file', label: 'File' },
+  { value: 'geopoint', label: 'Geo Point' },
+  { value: 'geoshape', label: 'Geo Shape' },
+  { value: 'geotrace', label: 'Geo Trace' },
+  { value: 'image', label: 'Image' },
+  { value: 'integer', label: 'Integer' },
+  { value: 'rating', label: 'Rating' },
+  { value: 'select_multiple', label: 'Select Multiple' },
+  { value: 'select_one', label: 'Select One' },
+  { value: 'payment', label: 'Payment' },
+  { value: 'signature', label: 'Signature' },
+  { value: 'text', label: 'Text' },
+  { value: 'trigger', label: 'Trigger' },
+  { value: 'video', label: 'Video' }
+];
+
+const LEGACY_QUESTION_TYPES = [
+  { value: 'email', label: 'Email (compat)' },
+  { value: 'note', label: 'Note / Section (compat)' },
+  { value: 'number', label: 'Number (compat)' }
+];
+
+const QUESTION_TYPES = [...CORE_QUESTION_TYPES, ...LEGACY_QUESTION_TYPES];
+const QUESTION_TYPE_SET = new Set(QUESTION_TYPES.map(type => type.value));
+const LEGACY_TYPE_ALIASES = {
+  single: 'select_one',
+  multiple: 'select_multiple',
+  free_text: 'text'
+};
+
+const QUESTION_FIELDS = {
+  core: ['id', 'name', 'label', 'hint', 'type', 'options', 'required'],
+  passthrough: ['visible_when', 'calculate', 'upload', 'payment']
+};
+
+const SETTINGS_FIELDS = [
+  'close_at',
+  'response_limit',
+  'duplicate_prevention',
+  'password',
+  'redirect_url',
+  'redirect_delay_seconds',
+  'stripe_payment_link',
+  'thank_you_message',
+  'notify_owner_email'
+];
+
+const DEFAULT_SETTINGS = {
+  close_at: null,
+  response_limit: null,
+  duplicate_prevention: 'off',
+  redirect_url: '',
+  redirect_delay_seconds: 3,
+  stripe_payment_link: '',
+  thank_you_message: '',
+  notify_owner_email: ''
+};
+
+function generateSlug(text) {
+  return String(text || '').toLowerCase()
+    .replace(/\s+/g, '_')
+    .replace(/[^a-z0-9_]/g, '_')
+    .replace(/_+/g, '_')
+    .replace(/^_+|_+$/g, '');
+}
+
+function normalizeLegacyType(type) {
+  const raw = String(type || 'text').trim().toLowerCase();
+  return LEGACY_TYPE_ALIASES[raw] || raw || 'text';
+}
+
+function normalizeOptionLabel(option) {
+  if (option === null || option === undefined) return '';
+
+  if (typeof option === 'object') {
+    if (option.label !== undefined) return String(option.label);
+    if (option.value !== undefined) return String(option.value);
+    if (option.name !== undefined) return String(option.name);
+    return JSON.stringify(option);
+  }
+
+  const raw = String(option).trim();
+  if (!raw) return '';
+
+  try {
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed === 'object') {
+      if (parsed.label !== undefined) return String(parsed.label);
+      if (parsed.value !== undefined) return String(parsed.value);
+      if (parsed.name !== undefined) return String(parsed.name);
+    }
+  } catch (_) {}
+
+  const labelMatch = raw.match(/["']label["']\s*:\s*([^,}]+)/i);
+  if (labelMatch) {
+    let value = labelMatch[1].trim();
+    if ((value.startsWith("'") && value.endsWith("'")) || (value.startsWith('"') && value.endsWith('"'))) {
+      value = value.slice(1, -1);
+    }
+    return value === 'None' ? '' : value;
+  }
+
+  return raw;
+}
+
+function normalizeOption(option, index) {
+  const label = normalizeOptionLabel(option) || `Option ${index + 1}`;
+  const name = option && typeof option === 'object' && option.name
+    ? String(option.name)
+    : generateSlug(label) || `option_${index + 1}`;
+  return { name, label };
+}
+
+function normalizeOptions(options) {
+  return Array.isArray(options) ? options.map((option, index) => normalizeOption(option, index)) : [];
+}
+
+function normalizePaymentMetadata(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const result = {};
+  const currency = String(value.currency || '').trim().toLowerCase();
+  if (currency) result.currency = currency;
+  const amount = value.amount_minor ?? value.amountMinor;
+  if (Number.isSafeInteger(Number(amount)) && Number(amount) > 0) result.amount_minor = Number(amount);
+  else if (value.amount !== undefined && value.amount !== null && Number.isFinite(Number(value.amount)) && Number(value.amount) > 0) result.amount = Number(value.amount);
+  const expression = value.amount_expression ?? value.amountExpression ?? value.calculate ?? value.expression;
+  if (expression !== undefined && expression !== null && String(expression).trim()) result.amount_expression = String(expression).trim();
+  return Object.keys(result).length ? result : {};
+}
+
+function finalizeQuestion(raw, index) {
+  const source = raw && typeof raw === 'object' ? raw : {};
+  const fallbackLabel = source.text ? source.text : `Question ${index + 1}`;
+  const label = String(source.label ?? source.text ?? source.name ?? fallbackLabel);
+  const generatedName = generateSlug(label) || `question_${index + 1}`;
+  const providedName = String(source.name || '').trim();
+  const type = normalizeLegacyType(source.type);
+  const record = {
+    id: Number.isFinite(Number(source.id)) ? Number(source.id) : index + 1,
+    name: providedName || generatedName,
+    label,
+    hint: source.hint == null ? '' : String(source.hint),
+    type: QUESTION_TYPE_SET.has(type) ? type : type || 'text',
+    options: normalizeOptions(source.options),
+    required: Boolean(source.required)
+  };
+
+  for (const key of QUESTION_FIELDS.passthrough) {
+    if (!Object.prototype.hasOwnProperty.call(source, key)) continue;
+    if (key === 'upload') {
+      if (!source.upload || typeof source.upload !== 'object' || Array.isArray(source.upload)) continue;
+      const accept = Array.isArray(source.upload.accept)
+        ? source.upload.accept.map(value => String(value).trim()).filter(Boolean).slice(0, 20)
+        : String(source.upload.accept || '').trim();
+      const maxBytes = Number(source.upload.max_bytes ?? source.upload.maxBytes);
+      record.upload = {};
+      if (accept.length) record.upload.accept = accept;
+      if (Number.isSafeInteger(maxBytes) && maxBytes > 0) record.upload.max_bytes = maxBytes;
+      continue;
+    }
+    if (key === 'payment') {
+      const payment = normalizePaymentMetadata(source.payment);
+      if (payment) record.payment = payment;
+      continue;
+    }
+    record[key] = source[key];
+  }
+  return record;
+}
+
+function finalizeSettings(raw) {
+  if (raw === undefined || raw === null) return { ...DEFAULT_SETTINGS };
+
+  const source = raw && typeof raw === 'object' ? raw : {};
+  const settings = {};
+  if (Object.prototype.hasOwnProperty.call(source, 'close_at')) {
+    const value = source.close_at == null ? null : String(source.close_at).trim();
+    settings.close_at = value && !Number.isNaN(Date.parse(value)) ? value : null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'response_limit')) {
+    const value = Number(source.response_limit);
+    settings.response_limit = Number.isInteger(value) && value > 0 ? value : null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'duplicate_prevention')) {
+    const value = String(source.duplicate_prevention || '').trim();
+    settings.duplicate_prevention = ['off', 'one_per_browser', 'one_per_email'].includes(value) ? value : 'off';
+  }
+  // Passwords are server-side secrets. A plaintext authoring value is never
+  // carried into a serialized form. Preserve an explicit null placeholder only.
+  if (Object.prototype.hasOwnProperty.call(source, 'password') && source.password == null) {
+    settings.password = null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'redirect_url')) {
+    const value = source.redirect_url == null ? '' : String(source.redirect_url).trim();
+    try {
+      const url = new URL(value);
+      settings.redirect_url = /^https?:$/.test(url.protocol) ? value : '';
+    } catch (_) {
+      settings.redirect_url = '';
+    }
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'redirect_delay_seconds')) {
+    const value = Number(source.redirect_delay_seconds);
+    settings.redirect_delay_seconds = Number.isFinite(value)
+      ? Math.min(30, Math.max(1, Math.round(value)))
+      : DEFAULT_SETTINGS.redirect_delay_seconds;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'stripe_payment_link')) {
+    const value = source.stripe_payment_link == null ? '' : String(source.stripe_payment_link).trim();
+    try {
+      const url = new URL(value);
+      settings.stripe_payment_link = url.protocol === 'https:' && url.hostname === 'buy.stripe.com' ? url.toString() : '';
+    } catch (_) {
+      settings.stripe_payment_link = '';
+    }
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'thank_you_message')) {
+    settings.thank_you_message = source.thank_you_message == null ? '' : String(source.thank_you_message);
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'notify_owner_email')) {
+    const value = source.notify_owner_email == null ? '' : String(source.notify_owner_email).trim();
+    settings.notify_owner_email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? value : '';
+  }
+  return settings;
+}
+
+return {
+  CORE_QUESTION_TYPES,
+  LEGACY_QUESTION_TYPES,
+  QUESTION_TYPES,
+  QUESTION_FIELDS,
+  SETTINGS_FIELDS,
+  DEFAULT_SETTINGS,
+  finalizeQuestion,
+  finalizeSettings,
+  normalizeOption,
+  normalizeOptionLabel,
+  normalizeOptions,
+  normalizePaymentMetadata,
+  normalizeLegacyType
+};
+})();
+
+if (typeof module !== 'undefined' && module.exports) module.exports = GICQuestionSchema;
+if (typeof window !== 'undefined') window.GICQuestionSchema = GICQuestionSchema;
+// GIC_SCHEMA_END
 
 const https = require('https');
 const http  = require('http');
@@ -27,6 +288,7 @@ const dns   = require('dns');
 const net   = require('net');
 const fs    = require('fs');
 const path  = require('path');
+const childProcess = require('child_process');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -38,17 +300,35 @@ function getBridgeUrl() {
   return (process.env.GIC_BRIDGE_URL || DEFAULT_BRIDGE_URL).replace(/\/$/, '');
 }
 
-const CREDS_FILE = path.join(
-  process.env.HOME || process.env.USERPROFILE || '',
-  '.config', 'gic', 'credentials.json'
-);
+function getCredsFile() {
+  return path.join(process.env.HOME || process.env.USERPROFILE || '', '.config', 'gic', 'credentials.json');
+}
 
 function readCredsFile() {
   try {
-    return JSON.parse(fs.readFileSync(CREDS_FILE, 'utf8'));
+    return JSON.parse(fs.readFileSync(getCredsFile(), 'utf8'));
   } catch {
     return null;
   }
+}
+
+function writeCredsFile(creds) {
+  const file = getCredsFile();
+  fs.mkdirSync(path.dirname(file), { recursive: true, mode: 0o700 });
+  fs.writeFileSync(file, `${JSON.stringify(creds || {}, null, 2)}\n`, { mode: 0o600 });
+  try { fs.chmodSync(file, 0o600); } catch (_) {}
+}
+
+function getMgmtToken(formId) {
+  const creds = readCredsFile();
+  return (creds && creds.mgmtTokens && creds.mgmtTokens[formId]) || '';
+}
+
+function storeMgmtToken(formId, mgmtToken) {
+  if (!formId || !mgmtToken) return;
+  const creds = readCredsFile() || {};
+  creds.mgmtTokens = { ...(creds.mgmtTokens || {}), [formId]: mgmtToken };
+  writeCredsFile(creds);
 }
 
 function getApiKey() {
@@ -146,6 +426,11 @@ function bridgeRequest(method, route, body, apiKey) {
   const key = apiKey || getApiKey();
   if (!key) return Promise.reject(new Error('No GIC API key found. Set GIC_API_KEY or configure ~/.config/gic/credentials.json.'));
   return request(`${getBridgeUrl()}${route}`, method, body, { 'X-GIC-API-Key': key });
+}
+
+function bridgePostOptionalAuth(route, body, apiKey) {
+  const key = apiKey || getApiKey();
+  return post(`${getBridgeUrl()}${route}`, body, key ? { 'X-GIC-API-Key': key } : undefined);
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -368,6 +653,14 @@ function parseYamlScalar(raw) {
   if (value === 'null' || value === 'NULL' || value === '~') return null;
   if (value === 'true' || value === "'true'" || value === '"true"') return true;
   if (value === 'false' || value === "'false'" || value === '"false"') return false;
+  if (value.startsWith('[') && value.endsWith(']')) {
+    const inner = value.slice(1, -1).trim();
+    if (!inner) return [];
+    return inner.split(',').map(item => parseYamlScalar(item));
+  }
+  if (value.startsWith('{') && value.endsWith('}')) {
+    try { return JSON.parse(value); } catch (_) { /* fall through to a string */ }
+  }
   if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
     return value.slice(1, -1)
       .replace(/\\"/g, '"')
@@ -377,32 +670,11 @@ function parseYamlScalar(raw) {
 }
 
 function normalizeOption(option, index) {
-  if (option && typeof option === 'object') {
-    const label = String(option.label || option.name || `Option ${index + 1}`);
-    return {
-      name: String(option.name || slugify(label) || `option_${index + 1}`),
-      label
-    };
-  }
-  const label = String(option == null ? '' : option) || `Option ${index + 1}`;
-  return {
-    name: slugify(label) || `option_${index + 1}`,
-    label
-  };
+  return GICQuestionSchema.normalizeOption(option, index);
 }
 
 function finalizeQuestion(question, index) {
-  const label = String(question.label || question.name || `Question ${index + 1}`);
-  const name = String(question.name || slugify(label) || `question_${index + 1}`);
-  return {
-    id: Number.isFinite(Number(question.id)) ? Number(question.id) : index + 1,
-    name,
-    label,
-    hint: question.hint == null ? '' : String(question.hint),
-    type: String(question.type || 'text'),
-    options: Array.isArray(question.options) ? question.options.map(normalizeOption) : [],
-    required: Boolean(question.required)
-  };
+  return GICQuestionSchema.finalizeQuestion(question, index);
 }
 
 /**
@@ -413,8 +685,13 @@ function parseYamlToForm(yamlText) {
   const lines = String(yamlText || '').replace(/\r\n?/g, '\n').split('\n');
   const form = { title: 'Untitled Survey', questions: [] };
   let inPages = false;
+  let inSettings = false;
+  let sawSettings = false;
+  const rawSettings = {};
   let currentQuestion = null;
   let inOptions = false;
+  let inUpload = false;
+  let inPayment = false;
   let pendingOption = null;
 
   function flushPendingOption() {
@@ -429,6 +706,8 @@ function parseYamlToForm(yamlText) {
     form.questions.push(finalizeQuestion(currentQuestion, form.questions.length));
     currentQuestion = null;
     inOptions = false;
+    inUpload = false;
+    inPayment = false;
   }
 
   for (const rawLine of lines) {
@@ -438,6 +717,26 @@ function parseYamlToForm(yamlText) {
 
     if (!trimmed || trimmed.startsWith('#')) {
       continue;
+    }
+
+    // settings is a root-level sibling of inputSchema. Detect it before the
+    // pages state machine so it also works after the final question flushes.
+    if (trimmed === 'settings:' && indent <= 2) {
+      flushQuestion();
+      inPages = false;
+      inSettings = true;
+      sawSettings = true;
+      continue;
+    }
+
+    if (inSettings) {
+      if (indent <= 0) {
+        inSettings = false;
+      } else {
+        const settingMatch = trimmed.match(/^([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/);
+        if (settingMatch) rawSettings[settingMatch[1]] = parseYamlScalar(settingMatch[2]);
+        continue;
+      }
     }
 
     if (!inPages) {
@@ -476,6 +775,32 @@ function parseYamlToForm(yamlText) {
 
     if (!currentQuestion) {
       continue;
+    }
+
+    // Upload metadata is the one structured question passthrough. Keep its
+    // nested YAML values as data; coercing the object to a string here would
+    // serialize it as "[object Object]" and silently lose accept/max_bytes.
+    if (inUpload) {
+      if (indent > 4) {
+        const uploadField = line.match(/^\s+([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/);
+        if (uploadField) {
+          if (!currentQuestion.upload || typeof currentQuestion.upload !== 'object' || Array.isArray(currentQuestion.upload)) currentQuestion.upload = {};
+          currentQuestion.upload[uploadField[1]] = parseYamlScalar(uploadField[2]);
+          continue;
+        }
+      }
+      inUpload = false;
+    }
+    if (inPayment) {
+      if (indent > 4) {
+        const paymentField = line.match(/^\s+([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/);
+        if (paymentField) {
+          if (!currentQuestion.payment || typeof currentQuestion.payment !== 'object' || Array.isArray(currentQuestion.payment)) currentQuestion.payment = {};
+          currentQuestion.payment[paymentField[1]] = parseYamlScalar(paymentField[2]);
+          continue;
+        }
+      }
+      inPayment = false;
     }
 
     if (inOptions && indent <= 4) {
@@ -526,8 +851,8 @@ function parseYamlToForm(yamlText) {
     const value = parseYamlScalar(rawValue);
 
     if (key === 'options') {
-      if (String(rawValue).trim() === '[]') {
-        currentQuestion.options = [];
+      if (Array.isArray(value)) {
+        currentQuestion.options = value.map((option, optionIndex) => normalizeOption(option, optionIndex));
         inOptions = false;
       } else {
         flushPendingOption();
@@ -554,11 +879,189 @@ function parseYamlToForm(yamlText) {
     }
     if (key === 'required') {
       currentQuestion.required = Boolean(value);
+      continue;
+    }
+    if (key === 'upload') {
+      if (value && typeof value === 'object' && !Array.isArray(value)) {
+        currentQuestion.upload = value;
+        inUpload = false;
+      } else {
+        currentQuestion.upload = {};
+        inUpload = true;
+      }
+      continue;
+    }
+    if (key === 'payment') {
+      if (value && typeof value === 'object' && !Array.isArray(value)) {
+        currentQuestion.payment = value;
+        inPayment = false;
+      } else {
+        currentQuestion.payment = {};
+        inPayment = true;
+      }
+      continue;
+    }
+    if (GICQuestionSchema.QUESTION_FIELDS.passthrough.includes(key)) {
+      currentQuestion[key] = value == null ? '' : String(value);
     }
   }
 
   flushQuestion();
+  if (sawSettings) form.settings = GICQuestionSchema.finalizeSettings(rawSettings);
   return form;
+}
+
+// Free path: deploy straight to the user's own Cloudflare account -------------
+// No GIC account, key, or bridge involved. The Worker generator is the same browser
+// code the site uses (docs/assets/cloudflare-worker.js); it runs here in a vm sandbox
+// and the Cloudflare REST API is called directly (Node has no CORS restriction).
+const CF_API_BASE = 'https://api.cloudflare.com/client/v4';
+const ASSET_BASE_URL = 'https://forms.gic.mx/docs/assets';
+const CF_SETUP_HELP = [
+  'Cloudflare credentials are missing. The free path needs your own Cloudflare account (no GIC account or key):',
+  '  1. Sign up free at https://dash.cloudflare.com and copy your Account ID (Workers & Pages overview, right sidebar).',
+  '  2. My Profile > API Tokens > Create Token > Create Custom Token, with permissions:',
+  '       Account · Workers Scripts · Edit    and    Account · D1 · Edit',
+  '  3. export CF_ACCOUNT_ID=<account id>  CF_API_TOKEN=<token>  GIC_RESPONSES_PASSWORD="<10+ char password for /responses>"',
+  'Then re-run: gic-forms deploy-cloudflare form.yaml'
+].join('\n');
+const QUESTIONS_NEEDING_OPTIONS = new Set(['select_one', 'select_multiple']);
+
+/** Offline structural validation (no bridge call). Returns { valid, errors, form }. */
+function validateFormLocal(yamlText) {
+  const errors = [];
+  let form = null;
+  try { form = parseYamlToForm(yamlText); } catch (err) { errors.push('Could not parse YAML: ' + err.message); }
+  if (form) {
+    const known = new Set(GICQuestionSchema.QUESTION_TYPES.map(type => type.value));
+    if (!form.title || form.title === 'Untitled Survey') errors.push('Missing top-level "title".');
+    if (!form.questions.length) errors.push('No questions found. Use a "pages:" (or "questions:") list of items with name, label, and type.');
+    const seen = new Set();
+    form.questions.forEach((question, index) => {
+      const where = `Question ${index + 1} (${question.name || question.label || 'unnamed'})`;
+      if (!question.label) errors.push(`${where}: missing "label".`);
+      if (!known.has(question.type)) errors.push(`${where}: unknown type "${question.type}".`);
+      if (QUESTIONS_NEEDING_OPTIONS.has(question.type) && !(question.options || []).length) errors.push(`${where}: ${question.type} needs at least one option.`);
+      if (question.name) {
+        if (seen.has(question.name)) errors.push(`${where}: duplicate name "${question.name}".`);
+        seen.add(question.name);
+      }
+    });
+  }
+  return { valid: errors.length === 0, errors, form };
+}
+
+async function loadBrowserAsset(file, options = {}) {
+  const dirs = options.assetDirs || [
+    path.join(__dirname, '..', 'docs', 'assets'),
+    path.join(__dirname, 'assets'),
+    path.join(__dirname, '..', 'shared'),
+    __dirname
+  ];
+  for (const dir of dirs) {
+    const candidate = path.join(dir, file);
+    if (fs.existsSync(candidate)) return fs.readFileSync(candidate, 'utf8');
+  }
+  const fetchImpl = options.fetch || globalThis.fetch;
+  const base = (options.assetBase || process.env.GIC_ASSET_BASE || ASSET_BASE_URL).replace(/\/$/, '');
+  if (typeof fetchImpl !== 'function') throw new Error(`Cannot find ${file} next to the CLI and no fetch is available (Node 18+ required).`);
+  const response = await fetchImpl(`${base}/${file}`);
+  if (!response.ok) throw new Error(`Could not download ${file} from ${base} (HTTP ${response.status}).`);
+  return response.text();
+}
+
+/** Loads the browser Worker generator (yaml-codec, gic-expr, cloudflare-worker) into a vm sandbox. */
+async function loadCloudflareHost(options = {}) {
+  const vm = require('vm');
+  const sources = {};
+  for (const file of ['yaml-codec.js', 'gic-expr.js', 'cloudflare-worker.js']) sources[file] = await loadBrowserAsset(file, options);
+  const sandbox = { console, URL, TextEncoder, TextDecoder, btoa, atob, FormData, Blob };
+  sandbox.window = { crypto: globalThis.crypto, location: { href: 'https://forms.gic.mx/' } };
+  sandbox.globalThis = sandbox;
+  vm.createContext(sandbox);
+  for (const file of ['yaml-codec.js', 'gic-expr.js', 'cloudflare-worker.js']) vm.runInContext(sources[file], sandbox, { filename: file });
+  if (!sandbox.window.GICCloudflareWorker) throw new Error('cloudflare-worker.js did not initialise.');
+  return sandbox.window.GICCloudflareWorker;
+}
+
+/** Direct Cloudflare REST calls shaped like the bridge ops the browser host expects. */
+function createCloudflareCaller(token, fetchImpl) {
+  const redact = text => String(text).split(token).join('[redacted]');
+  return async function cloudflareCall(op, params) {
+    const account = `${CF_API_BASE}/accounts/${encodeURIComponent(params.accountId)}`;
+    const headers = { Authorization: `Bearer ${token}` };
+    let method = 'GET';
+    let url;
+    let body;
+    if (op === 'd1_list') url = `${account}/d1/database?name=${encodeURIComponent(params.name)}&per_page=100`;
+    else if (op === 'd1_create') { method = 'POST'; url = `${account}/d1/database`; headers['Content-Type'] = 'application/json'; body = JSON.stringify({ name: params.name }); }
+    else if (op === 'subdomain_get') url = `${account}/workers/subdomain`;
+    else if (op === 'script_subdomain_enable') { method = 'POST'; url = `${account}/workers/scripts/${encodeURIComponent(params.workerName)}/subdomain`; headers['Content-Type'] = 'application/json'; body = JSON.stringify({ enabled: true }); }
+    else if (op === 'script_upload') {
+      method = 'PUT';
+      url = `${account}/workers/scripts/${encodeURIComponent(params.workerName)}`;
+      const form = new FormData();
+      form.append('metadata', JSON.stringify(params.metadata));
+      form.append(params.metadata.main_module, new Blob([params.script], { type: 'application/javascript+module' }), params.metadata.main_module);
+      body = form;
+    } else throw new Error(`Unsupported Cloudflare operation: ${op}`);
+    const response = await fetchImpl(url, { method, headers, body });
+    let payload = null;
+    try { payload = await response.json(); } catch (_) { payload = null; }
+    if (payload && Array.isArray(payload.errors)) payload.errors = payload.errors.map(item => ({ ...item, message: redact((item && item.message) || '') }));
+    return { status: response.status, ok: response.ok, body: payload || {} };
+  };
+}
+
+function slugifyWorkerName(text) {
+  return String(text || 'form').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/g, '') || 'form';
+}
+
+/**
+ * Deploy a local form YAML to the caller's own Cloudflare account (Worker + D1).
+ * options: { name, password, accountId, apiToken, fetch, assetDirs, assetBase }
+ */
+async function deployCloudflare(yamlOrPath, options = {}) {
+  const yaml = await resolveYamlInput(yamlOrPath);
+  const checked = validateFormLocal(yaml);
+  if (!checked.valid) {
+    const error = new Error('Form YAML is not valid:\n  - ' + checked.errors.join('\n  - '));
+    error.validation = checked.errors;
+    throw error;
+  }
+  const env = process.env;
+  const accountId = options.accountId || env.CF_ACCOUNT_ID || env.CLOUDFLARE_ACCOUNT_ID || '';
+  const apiToken = options.apiToken || env.CF_API_TOKEN || env.CLOUDFLARE_API_TOKEN || '';
+  const password = options.password || env.GIC_RESPONSES_PASSWORD || '';
+  if (!accountId || !apiToken) throw new Error(CF_SETUP_HELP);
+  if (!/^[0-9a-f]{32}$/i.test(accountId)) throw new Error('CF_ACCOUNT_ID should be the 32-character hex Account ID from the Cloudflare dashboard.');
+  if (!password) throw new Error('Set a password for the /responses page: pass --password or export GIC_RESPONSES_PASSWORD (at least 10 characters).');
+  const fetchImpl = options.fetch || globalThis.fetch;
+  if (typeof fetchImpl !== 'function') throw new Error('This command needs Node 18+ (global fetch).');
+  const name = String(options.name || slugifyWorkerName(checked.form.title)).toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{0,62}$/.test(name)) throw new Error('Worker name must be lowercase letters, digits and hyphens (max 63 characters).');
+
+  const host = await loadCloudflareHost({ ...options, fetch: fetchImpl });
+  if (password.length < host.OWNER_PASSWORD_MIN_LENGTH) throw new Error(`The responses password must be at least ${host.OWNER_PASSWORD_MIN_LENGTH} characters.`);
+  const script = host.createWorkerScript(checked.form, { yaml });
+  const call = createCloudflareCaller(apiToken, fetchImpl);
+  const deployed = await host.deployWorker({ cfRequest: call, accountId, apiToken, workerName: name, script, password, crypto: globalThis.crypto });
+  const base = deployed.subdomain ? `https://${name}.${deployed.subdomain}.workers.dev` : '';
+  const result = {
+    ok: true,
+    name,
+    title: checked.form.title,
+    questionCount: checked.form.questions.length,
+    url: base || null,
+    responsesUrl: base ? `${base}/responses` : null,
+    csvUrl: base ? `${base}/responses.csv` : null,
+    yamlUrl: base ? `${base}/form.yaml` : null,
+    database: deployed.database,
+    workersDevEnabled: deployed.workersDevEnabled
+  };
+  if (!base) result.note = 'Deployed, but the workers.dev subdomain could not be read. Open Workers & Pages in the Cloudflare dashboard (it asks you to pick a free *.workers.dev subdomain once), then open the Worker URL shown there.';
+  else if (!deployed.workersDevEnabled) result.note = `Deployed, but the workers.dev route could not be enabled automatically. Enable it in the dashboard under Workers & Pages > ${name} > Settings > Domains & Routes.`;
+  return result;
 }
 
 // Hosted lifecycle API -------------------------------------------------------
@@ -588,6 +1091,206 @@ async function exportResponses(id, options = {}, apiKey) {
   if (!id) throw new Error('Missing form id');
   const result = await bridgeRequest('POST', responseRoute('export'), { formId: id, ...options }, apiKey);
   return result.raw != null ? result.raw : result;
+}
+
+// V1 management API ---------------------------------------------------------
+function resolveMgmtToken(formId, options = {}) {
+  return options.mgmtToken || options['mgmt-token'] || getMgmtToken(formId) || '';
+}
+function requireManagementAuth(formId, options = {}, apiKey) {
+  const mgmtToken = resolveMgmtToken(formId, options);
+  if (!mgmtToken && !(apiKey || getApiKey())) {
+    throw new Error('Management access requires --mgmt-token <token> or an API key; pass --mgmt-token or run login.');
+  }
+  return mgmtToken;
+}
+async function getForm(formId, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/forms/get', { formId, ...(mgmtToken ? { mgmtToken } : {}) }, apiKey);
+}
+async function updateFormV1(formId, yamlOrPath, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const yaml = await resolveYamlInput(yamlOrPath);
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  try {
+    return await bridgePostOptionalAuth('/v1/forms/update', {
+      formId, schema: parseYamlToForm(yaml), ...(mgmtToken ? { mgmtToken } : {}),
+      ...(options.expectedRevision != null ? { expectedRevision: options.expectedRevision } : {})
+    }, apiKey);
+  } catch (err) {
+    if (err.status === 409) {
+      const revision = err.response && err.response.currentRevision;
+      err.message = `Revision conflict${revision != null ? ` (current revision: ${revision})` : ''}. Re-fetch the form and try again.`;
+    }
+    throw err;
+  }
+}
+async function listResponsesV1(formId, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/forms/responses/list', { formId, ...(mgmtToken ? { mgmtToken } : {}), limit: options.limit, cursor: options.cursor }, apiKey);
+}
+// Matches each connector's manifest `auth.field` (see /v1/connectors/list on the worker) —
+// the backend adapters read the credential from this specific body key, not a generic name.
+const CONNECTOR_CREDENTIAL_FIELD = {
+  surveymonkey: 'smToken', tally: 'tallyToken', formbricks: 'formbricksKey', ona: 'onaToken', kobo: 'koboToken'
+};
+function buildConnectorCredentials(connectorId, token) {
+  const field = CONNECTOR_CREDENTIAL_FIELD[connectorId];
+  if (!field || !token) return {};
+  return { [field]: token };
+}
+async function listConnectors(apiKey) { return bridgePostOptionalAuth('/v1/connectors/list', {}, apiKey); }
+async function connectorImport(connectorId, credentials, sourceId, apiKey) {
+  if (!connectorId || !sourceId) throw new Error('Missing connectorId or sourceId');
+  return bridgePostOptionalAuth('/v1/connectors/import', { connectorId, credentials: credentials || {}, sourceId }, apiKey);
+}
+async function connectorExport(connectorId, credentials, formId, options = {}, apiKey) {
+  if (!connectorId || !formId) throw new Error('Missing connectorId or formId');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/connectors/export', { connectorId, credentials: credentials || {}, formId, ...(mgmtToken ? { mgmtToken } : {}), includeResponses: Boolean(options.includeResponses) }, apiKey);
+}
+async function getMe(apiKey) {
+  const key = apiKey || getApiKey();
+  if (!key) throw new Error('No GIC API key found. Run login --key <your-key>.');
+  return bridgePostOptionalAuth('/v1/me', {}, key);
+}
+
+function yamlValue(value) { return JSON.stringify(String(value == null ? '' : value)); }
+function yamlUploadValue(upload) {
+  if (!upload || typeof upload !== 'object' || Array.isArray(upload)) return null;
+  const accept = Array.isArray(upload.accept)
+    ? upload.accept.map(value => String(value).trim()).filter(Boolean).slice(0, 20)
+    : String(upload.accept || '').trim();
+  const maxBytes = Number(upload.max_bytes ?? upload.maxBytes);
+  const normalized = {};
+  if (Array.isArray(accept) ? accept.length : accept) normalized.accept = accept;
+  if (Number.isSafeInteger(maxBytes) && maxBytes > 0) normalized.max_bytes = maxBytes;
+  return normalized;
+}
+function yamlPaymentValue(payment) {
+  if (!payment || typeof payment !== 'object' || Array.isArray(payment)) return null;
+  const normalized = {};
+  const currency = String(payment.currency || '').trim().toLowerCase();
+  if (currency) normalized.currency = currency;
+  const amountMinor = Number(payment.amount_minor ?? payment.amountMinor);
+  if (Number.isSafeInteger(amountMinor) && amountMinor > 0) normalized.amount_minor = amountMinor;
+  else if (payment.amount != null && String(payment.amount).trim()) normalized.amount = String(payment.amount).trim();
+  const expression = payment.amount_expression ?? payment.amountExpression ?? payment.calculate ?? payment.expression;
+  if (expression != null && String(expression).trim()) normalized.amount_expression = String(expression).trim();
+  return normalized;
+}
+function yamlSettingValue(key, value) {
+  if (value === null) return 'null';
+  if (key === 'response_limit' || key === 'redirect_delay_seconds') return String(Number(value));
+  return yamlValue(value);
+}
+function documentToYaml(document = {}) {
+  const questions = Array.isArray(document.questions) ? document.questions : [];
+  const lines = [`title: ${yamlValue(document.title || 'Untitled Survey')}`, 'pages:'];
+  questions.forEach((question, index) => {
+    lines.push(`  - id: ${question.id != null ? question.id : question.qid != null ? question.qid : index + 1}`);
+    lines.push(`    name: ${yamlValue(question.name || question.key || slugify(question.label || `question_${index + 1}`))}`);
+    lines.push(`    label: ${yamlValue(question.label || question.name || question.key || `Question ${index + 1}`)}`);
+    lines.push(`    type: ${yamlValue(question.type || 'text')}`);
+    if (question.hint != null) lines.push(`    hint: ${yamlValue(question.hint)}`);
+    for (const key of GICQuestionSchema.QUESTION_FIELDS.passthrough) {
+      if (Object.prototype.hasOwnProperty.call(question, key)) {
+        if (key === 'upload') {
+          const upload = yamlUploadValue(question.upload);
+          if (!upload) continue;
+          const fields = Object.keys(upload);
+          if (!fields.length) lines.push('    upload: {}');
+          else {
+            lines.push('    upload:');
+            if (Object.prototype.hasOwnProperty.call(upload, 'accept')) {
+              lines.push(`      accept: ${Array.isArray(upload.accept) ? JSON.stringify(upload.accept) : yamlValue(upload.accept)}`);
+            }
+            if (Object.prototype.hasOwnProperty.call(upload, 'max_bytes')) lines.push(`      max_bytes: ${upload.max_bytes}`);
+          }
+          continue;
+        }
+        if (key === 'payment') {
+          const payment = yamlPaymentValue(question.payment);
+          if (!payment) continue;
+          const fields = Object.keys(payment);
+          if (!fields.length) lines.push('    payment: {}');
+          else {
+            lines.push('    payment:');
+            for (const paymentKey of fields) {
+              const paymentValue = payment[paymentKey];
+              lines.push(`      ${paymentKey}: ${typeof paymentValue === 'number' ? paymentValue : yamlValue(paymentValue)}`);
+            }
+          }
+          continue;
+        }
+        lines.push(`    ${key}: ${yamlValue(question[key])}`);
+      }
+    }
+    lines.push(`    required: ${Boolean(question.required)}`);
+    const options = Array.isArray(question.options) ? question.options : [];
+    if (options.length) {
+      lines.push('    options:');
+      options.forEach((option, optionIndex) => {
+        const normalized = normalizeOption(option, optionIndex);
+        lines.push(`      - name: ${yamlValue(normalized.name)}`);
+        lines.push(`        label: ${yamlValue(normalized.label)}`);
+      });
+    } else lines.push('    options: []');
+  });
+
+  if (Object.prototype.hasOwnProperty.call(document, 'settings')) {
+    const settings = GICQuestionSchema.finalizeSettings(document.settings);
+    const keys = GICQuestionSchema.SETTINGS_FIELDS.filter(key => key !== 'password')
+      .filter(key => Object.prototype.hasOwnProperty.call(settings, key));
+    if (keys.length) {
+      lines.push('settings:');
+      for (const key of keys) {
+        const value = settings[key];
+        lines.push(`  ${key}: ${yamlSettingValue(key, value)}`);
+      }
+    }
+  }
+  return `${lines.join('\n')}\n`;
+}
+
+async function highLevelCreate(idea, options = {}, apiKey) {
+  const created = await createForm(idea, apiKey);
+  const yaml = created.yaml || '';
+  const form = parseYamlToForm(yaml);
+  const result = { ...created, summary: { title: options.title || form.title, questionCount: form.questions.length } };
+  if (options.publish) {
+    const published = await publishForm(yaml, { title: options.title }, apiKey);
+    result.publish = published;
+  }
+  return result;
+}
+async function highLevelRevise(formId, instruction, options = {}, apiKey) {
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  const current = await getForm(formId, { mgmtToken }, apiKey);
+  const document = current.document || current;
+  const edited = await editForm(documentToYaml(document), instruction, apiKey);
+  try {
+    const updated = await updateFormV1(formId, edited.yaml, { mgmtToken, expectedRevision: document.revision }, apiKey);
+    return { ...updated, revision: updated.revision != null ? updated.revision : document.revision, yaml: edited.yaml };
+  } catch (err) {
+    if (err.status === 409) throw new Error('Revision conflict: the form changed since it was fetched. Re-run revise without a stale local copy.');
+    throw err;
+  }
+}
+async function highLevelResults(formId, options = {}, apiKey) {
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  const result = await listResponsesV1(formId, { ...options, mgmtToken }, apiKey);
+  return { ...result, summary: { responseCount: Array.isArray(result.responses) ? result.responses.length : 0, submittedAt: (result.responses || []).slice(0, 5).map(response => response.submittedAt).filter(Boolean) } };
+}
+async function login(key, options = {}) {
+  if (!key) return { instructions: 'Get an API key from GIC Forms → Settings → API Keys, then run gic-forms login --key <your-key>.' };
+  const me = await getMe(key);
+  const creds = readCredsFile() || {};
+  creds.gicApiKey = { ...(creds.gicApiKey || {}), forms: key };
+  writeCredsFile(creds);
+  return { ...me, loggedIn: true };
 }
 
 function escapeHtml(value) {
@@ -797,11 +1500,24 @@ async function runCli(argv) {
   if (!command || command === 'help' || command === '--help') {
     console.log(`GIC Forms CLI
 
-Environment variables:
-  GIC_API_KEY     Required. Your API key (gic_live_* or gic_admin_*)
+Free path (no GIC account or key): write form YAML, then publish it on YOUR Cloudflare.
+  CF_ACCOUNT_ID, CF_API_TOKEN   Cloudflare Account ID + token (Workers Scripts:Edit, D1:Edit)
+  GIC_RESPONSES_PASSWORD        Password (10+ chars) for the /responses page
+  deploy-cloudflare <form.yaml|-> [--name <worker-name>] [--password <pw>]
+  validate-local    <form.yaml|->   (offline check, no network)
+
+Hosted GIC path and connectors:
+  GIC_API_KEY     Your API key (gic_live_* or gic_admin_*) for the commands below
   GIC_BRIDGE_URL  Optional. Override bridge URL.
 
   Commands (user):
+  generate-publish "<idea>" [--to gic|cloudflare|tally|kobo|ona|formbricks]
+  create       "<idea>" [--publish] [--title <title>]
+  revise       <formId> "<instruction>" [--mgmt-token <token>]
+  results      <formId> [--mgmt-token <token>]
+  login        [--key <key>]
+  connectors
+  send         --to <connector> <formId> [--credential <token>] [--mgmt-token <token>] [--include-responses]
   createForm   "<prompt>" [--output yaml|json]
   editForm     <yaml|file|-> "<instruction>" [--output yaml|json]
   validateForm <yaml|file|->
@@ -821,7 +1537,7 @@ Environment variables:
   responses-export <formId> [--out responses.csv]
   embed        <formId|url> --mode link|button|iframe [--label <text>]
   site-inspect|site-install|site-remove|site-verify --file <path> [--dry-run]
-  import       <file|url> [--authorize-remote]
+  import       <file|url> [--authorize-remote] | --from <connector> --id <sourceId> [--credential <token>]
 
 Commands (admin — requires gic_admin_* key):
   adminCreateKey --label "<name>" --plan <pro|business> [--note "<note>"]
@@ -834,6 +1550,68 @@ Commands (admin — requires gic_admin_* key):
   let result;
 
   switch (command) {
+    case 'deploy-cloudflare':
+    case 'deployCloudflare':
+      result = await deployCloudflare(positional[0], { name: flags.name, password: typeof flags.password === 'string' ? flags.password : undefined });
+      break;
+    case 'validate-local':
+    case 'validateLocal': {
+      const checked = validateFormLocal(await resolveYamlInput(positional[0]));
+      result = { valid: checked.valid, errors: checked.errors, title: checked.form && checked.form.title, questionCount: checked.form ? checked.form.questions.length : 0 };
+      break;
+    }
+    case 'generate-publish': {
+      const destination = flags.to || 'gic';
+      if (destination === 'cloudflare' && !getApiKey()) {
+        throw new Error('generate-publish uses the GIC bridge and needs GIC_API_KEY. To publish on your own Cloudflare for free (no GIC account), write the form YAML yourself (see skills/gic-forms/examples/*.yaml) and run:\n  gic-forms deploy-cloudflare form.yaml\n' + CF_SETUP_HELP);
+      }
+      const tokenFields = { cloudflare: 'apiToken', tally: 'tallyToken', kobo: 'koboToken', ona: 'onaToken', formbricks: 'formbricksKey' };
+      if (!positional[0]) throw new Error('Provide a questionnaire prompt');
+      const credentials = {};
+      if (destination !== 'gic') {
+        if (!Object.hasOwn(tokenFields, destination)) throw new Error('Unsupported destination: ' + destination);
+        if (!process.env.GIC_DESTINATION_TOKEN) throw new Error('Set GIC_DESTINATION_TOKEN');
+        credentials[tokenFields[destination]] = process.env.GIC_DESTINATION_TOKEN;
+        if (destination === 'cloudflare') {
+          credentials.accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
+          credentials.password = process.env.GIC_RESPONSES_PASSWORD;
+          if (!credentials.accountId || !credentials.password) throw new Error('Set CLOUDFLARE_ACCOUNT_ID and GIC_RESPONSES_PASSWORD');
+        }
+        if (destination === 'kobo' && process.env.GIC_KOBO_SERVER) credentials.koboServer = process.env.GIC_KOBO_SERVER;
+      }
+      const publication = await bridgePost('/ai/publish', { prompt: positional[0], destination, credentials });
+      if (publication.mgmtToken) storeMgmtToken(publication.formId, publication.mgmtToken);
+      result = { url: publication.url, id: publication.formId || publication.externalId };
+      break;
+    }
+    case 'create':
+      result = await highLevelCreate(positional[0], { publish: Boolean(flags.publish), title: flags.title });
+      if (result.publish && result.publish.formId && result.publish.mgmtToken) storeMgmtToken(result.publish.formId, result.publish.mgmtToken);
+      break;
+    case 'revise':
+      result = await highLevelRevise(positional[0], positional[1], { mgmtToken: flags['mgmt-token'] });
+      break;
+    case 'results':
+      result = await highLevelResults(positional[0], { mgmtToken: flags['mgmt-token'], limit: flags.limit, cursor: flags.cursor });
+      break;
+    case 'login':
+      if (!flags.key) {
+        console.log('Get an API key from GIC Forms → Settings → API Keys, then run gic-forms login --key <your-key>.');
+        try {
+          const opener = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'start' : 'xdg-open';
+          const child = childProcess.spawn(opener, ['https://f.gic.mx'], { detached: true, stdio: 'ignore', shell: process.platform === 'win32' });
+          child.unref();
+        } catch (_) {}
+        return;
+      }
+      result = await login(flags.key);
+      break;
+    case 'connectors':
+      result = await listConnectors();
+      break;
+    case 'send':
+      result = await connectorExport(flags.to, buildConnectorCredentials(flags.to, flags.credential || flags.token || flags['tally-token']), positional[0], { mgmtToken: flags['mgmt-token'], includeResponses: Boolean(flags['include-responses']) });
+      break;
     case 'createForm':
       result = await createForm(positional[0]);
       break;
@@ -877,6 +1655,7 @@ Commands (admin — requires gic_admin_* key):
 
     case 'publish': case 'publishForm':
       result = await publishForm(positional[0], { slug: flags.slug, title: flags.title });
+      if (result && result.formId && result.mgmtToken) storeMgmtToken(result.formId, result.mgmtToken);
       break;
     case 'forms-list': case 'formsList':
       result = await listForms({ status: flags.status, limit: flags.limit });
@@ -911,7 +1690,9 @@ Commands (admin — requires gic_admin_* key):
     case 'site-verify':
       result = verifySite(flags.file); break;
     case 'import':
-      result = await importForm(positional[0], { authorizeRemote: Boolean(flags['authorize-remote']) }); break;
+      result = flags.from
+        ? await connectorImport(flags.from, buildConnectorCredentials(flags.from, flags.credential || flags.token || flags['sm-token']), flags.id || positional[0])
+        : await importForm(positional[0], { authorizeRemote: Boolean(flags['authorize-remote']) }); break;
 
     case 'adminCreateKey':
       result = await adminCreateKey(flags.label, flags.plan, flags.note);
@@ -959,6 +1740,9 @@ module.exports = {
   createForm,
   editForm,
   validateForm,
+  deployCloudflare,
+  validateFormLocal,
+  loadCloudflareHost,
   deployToTally,
   deployToFormbricks,
   uploadToONA,
@@ -985,11 +1769,30 @@ module.exports = {
   verifySite,
   normalizeImported,
   importForm,
+  // V1 management and connectors
+  getForm,
+  updateFormV1,
+  listResponsesV1,
+  listConnectors,
+  connectorImport,
+  connectorExport,
+  buildConnectorCredentials,
+  getMe,
+  documentToYaml,
+  highLevelCreate,
+  highLevelRevise,
+  highLevelResults,
+  login,
+  getMgmtToken,
+  storeMgmtToken,
+  readCredsFile,
+  writeCredsFile,
   // Internals (useful for custom integrations)
   bridgePost,
   bridgeRequest,
   parseCliArgs,
   resolveYamlInput,
   parseYamlToForm,
-  getBridgeUrl
+  getBridgeUrl,
+  getCredsFile
 };

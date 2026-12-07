@@ -632,7 +632,11 @@ function actionPanel(title, body) {
 }
 
 function template(title, body) {
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeHtml(SURVEY.title || title) + '</title><style>' + styles() + '</style></head><body><main class="page"><header class="hero"><p class="eyebrow">Cloudflare deployment</p><h1>' + escapeHtml(SURVEY.title || title) + '</h1><p class="muted">Generated from forms.gic.mx using the PRD-aligned graphical editor.</p></header>' + body + '</main><script>' + GIC_EXPR_SCRIPT + '</script><script>' + behaviorScript() + '</script></body></html>';
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeHtml(SURVEY.title || title) + '</title><link rel="alternate" type="application/yaml" href="/form.yaml"><style>' + styles() + '</style></head><body><main class="page"><header class="hero"><p class="eyebrow">Cloudflare deployment</p><h1>' + escapeHtml(SURVEY.title || title) + '</h1><p class="muted">Generated from forms.gic.mx using the PRD-aligned graphical editor.</p></header>' + body + footer() + '</main><script>' + GIC_EXPR_SCRIPT + '</script><script>' + behaviorScript() + '</script></body></html>';
+}
+
+function footer() {
+  return '<footer class="gic-footer"><p>Hosted free on your Cloudflare &middot; Built with <a href="https://forms.gic.mx/?utm_source=form_footer&amp;utm_medium=worker&amp;utm_campaign=byo_cloudflare" rel="noopener">GIC Forms</a></p><p><a href="/form.yaml">Clone this form</a> &middot; <a href="https://forms.gic.mx/skill.html?utm_source=form_footer&amp;utm_medium=worker&amp;utm_campaign=byo_cloudflare" rel="noopener">Make one with your AI agent</a></p></footer>';
 }
 
 function styles() {
@@ -664,6 +668,9 @@ function styles() {
     'table{width:100%;border-collapse:collapse;margin-top:14px;}',
     'th,td{text-align:left;padding:12px 10px;border-top:1px solid #e2e8f0;vertical-align:top;}',
     'th{width:30%;font-size:.9rem;color:#334155;}',
+    '.gic-footer{margin-top:28px;text-align:center;font-size:12px;color:#64748b;line-height:1.7;}',
+    '.gic-footer p{margin:0;}',
+    '.gic-footer a{color:#64748b;text-decoration:underline;}',
     '@media (max-width:640px){.page{padding:24px 14px 40px}.panel{padding:18px}}'
   ].join('');
 }
