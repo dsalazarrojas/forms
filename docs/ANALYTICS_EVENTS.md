@@ -1,13 +1,19 @@
-# GA4 events
+# Analytics
 
-Measurement ID `G-KE41D4D58D`. Events go through `window.gicTrack(name, params)` (`docs/assets/consent.js`).
+Site usage is measured with Cloudflare Web Analytics (cookieless, no personal
+data, no consent banner), loaded by `docs/assets/analytics.js`. The site token
+lives in that file (`CF_WEB_ANALYTICS_TOKEN`); until it is set, nothing loads.
 
-- No-op without `gtag` or `window.GIC_ANALYTICS_ID`.
-- Sent only after the visitor allows analytics. Events fired before the visitor decides are held in memory (max 20) and sent on "Allow" or dropped on "Decline". Nothing is pushed to `dataLayer` before consent.
-- Param keys must be snake_case; keys containing token, secret, password, email, key, auth, answer or phone are dropped; string values are cut to 100 chars.
-- Never pass tokens, emails, form answers or other PII.
+Google Analytics 4 and the consent banner were removed on 2026-12-15: the
+consent gate meant GA4 saw ~1 user in 28 days, so the events below were
+effectively never received.
 
-Common params in the editor: `form_path` (library YAML path, or `custom`), `source` (the `src` URL param, `guide` for guide pages).
+## Former GA4 events (no longer sent)
+
+These were sent through `window.gicTrack` after analytics consent. Callers
+that remain are guarded no-ops. Guide CTA links keep their `data-cta`
+attributes; counting them moves server-side to the f.gic.mx Worker
+(redirect + D1 counter) as a follow-up.
 
 | Event | Where | Params |
 |---|---|---|
@@ -24,14 +30,6 @@ Common params in the editor: `form_path` (library YAML path, or `custom`), `sour
 | `sm_import` | SurveyMonkey import | `outcome`: `success`, `error` |
 | `responses_view` | Responses panel opened | `form_path` |
 
-Note: `file_download` from guide pages (raw YAML/XLSForm links) is reported as `guide_cta_click` with `cta=download_yaml|download_xlsform`.
-
 ## Deep links used by guides
 
 `/preview.html?form=<yaml path>&open=publish|cloudflare|export&src=guide`
-
-## Mark as key events in GA4
-
-`publish_success`, `cloudflare_deploy_success`, `export_success`, `file_download`.
-
-Register `cta`, `target`, `format`, `outcome`, `error`, `form_path`, `source` as event-scoped custom dimensions to report on them.
