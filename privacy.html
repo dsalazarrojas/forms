@@ -81,6 +81,7 @@
         <ul>
           <li><strong>Server and CDN logs:</strong> hosting, CDN, and network providers may process IP address, user agent, request URL, referrer, and timestamp information needed to deliver and secure the site.</li>
           <li><strong>Analytics:</strong> site usage is measured with Cloudflare Web Analytics, which is cookieless and does not collect personal data or track visitors across sites. It records aggregate page views, referrers, and approximate geography.</li>
+          <li><strong>Conversion counts:</strong> guide CTA clicks are counted server-side as aggregate counts only (site and event; no guide slug, user identifier, IP storage, user-agent storage, or cookies).</li>
           <li><strong>Browser storage:</strong> the site uses <code>localStorage</code> for non-sensitive preferences and locally saved forms, and <code>sessionStorage</code> for deployment tokens and similar session-only secrets. Saved forms remain in your browser until you delete them. Session-stored tokens are cleared when the browser session ends.</li>
           <li><strong>Form content you save locally:</strong> if you use "My Forms," the YAML content, title, category, and save timestamps are stored only in your browser on your device unless you separately export or deploy them.</li>
           <li><strong>Third-party deployment data:</strong> when you choose to deploy to Cloudflare Workers, Google Forms, Google Sheets, Tally, Formbricks, ONA, or KoboToolbox, the credentials and form payload you provide are sent directly to the selected platform or to the configured bridge worker needed to complete that action.</li>
@@ -100,7 +101,7 @@
         <h2>Legal Bases</h2>
         <p>Where GDPR-style rules apply, GIC Forms relies on legitimate interests for basic site delivery, security logging, debugging, and local browser functionality requested by the user. If Mexican privacy law applies, this notice also serves as an <em>Aviso de Privacidad</em> for the website's own processing activities.</p>
         <h2>Sharing And Processors</h2>
-        <p>Depending on the feature you use, data may be processed by infrastructure and service providers such as GitHub, CDN/hosting providers, Google (for Analytics or Google Workspace deployment), Cloudflare, Stripe, Tally, Formbricks, ONA, or KoboToolbox. Those providers act under their own terms and privacy notices for the services they operate.</p>
+        <p>Depending on the feature you use, data may be processed by infrastructure and service providers such as GitHub, CDN/hosting providers, Google (for Google Workspace deployment), Cloudflare, Stripe, Tally, Formbricks, ONA, or KoboToolbox. Those providers act under their own terms and privacy notices for the services they operate.</p>
         <h2>Advertising Networks</h2>
         <p>Display advertisements may appear on this site in the future, served by the following advertising networks. These networks may use cookies and similar tracking technologies to serve ads relevant to your interests.</p>
         <ul>
@@ -111,11 +112,11 @@
         <h2>International Transfers</h2>
         <p>The site and its service providers may process data outside your country of residence, including in the United States and other jurisdictions where the relevant providers operate.</p>
         <h2>Your Rights</h2>
-        <p>Depending on your location, you may have rights to access, correct, delete, restrict, object to, or port personal data, and to withdraw consent for analytics at any time. Under Mexican law, you may also exercise ARCO rights: access, rectification, cancellation, and opposition. California residents may request disclosure of categories processed and request deletion, subject to applicable exceptions. GIC Forms does not sell personal information in exchange for money.</p>
+        <p>Depending on your location, you may have rights to access, correct, delete, restrict, object to, or port personal data, and to ask about aggregate analytics processing at any time. Under Mexican law, you may also exercise ARCO rights: access, rectification, cancellation, and opposition. California residents may request disclosure of categories processed and request deletion, subject to applicable exceptions. GIC Forms does not sell personal information in exchange for money.</p>
         <h2>How To Exercise Rights</h2>
         <p>For browser-stored data under your control, you can clear local site data directly in your browser. For project-level requests, contact the project through the channels listed on <a href="/contact.html">Contact</a> and include enough detail to identify the relevant page, action, or data element.</p>
         <h2>Data Retention</h2>
-        <p>Analytics data retention is governed by Google Analytics settings once consent is granted. Browser-stored YAML, preferences, and saved forms remain on your device until deleted by you. Session tokens are intended to expire at the end of the browser session.</p>
+        <p>Cloudflare Web Analytics and aggregate conversion counts are retained in aggregate form only; no personal data is stored. Browser-stored YAML, preferences, and saved forms remain on your device until deleted by you. Session tokens are intended to expire at the end of the browser session.</p>
         <h2>Children</h2>
         <p>This site is not directed to children under 13, and the project does not intentionally collect personal information from children through the public template library.</p>
         <h2>Your Responsibility When You Deploy A Template</h2>

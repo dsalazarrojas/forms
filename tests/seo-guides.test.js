@@ -76,9 +76,31 @@ test('guide page has CTAs, deep links, FAQ JSON-LD, analytics and CSP', () => {
   assert.doesNotMatch(page, /googletagmanager|google-analytics/);
   assert.match(page, /Content-Security-Policy[^>]*static\.cloudflareinsights\.com/);
   assert.match(page, /Content-Security-Policy[^>]*connect-src[^"]*cloudflareinsights\.com/);
+  assert.match(page, /Content-Security-Policy[^>]*connect-src[^"]*https:\/\/f\.gic\.mx/);
+  assert.match(page, /navigator\.sendBeacon\('https:\/\/f\.gic\.mx\/e'/);
+  assert.match(page, /site: 'forms', event: 'guide_cta_click'/);
   assert.match(page, /Related incident report forms templates/);
   const faq = JSON.parse(page.match(/<script type="application\/ld\+json">(\{"@context": "https:\/\/schema\.org", "@type": "FAQPage".*?)<\/script>/)[1]);
   assert.equal(faq.mainEntity.length, 3);
+});
+
+test('guide CTA beacon is fire-and-forget when the counter is down', () => {
+  const { page } = renderFixture('shape-pages.yaml');
+  const match = page.match(/<script>\s*(document\.addEventListener\('click'[\s\S]*?)<\/script>/);
+  assert.ok(match, 'guide click script present');
+  const script = match[1];
+  assert.doesNotMatch(script, /\bawait\b/);
+  let handler = null;
+  const context = {
+    document: { addEventListener(type, fn) { if (type === 'click') handler = fn; } },
+    navigator: { sendBeacon() { throw new Error('counter down'); } },
+    Blob,
+    JSON,
+    console
+  };
+  vm.runInNewContext(script, context);
+  assert.equal(typeof handler, 'function');
+  assert.doesNotThrow(() => handler({ target: { closest: () => ({}) } }));
 });
 
 test('unparseable YAML is skipped without crashing and page still renders', () => {

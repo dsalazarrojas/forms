@@ -15,9 +15,11 @@ effectively never received.
 ## Former GA4 events (no longer sent)
 
 These were sent through `window.gicTrack` after analytics consent. Callers
-that remain are guarded no-ops. Guide CTA links keep their `data-cta`
-attributes; counting them moves server-side to the f.gic.mx Worker
-(redirect + D1 counter) as a follow-up.
+that remain are guarded no-ops except the guide CTA count: guide pages now send
+`navigator.sendBeacon('https://f.gic.mx/e', {site:'forms', event:'guide_cta_click'})`
+on `[data-cta]` clicks (count only — no guide slug, CTA value, user identifier,
+IP storage, user-agent storage or cookies). The Worker stores daily aggregate
+counts in D1; see `SITES.md` in gic-growth and `formsPrivate` README for `/e`.
 
 | Event | Where | Params |
 |---|---|---|
