@@ -70,9 +70,12 @@ test('guide page has CTAs, deep links, FAQ JSON-LD, analytics and CSP', () => {
   assert.match(page, /data-cta="gic_mx"/);
   assert.match(page, /GicCollect/);
   assert.match(page, /utm_source=forms_gic_mx/);
-  assert.match(page, /GIC_ANALYTICS_ID/);
-  assert.match(page, /src="\/docs\/assets\/consent\.js"/);
-  assert.match(page, /Content-Security-Policy[^>]*googletagmanager\.com/);
+  assert.doesNotMatch(page, /GIC_ANALYTICS_ID/);
+  assert.doesNotMatch(page, /consent\.js/);
+  assert.doesNotMatch(page, /analytics\.js/);
+  assert.doesNotMatch(page, /googletagmanager|google-analytics/);
+  assert.match(page, /Content-Security-Policy[^>]*static\.cloudflareinsights\.com/);
+  assert.match(page, /Content-Security-Policy[^>]*connect-src[^"]*cloudflareinsights\.com/);
   assert.match(page, /Related incident report forms templates/);
   const faq = JSON.parse(page.match(/<script type="application\/ld\+json">(\{"@context": "https:\/\/schema\.org", "@type": "FAQPage".*?)<\/script>/)[1]);
   assert.equal(faq.mainEntity.length, 3);
@@ -94,68 +97,6 @@ test('committed guides have the new title, description length and question list'
   assert.ok(desc.length <= 155 + 20); // allows HTML escaping
   assert.match(html, /id="questions"/);
   assert.match(html, /Substance Category/);
-});
-
-// ── gicTrack ────────────────────────────────────────────────────────────────
-
-function loadConsent({ consent, id } = {}) {
-  const store = consent ? { 'gic-analytics-consent': consent } : {};
-  const window = { GIC_ANALYTICS_ID: id };
-  const context = {
-    window,
-    localStorage: { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = v; } },
-    document: {
-      readyState: 'loading',
-      addEventListener() {},
-      getElementById: () => null,
-      querySelector: () => null,
-      createElement: () => ({ dataset: {}, style: {} }),
-      head: { appendChild() {} },
-      body: { appendChild() {} }
-    },
-    console
-  };
-  vm.runInNewContext(fs.readFileSync(path.join(root, 'docs/assets/consent.js'), 'utf8'), context);
-  return window;
-}
-
-const events = w => JSON.parse(JSON.stringify((w.dataLayer || []).filter(a => a[0] === 'event').map(a => [a[1], a[2]])));
-
-test('gicTrack is a no-op without gtag or a measurement id', () => {
-  const noId = loadConsent({ consent: 'granted' });
-  noId.gicTrack('publish_success', { form_path: 'a.yaml' });
-  assert.deepEqual(events(noId), []);
-  const noGtag = loadConsent({ consent: 'granted', id: 'G-TEST' });
-  noGtag.gtag = undefined;
-  assert.doesNotThrow(() => noGtag.gicTrack('publish_success', {}));
-});
-
-test('gicTrack respects consent: granted sends, denied drops, undecided queues until grant', () => {
-  const granted = loadConsent({ consent: 'granted', id: 'G-TEST' });
-  granted.gicTrack('publish_success', { form_path: 'a.yaml', token: 'secret', user_email: 'x@y.z', ok: true });
-  assert.deepEqual(events(granted), [['publish_success', { form_path: 'a.yaml', ok: true }]]);
-
-  const denied = loadConsent({ consent: 'denied', id: 'G-TEST' });
-  denied.gicTrack('publish_success', {});
-  assert.deepEqual(events(denied), []);
-
-  const undecided = loadConsent({ id: 'G-TEST' });
-  undecided.gicTrack('template_open', { form_path: 'a.yaml' });
-  assert.deepEqual(events(undecided), []); // nothing reaches dataLayer before consent
-  undecided.GICConsent.setConsentValue('granted');
-  assert.deepEqual(events(undecided), [['template_open', { form_path: 'a.yaml' }]]);
-
-  const declined = loadConsent({ id: 'G-TEST' });
-  declined.gicTrack('template_open', {});
-  declined.GICConsent.setConsentValue('denied');
-  declined.GICConsent.setConsentValue('granted');
-  assert.deepEqual(events(declined), []);
-});
-
-test('gicTrack rejects malformed event names', () => {
-  const w = loadConsent({ consent: 'granted', id: 'G-TEST' });
-  w.gicTrack('Bad Name!', {});
-  assert.deepEqual(events(w), []);
 });
 
 // ── editor deep link ────────────────────────────────────────────────────────

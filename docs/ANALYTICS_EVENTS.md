@@ -1,8 +1,12 @@
 # Analytics
 
 Site usage is measured with Cloudflare Web Analytics (cookieless, no personal
-data, no consent banner), loaded by `docs/assets/analytics.js`. The site token
-lives in that file (`CF_WEB_ANALYTICS_TOKEN`); until it is set, nothing loads.
+data, no consent banner). Cloudflare injects the beacon at the edge on
+forms.gic.mx through the existing automatic-setup site for the gic.mx zone
+(token `1c51982b13d74194af069afc7cc7057c`), so pages carry no loader script and
+only need a CSP that allows `static.cloudflareinsights.com` and
+`cloudflareinsights.com`. Do not add a manual beacon snippet: it would
+double-count page views.
 
 Google Analytics 4 and the consent banner were removed on 2026-12-15: the
 consent gate meant GA4 saw ~1 user in 28 days, so the events below were

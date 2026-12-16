@@ -631,8 +631,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
     analytics_head = ""
     if analytics:
         analytics_head = f"""
-  <meta http-equiv="Content-Security-Policy" content="{html.escape(GUIDE_CSP)}">
-  <script src="/docs/assets/analytics.js"></script>"""
+  <meta http-equiv="Content-Security-Policy" content="{html.escape(GUIDE_CSP)}">"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
