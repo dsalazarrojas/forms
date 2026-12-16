@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://forms.gic.mx/privacy.html">
 
   <!-- Content Security Policy -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com; frame-src 'none'; object-src 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-src 'none'; object-src 'none';">
 
   <!-- Dark mode FOUC prevention -->
   <script>if(localStorage.getItem('gic-theme')==='dark'||(!localStorage.getItem('gic-theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}</script>
@@ -80,7 +80,7 @@
         <h2>Information Processed</h2>
         <ul>
           <li><strong>Server and CDN logs:</strong> hosting, CDN, and network providers may process IP address, user agent, request URL, referrer, and timestamp information needed to deliver and secure the site.</li>
-          <li><strong>Optional analytics:</strong> Google Analytics 4 is loaded only after you opt in through the site's consent banner. When enabled, analytics may process pseudonymous usage information such as page views, device/browser metadata, approximate geography, and interaction events.</li>
+          <li><strong>Analytics:</strong> site usage is measured with Cloudflare Web Analytics, which is cookieless and does not collect personal data or track visitors across sites. It records aggregate page views, referrers, and approximate geography.</li>
           <li><strong>Browser storage:</strong> the site uses <code>localStorage</code> for non-sensitive preferences and locally saved forms, and <code>sessionStorage</code> for deployment tokens and similar session-only secrets. Saved forms remain in your browser until you delete them. Session-stored tokens are cleared when the browser session ends.</li>
           <li><strong>Form content you save locally:</strong> if you use "My Forms," the YAML content, title, category, and save timestamps are stored only in your browser on your device unless you separately export or deploy them.</li>
           <li><strong>Third-party deployment data:</strong> when you choose to deploy to Cloudflare Workers, Google Forms, Google Sheets, Tally, Formbricks, ONA, or KoboToolbox, the credentials and form payload you provide are sent directly to the selected platform or to the configured bridge worker needed to complete that action.</li>
@@ -88,17 +88,17 @@
           <li><strong>Subscription data:</strong> if you purchase a Pro or Business subscription, payment is processed by Stripe. GIC Forms receives a subscription status token (JWT) stored in <code>localStorage</code>. No payment card details are stored by this site.</li>
         </ul>
         <h2>Cookies And Similar Technologies</h2>
-        <p>The site uses browser storage technologies rather than an account system. Analytics cookies or equivalent analytics storage are not activated unless you consent. Functional storage may still be used for theme preference, saved local forms, and session-only deployment state.</p>
+        <p>The site uses browser storage technologies rather than an account system. Analytics on this site are cookieless; no analytics cookies or equivalent storage are used. Functional storage may still be used for theme preference, saved local forms, and session-only deployment state.</p>
         <h2>Purposes Of Processing</h2>
         <ul>
           <li>To deliver pages, templates, and preview functionality.</li>
           <li>To remember your browser-side preferences and locally saved work.</li>
           <li>To execute a deployment or export action that you explicitly request.</li>
-          <li>To measure site usage only when analytics consent has been granted.</li>
+          <li>To measure aggregate site usage with cookieless analytics.</li>
           <li>To secure, debug, and maintain the service.</li>
         </ul>
         <h2>Legal Bases</h2>
-        <p>Where GDPR-style rules apply, GIC Forms relies on consent for optional analytics and legitimate interests for basic site delivery, security logging, debugging, and local browser functionality requested by the user. If Mexican privacy law applies, this notice also serves as an <em>Aviso de Privacidad</em> for the website's own processing activities.</p>
+        <p>Where GDPR-style rules apply, GIC Forms relies on legitimate interests for basic site delivery, security logging, debugging, and local browser functionality requested by the user. If Mexican privacy law applies, this notice also serves as an <em>Aviso de Privacidad</em> for the website's own processing activities.</p>
         <h2>Sharing And Processors</h2>
         <p>Depending on the feature you use, data may be processed by infrastructure and service providers such as GitHub, CDN/hosting providers, Google (for Analytics or Google Workspace deployment), Cloudflare, Stripe, Tally, Formbricks, ONA, or KoboToolbox. Those providers act under their own terms and privacy notices for the services they operate.</p>
         <h2>Advertising Networks</h2>

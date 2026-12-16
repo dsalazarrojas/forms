@@ -29,31 +29,18 @@ GIC_MX_URL = "https://gic.mx/?utm_source=forms_gic_mx&utm_medium=guide&utm_campa
 GICCOLLECT_URL = "https://apps.apple.com/us/app/gic-collect/id1485932698"
 TODAY = date.today().isoformat()
 
-# Same shape as index.html's policy, plus the GA4 collection hosts that gtag.js uses.
+# Same shape as index.html's policy, plus the Cloudflare Web Analytics beacon hosts.
 GUIDE_CSP = (
     "default-src 'self'; "
-    "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; "
+    "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; "
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
     "font-src 'self' https://fonts.gstatic.com; "
     "img-src 'self' data: https:; "
-    "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com "
-    "https://*.analytics.google.com https://www.googletagmanager.com; "
+    "connect-src 'self' https://cloudflareinsights.com; "
     "frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
 )
 
-# Tiny click tracker: reads data-cta on guide links and calls window.gicTrack (a no-op without consent).
-GUIDE_TRACK_SCRIPT = """
-  <script>
-  document.addEventListener('click', function (event) {
-    var link = event.target.closest && event.target.closest('[data-cta]');
-    if (!link || typeof window.gicTrack !== 'function') return;
-    window.gicTrack('guide_cta_click', {
-      cta: link.getAttribute('data-cta'),
-      form_path: document.body.getAttribute('data-form-path') || '',
-      transport_type: 'beacon'
-    });
-  });
-  </script>"""
+# Guide CTA links keep data-cta attributes; counting moves server-side (f.gic.mx Worker, follow-up).
 
 MAX_GUIDES = 400
 MAX_PER_CATEGORY = 8
@@ -190,8 +177,6 @@ def build_default_paragraphs(title: str, category_label: str, qcount: int, quest
         ),
     ]
 
-
-ANALYTICS_ID = "G-KE41D4D58D"
 
 TYPE_LABELS = {
     "text": "Short text",
@@ -646,9 +631,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
     analytics_head = ""
     if analytics:
         analytics_head = f"""
-  <meta http-equiv="Content-Security-Policy" content="{html.escape(GUIDE_CSP)}">
-  <script>window.GIC_ANALYTICS_ID='{ANALYTICS_ID}';</script>
-  <script src="/docs/assets/consent.js"></script>"""
+  <meta http-equiv="Content-Security-Policy" content="{html.escape(GUIDE_CSP)}">"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -800,6 +783,7 @@ def page_shell(*, title: str, description: str, canonical_path: str, body: str, 
   <footer>
     <div class="wrap small">
       <p>GIC Forms publishes YAML form templates, guides, and deployment resources for data collection workflows. Forms are licensed under CC BY 4.0 and code is licensed under MIT.</p>
+      <p>Analytics on this site are cookieless and no personal data is collected.</p>
       <p>
         <a href="{SITE_URL}/privacy.html">Privacy</a> |
         <a href="{SITE_URL}/terms.html">Terms</a> |
@@ -920,7 +904,6 @@ def render_guide_page(form: dict, items: list[dict] | None, paragraphs: list[str
             json.dumps(faq_ld, ensure_ascii=True),
         ],
         analytics=True,
-        body_end=GUIDE_TRACK_SCRIPT,
         body_attrs=f' data-form-path="{html.escape(form_path)}"',
     )
     return page_title, description, page
