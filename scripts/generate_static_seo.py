@@ -36,11 +36,23 @@ GUIDE_CSP = (
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
     "font-src 'self' https://fonts.gstatic.com; "
     "img-src 'self' data: https:; "
-    "connect-src 'self' https://cloudflareinsights.com; "
+    "connect-src 'self' https://cloudflareinsights.com https://f.gic.mx; "
     "frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
 )
 
-# Guide CTA links keep data-cta attributes; counting moves server-side (f.gic.mx Worker, follow-up).
+# Guide CTA clicks are counted server-side via POST https://f.gic.mx/e
+# (count only: no per-user or per-guide identifiers, no cookies).
+GUIDE_CTA_TRACK_SCRIPT = """
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target && event.target.closest ? event.target.closest('[data-cta]') : null;
+    if (!link || !navigator.sendBeacon) return;
+    try {
+      var payload = JSON.stringify({ site: 'forms', event: 'guide_cta_click' });
+      navigator.sendBeacon('https://f.gic.mx/e', new Blob([payload], { type: 'text/plain;charset=UTF-8' }));
+    } catch (_) {}
+  }, { passive: true });
+  </script>"""
 
 MAX_GUIDES = 400
 MAX_PER_CATEGORY = 8
@@ -904,6 +916,7 @@ def render_guide_page(form: dict, items: list[dict] | None, paragraphs: list[str
             json.dumps(faq_ld, ensure_ascii=True),
         ],
         analytics=True,
+        body_end=GUIDE_CTA_TRACK_SCRIPT,
         body_attrs=f' data-form-path="{html.escape(form_path)}"',
     )
     return page_title, description, page

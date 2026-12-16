@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://static.cloudflareinsights.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://cloudflareinsights.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://static.cloudflareinsights.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://cloudflareinsights.com https://f.gic.mx; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
   <title>Free Canvas Print Order Form Template | Edit &amp; Publish</title>
   <meta name="description" content="Free Canvas Print Order Form with 24 questions: ZIP or postal code, width, or select preset size. Share online, deploy to Cloudflare, or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/026-canvas-print-order-form-payment-forms.html">
@@ -266,5 +266,15 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target && event.target.closest ? event.target.closest('[data-cta]') : null;
+    if (!link || !navigator.sendBeacon) return;
+    try {
+      var payload = JSON.stringify({ site: 'forms', event: 'guide_cta_click' });
+      navigator.sendBeacon('https://f.gic.mx/e', new Blob([payload], { type: 'text/plain;charset=UTF-8' }));
+    } catch (_) {}
+  }, { passive: true });
+  </script>
 </body>
 </html>
