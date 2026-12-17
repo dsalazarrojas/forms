@@ -58,18 +58,18 @@ GUIDE_CTA_TRACK_SCRIPT = """
 # Keep these keyed by source form path so regeneration never changes the URL set.
 GUIDE_SEO_OVERRIDES = {
     "rsvp_forms/008_alumni_sports_event_rsvp_form--rsvp_forms.yaml": {
-        "title": "Alumni Sports Event RSVP Form | Free",
-        "h1": "Alumni Sports Event RSVP Form",
-        "faq_title": "Alumni Sports Event RSVP Form",
-        "description": "Free alumni sports event RSVP form for game selection, date, attendance, guests, jersey size and access needs. Customize online or collect offline with XLSForm.",
-        "intro": "Free alumni sports event RSVP form for alumni game and homecoming organizers. It collects game choice, date, attendance, guests, player interest, jersey size, food and access needs. It does not collect team rosters or payments.",
+        "title": "Alumni Sports Event Registration Form | Free",
+        "h1": "Alumni Sports Event Registration Form",
+        "faq_title": "Alumni Sports Event Registration Form",
+        "description": "Free alumni sports event registration form for schedules, rosters, RSVPs, guests, and payments without card data. XLSForm works offline with ODK or Kobo.",
+        "intro": "Free alumni sports event registration form for reunion organizers. It collects the event schedule, RSVP, a repeatable player roster, guests, and payment amount, method, and status without card data. Use the XLSForm for offline collection in ODK- or Kobo-compatible apps.",
     },
     "incident_report_forms/033_chemical_spill_report_form--incident_report_forms.yaml": {
-        "title": "Chemical Spill Report Form Template | Free",
-        "h1": "Chemical Spill Report Form",
-        "faq_title": "Chemical Spill Report Form",
-        "description": "Free chemical spill report form for facilities: log location, substance, quantity, exposure, containment and cleanup. XLSForm enables offline collection.",
-        "intro": "Free chemical spill report form for facility teams. It records spill location, substance, estimated quantity, exposure, containment, cleanup and environmental release. Oil and fuel are selectable categories, but the template is not tailored to oil-and-gas operations. Export the XLSForm for offline collection in Kobo or ODK-compatible apps.",
+        "title": "Oil and Gas Spill Response Report Form | Free",
+        "h1": "Oil and Gas Spill Response Report Form",
+        "faq_title": "Oil and Gas Spill Response Report Form",
+        "description": "Free oil and gas spill response report form: capture asset, equipment, status, quantity, unit, containment, and notices. Use its XLSForm offline in ODK or Kobo.",
+        "intro": "Free oil and gas spill response report form for operations teams. It captures asset or site type, equipment involved, operational status, spill details, quantity and unit, containment, cleanup, and regulatory notification details. Other facilities can select Other operation and skip oil-and-gas fields. Export the XLSForm for offline collection in Kobo or ODK-compatible apps.",
     },
     "job_application_forms/035_chemist_job_application_form--job_application_forms.yaml": {
         "title": "Chemist Job Application Form Template | Free",
@@ -374,7 +374,7 @@ def load_questions(form_path: str) -> list[dict] | None:
 
 
 def answerable(items: list[dict]) -> list[dict]:
-    return [q for q in items if q["type"] != "note"]
+    return [q for q in items if q["type"] not in ("note", "begin_repeat", "end_repeat")]
 
 
 def estimate_time(items: list[dict]) -> str:
@@ -508,13 +508,18 @@ def render_question_list(items: list[dict]) -> str:
     open_list = False
     number = 0
     for q in items:
-        if q["type"] == "note":
+        if q["type"] in ("note", "begin_repeat"):
             if open_list:
                 parts.append("</ol>")
                 open_list = False
             parts.append(f'<h3 class="q-section">{html.escape(q["label"])}</h3>')
             if q["hint"]:
                 parts.append(f'<p class="q-hint">{html.escape(q["hint"])}</p>')
+            continue
+        if q["type"] == "end_repeat":
+            if open_list:
+                parts.append("</ol>")
+                open_list = False
             continue
         if not open_list:
             parts.append(f'<ol class="qlist" start="{number + 1}">')
@@ -994,7 +999,11 @@ def render_guide_page(form: dict, items: list[dict] | None, paragraphs: list[str
     return page_title, description, page
 
 
-def build_guides(forms: list[dict], write_guides: bool = True) -> tuple[list[dict], dict[str, list[dict]]]:
+def build_guides(
+    forms: list[dict],
+    write_guides: bool = True,
+    only_form_paths: set[str] | None = None,
+) -> tuple[list[dict], dict[str, list[dict]]]:
     selected = select_guides(forms)
     by_category: dict[str, list[dict]] = defaultdict(list)
     category_counts: Counter[str] = Counter(form.get("category") or "other_forms" for form in selected)
@@ -1006,6 +1015,7 @@ def build_guides(forms: list[dict], write_guides: bool = True) -> tuple[list[dic
         by_category[form["category"]].append(form)
 
     stats = {"question_lists": 0, "question_list_skipped": 0}
+    guide_pages_written = 0
     for form in selected:
         title = clean_title(form["title"])
         category = form["category"]
@@ -1034,10 +1044,12 @@ def build_guides(forms: list[dict], write_guides: bool = True) -> tuple[list[dic
         stats["question_lists" if items else "question_list_skipped"] += 1
         related = related_forms(form, by_category[category])
         _, _, page = render_guide_page(form, items, paragraphs, category_label, category_link, related, has_xlsx)
-        if write_guides:
+        if write_guides and (only_form_paths is None or form_path in only_form_paths):
             write_page(GUIDES_DIR / f"{form['guideSlug']}.html", page)
+            guide_pages_written += 1
 
     build_guides.stats = stats  # type: ignore[attr-defined]
+    build_guides.pages_written = guide_pages_written  # type: ignore[attr-defined]
     return selected, by_category
 
 
@@ -1229,9 +1241,23 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Generate static form guides, indexes, categories, and sitemap.")
     parser.add_argument("--no-sitemap", action="store_true", help="Leave the submitted sitemap files byte-for-byte unchanged.")
     parser.add_argument("--indexes-only", action="store_true", help="Refresh guide/category indexes without rewriting individual guide pages.")
+    parser.add_argument(
+        "--only-form-path",
+        action="append",
+        help="Regenerate only the guide for this repository relative YAML path. May be repeated; skips index, category, and sitemap outputs.",
+    )
     args = parser.parse_args()
     data = load_index()
     forms = data["forms"]
+    if args.only_form_path:
+        known_paths = {form.get("filePath") for form in forms}
+        missing = set(args.only_form_path) - known_paths
+        if missing:
+            parser.error("unknown form path(s): " + ", ".join(sorted(missing)))
+        selected, _ = build_guides(forms, only_form_paths=set(args.only_form_path))
+        print(json.dumps({"guide_pages_written": getattr(build_guides, "pages_written", 0), "site_indexes": "unchanged", "sitemap": "unchanged"}))
+        return
+
     selected, by_category = build_guides(forms, write_guides=not args.indexes_only)
     build_guide_index(selected)
     category_pages = build_categories(by_category)
@@ -1242,7 +1268,7 @@ def main() -> None:
             {
                 "guides": len(selected),
                 "categories": len(category_pages),
-                "guide_pages_written": 0 if args.indexes_only else len(selected),
+                "guide_pages_written": getattr(build_guides, "pages_written", 0),
                 "question_lists_rendered": getattr(build_guides, "stats", {}).get("question_lists"),
                 "question_lists_skipped_unparseable": getattr(build_guides, "stats", {}).get("question_list_skipped"),
                 "sitemap": "unchanged" if args.no_sitemap else "rebuilt",

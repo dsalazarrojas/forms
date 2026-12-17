@@ -114,18 +114,72 @@ inputSchema:
     - id: 15
       name: estimated_quantity
       label: Estimated Quantity
-      hint: Amount spilled
-      type: text
+      hint: Enter the estimated amount spilled; choose its unit in the next field.
+      type: decimal
       options: []
       required: true
     - id: 16
+      name: quantity_unit
+      label: Quantity Unit
+      hint: Select the unit used for the estimated quantity.
+      type: select_one
+      options:
+      - Liters
+      - Gallons
+      - Barrels
+      required: true
+    - id: 17
+      name: industry_context
+      label: Operation Type
+      hint: Select oil and gas only for spills at an oil or gas operation; other facilities can choose Other operation.
+      type: select_one
+      options:
+      - Oil and gas operation
+      - Other operation
+      required: true
+    - id: 18
+      name: asset_site_type
+      label: Oil and Gas Asset or Site Type
+      hint: Identify the asset or site where the spill occurred.
+      type: select_one
+      options:
+      - Production site
+      - Drilling site
+      - Pipeline
+      - Processing or refinery
+      - Storage terminal
+      - Service base
+      - Other oil and gas site
+      required: false
+      relevant: "${industry_context} = 'oil_and_gas_operation'"
+    - id: 19
+      name: equipment_involved
+      label: Oil and Gas Equipment Involved
+      hint: Record the equipment involved, such as a tank, pump, valve, line, or vehicle.
+      type: text
+      options: []
+      required: false
+      relevant: "${industry_context} = 'oil_and_gas_operation'"
+    - id: 20
+      name: operational_status
+      label: Operational Status
+      hint: Record the site's operating status when the spill was reported.
+      type: select_one
+      options:
+      - Operating
+      - Shut down
+      - Isolated
+      - Unknown
+      required: false
+      relevant: "${industry_context} = 'oil_and_gas_operation'"
+    - id: 21
       name: spill_area
       label: Area Affected
       hint: Approximate area covered by spill
       type: text
       options: []
       required: true
-    - id: 17
+    - id: 22
       name: spill_cause
       label: Cause of Spill
       hint: What caused the spill
@@ -140,28 +194,28 @@ inputSchema:
       - Unknown
       - Other
       required: true
-    - id: 18
+    - id: 23
       name: cause_description
       label: Cause Description
       hint: Describe how the spill occurred
       type: text
       options: []
       required: true
-    - id: 19
+    - id: 24
       name: personnel_exposed
       label: Number of Personnel Exposed
       hint: How many people were exposed
       type: number
       options: []
       required: true
-    - id: 20
+    - id: 25
       name: injuries_illnesses
       label: Injuries or Illnesses
       hint: Describe any injuries or illnesses
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 26
       name: first_aid_rendered
       label: Was First Aid Rendered
       hint: Was first aid provided
@@ -171,14 +225,14 @@ inputSchema:
       - 'No'
       - Not applicable
       required: true
-    - id: 22
+    - id: 27
       name: medical_treatment
       label: Medical Treatment
       hint: Describe any medical treatment
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 28
       name: hospitalization
       label: Were Any Hospitalized
       hint: Did anyone require hospitalization
@@ -187,7 +241,7 @@ inputSchema:
       - 'Yes'
       - 'No'
       required: true
-    - id: 24
+    - id: 29
       name: ppe_used
       label: Was PPE Used
       hint: Was personal protective equipment worn
@@ -198,7 +252,7 @@ inputSchema:
       - No PPE used
       - Not applicable
       required: true
-    - id: 25
+    - id: 30
       name: containment_status
       label: Containment Status
       hint: Has the spill been contained
@@ -209,7 +263,7 @@ inputSchema:
       - Not yet contained
       - Cleanup complete
       required: true
-    - id: 26
+    - id: 31
       name: cleanup_status
       label: Cleanup Status
       hint: Current cleanup status
@@ -220,14 +274,14 @@ inputSchema:
       - Cleanup not started
       - Awaiting contractor
       required: true
-    - id: 27
+    - id: 32
       name: waste_disposal_method
       label: Waste Disposal Method
       hint: How will waste be disposed
       type: text
       options: []
       required: true
-    - id: 28
+    - id: 33
       name: environmental_release
       label: Environmental Release
       hint: Did substance reach environment
@@ -238,7 +292,7 @@ inputSchema:
       - No environmental release
       - Unknown
       required: true
-    - id: 29
+    - id: 34
       name: notifications_made
       label: Notifications Made
       hint: Who was notified
@@ -254,7 +308,7 @@ inputSchema:
       - Media
       - None
       required: true
-    - id: 30
+    - id: 35
       name: regulatory_reporting
       label: Regulatory Reporting Required
       hint: Is regulatory reporting required
@@ -265,7 +319,23 @@ inputSchema:
       - 'No'
       - Not sure
       required: true
-    - id: 31
+    - id: 36
+      name: regulatory_agency_notified
+      label: Regulatory Agency Notified
+      hint: If reporting is required or has been made, record the agency or authority contacted; confirm local requirements separately.
+      type: text
+      options: []
+      required: false
+      relevant: "${regulatory_reporting} = 'yes_completed' or ${regulatory_reporting} = 'yes_pending'"
+    - id: 37
+      name: regulatory_notification_reference
+      label: Regulatory Notification Reference
+      hint: Optional case, submission, or notification reference; do not enter confidential credentials.
+      type: text
+      options: []
+      required: false
+      relevant: "${regulatory_reporting} = 'yes_completed' or ${regulatory_reporting} = 'yes_pending'"
+    - id: 38
       name: photos_taken
       label: Were Photos Taken
       hint: Is photographic evidence available
@@ -274,14 +344,14 @@ inputSchema:
       - 'Yes'
       - 'No'
       required: true
-    - id: 32
+    - id: 39
       name: corrective_actions
       label: Corrective Actions
       hint: Actions taken to prevent recurrence
       type: text
       options: []
       required: true
-    - id: 33
+    - id: 40
       name: follow_up_required
       label: Follow-up Required
       hint: Is follow-up needed
@@ -291,21 +361,21 @@ inputSchema:
       - Yes, pending
       - 'No'
       required: true
-    - id: 34
+    - id: 41
       name: follow_up_date
       label: Follow-up Date
       hint: Date for follow-up
       type: date
       options: []
       required: false
-    - id: 35
+    - id: 42
       name: reviewer_name
       label: Reviewer Name
       hint: Name of person reviewing report
       type: text
       options: []
       required: false
-    - id: 36
+    - id: 43
       name: reviewer_signature
       label: Reviewer Signature
       hint: I have reviewed this report
@@ -314,7 +384,7 @@ inputSchema:
       - Yes, reviewed
       - 'No'
       required: false
-    - id: 37
+    - id: 44
       name: reporter_signature
       label: Reporter Signature
       hint: I certify this report is accurate

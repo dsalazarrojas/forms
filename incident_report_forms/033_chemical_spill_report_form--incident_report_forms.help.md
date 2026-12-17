@@ -1,29 +1,18 @@
 # Chemical Spill Report Form - Help Guide
 
 ## Purpose
-This form is designed to gather information about chemical spills that have occurred within a facility. It is intended to be completed by the person reporting the spill, and provides details about the spill, its cause, containment status, cleanup efforts, and potential environmental releases. The form is used to track and report incidents to regulatory agencies and internal stakeholders.
+This chemical spill report template records the substance, location, estimated quantity and unit, exposure, containment, cleanup, environmental release, and notification status. For oil and gas operations it also captures asset or site type, equipment involved, and operational status; those questions are skipped for other operations. Its XLSForm can be used for offline collection in ODK- or Kobo-compatible apps. Confirm local reporting duties separately; completing this form does not itself notify an authority.
 
 ## How To Complete This Form
 
 1. Fill in your details as the reporter, including your name, title, and contact information.
 2. Provide the facility's name and the specific location where the spill occurred.
-3. Report the details of the spill, including the date and time it happened, the substance involved, and the estimated quantity spilled.
-4. Indicate the cause of the spill and describe its circumstances.
-5. Report on any injuries or illnesses sustained during the spill.
-6. Indicate if first aid was provided and describe any medical treatment.
-7. Report on whether anyone was hospitalized due to the spill.
-8. State whether personal protective equipment (PPE) was used during the spill.
-9. Report on the containment and cleanup status of the spill.
-10. Indicate if waste disposal method will be used.
-11. Report on any environmental releases.
-12. Notify any relevant parties, including regulatory agencies and internal stakeholders.
-13. Indicate if regulatory reporting is required.
-14. Report on whether photographic evidence is available.
-15. Describe any corrective actions taken to prevent recurrence.
-16. Indicate if follow-up is required.
-17. Provide the date for follow-up.
-18. Sign off as the reviewer to confirm the report has been reviewed.
-19. Sign off as the reporter to confirm the report's accuracy.
+3. Report the date, time, substance, estimated quantity, and select liters, gallons, or barrels as the quantity unit.
+4. Select whether the spill occurred at an oil and gas operation. If so, record the asset or site type, equipment involved, and operational status; non-oil operations skip these fields.
+5. Indicate the cause and circumstances, exposure, injuries, first aid, and PPE.
+6. Record containment, cleanup, waste disposal, and any environmental release.
+7. Record internal or external notifications and whether regulatory reporting is required. If it is required or pending, note the agency and any reference number.
+8. Add photos, corrective actions, follow-up details, and reviewer and reporter sign-off.
 
 ## Field-by-Field Explanation
 
@@ -40,7 +29,12 @@ This form is designed to gather information about chemical spills that have occu
 * **Substance Name**: Enter the name of the substance involved in the spill.
 * **Substance Category**: Select the category of the substance (e.g., Acid, Base, Solvent, etc.).
 * **CAS Number**: Enter the Chemical Abstracts Service (CAS) number, if applicable.
-* **Estimated Quantity**: Enter the estimated quantity of the substance spilled.
+* **Estimated Quantity**: Enter the estimated quantity as a decimal value.
+* **Quantity Unit**: Select liters, gallons, or barrels for the quantity above.
+* **Operation Type**: Select oil and gas operation or other operation. Oil and gas asset questions appear only for the first option.
+* **Oil and Gas Asset or Site Type**: Select the applicable production, drilling, pipeline, processing/refinery, storage, service-base, or other site type. (conditional)
+* **Oil and Gas Equipment Involved**: Record equipment such as a tank, pump, valve, line, or vehicle. (conditional)
+* **Operational Status**: Record whether the site was operating, shut down, isolated, or its status was unknown. (conditional)
 * **Spill Area**: Enter the approximate area covered by the spill.
 * **Spill Cause**: Select the cause of the spill (e.g., Human error, Equipment failure, etc.).
 * **Cause Description**: Provide a brief description of the spill's circumstances.
@@ -56,6 +50,8 @@ This form is designed to gather information about chemical spills that have occu
 * **Environmental Release**: Indicate if the substance was released into the environment.
 * **Notifications Made**: Select the parties that were notified about the spill (e.g., Supervisor, Safety officer, etc.).
 * **Regulatory Reporting Required**: Indicate if regulatory reporting is required.
+* **Regulatory Agency Notified**: If reporting is required or has been made, record the authority contacted; confirm requirements locally. (conditional)
+* **Regulatory Notification Reference**: Add an optional submission, case, or notification reference. (conditional)
 * **Were Photos Taken**: Indicate if photographic evidence is available.
 * **Corrective Actions**: Describe any actions taken to prevent recurrence.
 * **Follow-up Required**: Indicate if follow-up is required.
@@ -66,7 +62,7 @@ This form is designed to gather information about chemical spills that have occu
 
 ## Before Publishing
 
-*   Spill reporting obligations vary by location and by the substance involved (for example, OSHA, EPA, and state or local environmental agencies each have their own thresholds and deadlines). Completing this form does not by itself satisfy any of those obligations, so confirm which reports are legally required for the specific substance and quantity before submitting anything externally.
+*   Spill reporting obligations vary by location and substance. Completing this form does not itself notify an authority or satisfy reporting obligations, so confirm which reports are required for the substance, quantity, and jurisdiction before submitting anything externally.
 *   Keep the substance's Safety Data Sheet (SDS) and CAS number on hand while filling this out — several fields depend on that information, and it speeds up review by your safety officer.
 *   This form is an internal record for your facility. Only include information you are authorized to share; notify your safety and environmental officers as early as possible so they can start any required external reporting on time.
 *   Cleanup and disposal of spilled material should follow your facility's hazardous-waste procedures — do not describe a disposal method on this form that has not already been approved for that substance.
