@@ -112,13 +112,60 @@ test('unparseable YAML is skipped without crashing and page still renders', () =
 });
 
 test('committed guides have the new title, description length and question list', () => {
-  const file = path.join(root, 'guides/033-chemical-spill-report-form-incident-report-forms.html');
-  const html = fs.readFileSync(file, 'utf8');
-  assert.match(html, /<title>Free Chemical Spill Report Form Template \| Edit &amp; Publish<\/title>/);
-  const desc = html.match(/name="description" content="([^"]*)"/)[1];
-  assert.ok(desc.length <= 155 + 20); // allows HTML escaping
-  assert.match(html, /id="questions"/);
-  assert.match(html, /Substance Category/);
+  const guides = [
+    {
+      file: 'guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
+      title: 'Alumni Reunion Sports Event Registration Form | Free',
+      h1: 'Alumni Reunion Sports Event Registration Form',
+      answer: 'Free alumni reunion sports event registration form template',
+      target: '/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
+    },
+    {
+      file: 'guides/033-chemical-spill-report-form-incident-report-forms.html',
+      title: 'Spill Response Report Form App for Oil and Gas',
+      h1: 'Spill Response Report Form for Oil and Gas',
+      answer: 'Free spill response report form template for oil and gas teams',
+      target: '/guides/033-chemical-spill-report-form-incident-report-forms.html',
+    },
+    {
+      file: 'guides/035-chemist-job-application-form-job-application-forms.html',
+      title: 'Chemist Job Application Form Template | Free',
+      h1: 'Chemist Job Application Form Template',
+      answer: 'Free chemist job application form template',
+      target: '/guides/035-chemist-job-application-form-job-application-forms.html',
+    },
+  ];
+  for (const guide of guides) {
+    const html = fs.readFileSync(path.join(root, guide.file), 'utf8');
+    assert.ok(html.includes(`<title>${guide.title}</title>`), guide.file);
+    assert.ok(guide.title.length <= 60, guide.title);
+    const desc = html.match(/name="description" content="([^"]*)"/)[1];
+    assert.ok(desc.length >= 140 && desc.length <= 160, `${guide.file}: ${desc.length}`);
+    assert.ok(html.includes(`<h1>${guide.h1}</h1>`), guide.file);
+    assert.ok(html.includes(`<p class="lede">${guide.answer}`), guide.file);
+    assert.match(html, /data-cta="use_free"/);
+    assert.match(html, /id="questions"/);
+  }
+  const chemist = fs.readFileSync(path.join(root, guides[2].file), 'utf8');
+  assert.match(chemist, /Is the Chemist Job Application Form template free\?/);
+  assert.doesNotMatch(chemist, /Template template/);
+  const crossLinks = [
+    'guides/007-alumni-reunion-registration-form-event-registration-forms.html',
+    'guides/003-alumni-information-form-alumni-forms.html',
+    'guides/004-alumni-membership-registration-form-student-registration-forms.html',
+    'guides/010-bus-accident-incident-form-transportation-incident-forms.html',
+    'guides/024-drill-site-visitor-induction-safety-form-real-estate-forms.html',
+    'guides/011-safety-standards-verification-form-administrative-forms.html',
+    'guides/017-biotechnology-sector-job-application-form-employment-forms.html',
+    'guides/019-fintech-role-aptitude-exam-job-application-forms.html',
+    'guides/049-city-hall-job-application-form-job-application-forms.html',
+  ];
+  for (const file of crossLinks) {
+    const html = fs.readFileSync(path.join(root, file), 'utf8');
+    const target = guides.find(guide => html.includes(`href="${guide.target}"`));
+    assert.ok(target, `${file} should link to one of the fixed guides`);
+    assert.match(html, /<section class="card section" aria-labelledby="related-guides-title">/);
+  }
 });
 
 // ── editor deep link ────────────────────────────────────────────────────────
