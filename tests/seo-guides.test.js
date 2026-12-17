@@ -115,16 +115,16 @@ test('committed guides have the new title, description length and question list'
   const guides = [
     {
       file: 'guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
-      title: 'Alumni Sports Event RSVP Form | Free',
-      h1: 'Alumni Sports Event RSVP Form',
-      answer: 'Free alumni sports event RSVP form for alumni game and homecoming organizers.',
+      title: 'Alumni Sports Event Registration Form | Free',
+      h1: 'Alumni Sports Event Registration Form',
+      answer: 'Free alumni sports event registration form for reunion organizers.',
       target: '/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
     },
     {
       file: 'guides/033-chemical-spill-report-form-incident-report-forms.html',
-      title: 'Chemical Spill Report Form Template | Free',
-      h1: 'Chemical Spill Report Form',
-      answer: 'Free chemical spill report form for facility teams.',
+      title: 'Oil and Gas Spill Response Report Form | Free',
+      h1: 'Oil and Gas Spill Response Report Form',
+      answer: 'Free oil and gas spill response report form for operations teams.',
       target: '/guides/033-chemical-spill-report-form-incident-report-forms.html',
     },
     {
@@ -154,12 +154,15 @@ test('committed guides have the new title, description length and question list'
   assert.match(chemist, /Safety Training Completed/);
   const alumni = fs.readFileSync(path.join(root, guides[0].file), 'utf8');
   assert.match(alumni, /Sports Event Name/);
-  assert.match(alumni, /does not collect team rosters or payments/);
-  assert.doesNotMatch(alumni, /<h1>[^<]*reunion/i);
+  assert.match(alumni, /Team Roster \(repeat for each player\)/);
+  assert.match(alumni, /Registration Payment Amount/);
+  assert.match(alumni, /never collect card details here/);
+  assert.doesNotMatch(alumni, /does not collect team rosters or payments/);
   const spill = fs.readFileSync(path.join(root, guides[1].file), 'utf8');
   assert.match(spill, /Containment Status/);
-  assert.match(spill, /Oil and fuel are selectable categories/);
-  assert.match(spill, /not tailored to oil-and-gas operations/);
+  assert.match(spill, /Oil and Gas Asset or Site Type/);
+  assert.match(spill, /Quantity Unit/);
+  assert.match(spill, /Regulatory Notification Reference/);
   const crossLinks = [
     'guides/007-alumni-reunion-registration-form-event-registration-forms.html',
     'guides/003-alumni-information-form-alumni-forms.html',

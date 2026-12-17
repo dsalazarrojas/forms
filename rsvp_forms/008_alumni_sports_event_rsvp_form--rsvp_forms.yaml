@@ -30,6 +30,27 @@ inputSchema:
       type: date
       options: []
       required: true
+    - id: 33
+      name: reunion_start_time
+      label: Reunion Schedule Start Time
+      hint: Enter the local start time for the reunion program or first activity.
+      type: time
+      options: []
+      required: false
+    - id: 34
+      name: reunion_end_time
+      label: Reunion Schedule End Time
+      hint: Enter the expected local end time for the reunion program.
+      type: time
+      options: []
+      required: false
+    - id: 35
+      name: reunion_schedule_notes
+      label: Reunion Schedule or Activity Notes
+      hint: Share the activity sequence, venue changes, or schedule details attendees should know.
+      type: text
+      options: []
+      required: false
     - id: 4
       name: section_rsvp_info
       label: -- RSVP Information --
@@ -106,6 +127,51 @@ inputSchema:
       - No - Just spectating
       - Maybe - Depends on team needs
       - Not applicable
+      required: false
+    - id: 36
+      name: team_roster
+      label: Team Roster (repeat for each player)
+      hint: Add one roster entry for each alumni player; leave this group empty if you are spectating.
+      type: begin_repeat
+      options: []
+      required: false
+      relevant: "${playing_status} = 'yes_i_will_play' or ${playing_status} = 'maybe_depends_on_team_needs'"
+    - id: 37
+      name: team_player_name
+      label: Player Name
+      hint: Enter the name of the alumni player for this roster entry.
+      type: text
+      options: []
+      required: true
+    - id: 38
+      name: team_player_graduation_year
+      label: Player Graduation Year
+      hint: Enter the player's alumni graduation year, if known.
+      type: integer
+      options: []
+      required: false
+    - id: 39
+      name: team_player_position
+      label: Preferred Playing Position
+      hint: Select the player's preferred position for this event.
+      type: select_one
+      options:
+      - Goalkeeper
+      - Defender
+      - Midfielder
+      - Forward
+      - Guard
+      - Center
+      - Pitcher
+      - Catcher
+      - Other
+      required: false
+    - id: 40
+      name: team_roster_end
+      label: End Team Roster
+      hint: End of the repeating player roster.
+      type: end_repeat
+      options: []
       required: false
     - id: 14
       name: jersey_size
@@ -273,3 +339,37 @@ inputSchema:
       type: text
       options: []
       required: false
+    - id: 41
+      name: payment_amount
+      label: Registration Payment Amount
+      hint: Enter the amount due or received in the event's stated currency; do not include card numbers.
+      type: decimal
+      options: []
+      required: false
+      relevant: "${attendance_status} = 'yes_i_will_attend' or ${attendance_status} = 'maybe_will_confirm_later'"
+    - id: 42
+      name: payment_method
+      label: Payment Method
+      hint: Record the payment channel only; use the provider's secure checkout for online payments.
+      type: select_one
+      options:
+      - Cash
+      - Check
+      - External online payment
+      - Waived
+      - Not yet selected
+      required: false
+      relevant: "${attendance_status} = 'yes_i_will_attend' or ${attendance_status} = 'maybe_will_confirm_later'"
+    - id: 43
+      name: payment_status
+      label: Payment Status
+      hint: Record whether registration payment is due, pending, paid, refunded, or waived; never collect card details here.
+      type: select_one
+      options:
+      - Unpaid
+      - Pending
+      - Paid
+      - Refunded
+      - Waived
+      required: false
+      relevant: "${attendance_status} = 'yes_i_will_attend' or ${attendance_status} = 'maybe_will_confirm_later'"
