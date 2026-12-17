@@ -115,23 +115,23 @@ test('committed guides have the new title, description length and question list'
   const guides = [
     {
       file: 'guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
-      title: 'Alumni Reunion Sports Event Registration Form | Free',
-      h1: 'Alumni Reunion Sports Event Registration Form',
-      answer: 'Free alumni reunion sports event registration form template',
+      title: 'Alumni Sports Event RSVP Form | Free',
+      h1: 'Alumni Sports Event RSVP Form',
+      answer: 'Free alumni sports event RSVP form for alumni game and homecoming organizers.',
       target: '/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html',
     },
     {
       file: 'guides/033-chemical-spill-report-form-incident-report-forms.html',
-      title: 'Spill Response Report Form App for Oil and Gas',
-      h1: 'Spill Response Report Form for Oil and Gas',
-      answer: 'Free spill response report form template for oil and gas teams',
+      title: 'Chemical Spill Report Form Template | Free',
+      h1: 'Chemical Spill Report Form',
+      answer: 'Free chemical spill report form for facility teams.',
       target: '/guides/033-chemical-spill-report-form-incident-report-forms.html',
     },
     {
       file: 'guides/035-chemist-job-application-form-job-application-forms.html',
       title: 'Chemist Job Application Form Template | Free',
       h1: 'Chemist Job Application Form Template',
-      answer: 'Free chemist job application form template',
+      answer: 'Free chemist job application form template for employers hiring laboratory chemists.',
       target: '/guides/035-chemist-job-application-form-job-application-forms.html',
     },
   ];
@@ -149,6 +149,17 @@ test('committed guides have the new title, description length and question list'
   const chemist = fs.readFileSync(path.join(root, guides[2].file), 'utf8');
   assert.match(chemist, /Is the Chemist Job Application Form template free\?/);
   assert.doesNotMatch(chemist, /Template template/);
+  assert.match(chemist, /Chemistry Specializations/);
+  assert.match(chemist, /Instrumentation Experience/);
+  assert.match(chemist, /Safety Training Completed/);
+  const alumni = fs.readFileSync(path.join(root, guides[0].file), 'utf8');
+  assert.match(alumni, /Sports Event Name/);
+  assert.match(alumni, /does not collect team rosters or payments/);
+  assert.doesNotMatch(alumni, /<h1>[^<]*reunion/i);
+  const spill = fs.readFileSync(path.join(root, guides[1].file), 'utf8');
+  assert.match(spill, /Containment Status/);
+  assert.match(spill, /Oil and fuel are selectable categories/);
+  assert.match(spill, /not tailored to oil-and-gas operations/);
   const crossLinks = [
     'guides/007-alumni-reunion-registration-form-event-registration-forms.html',
     'guides/003-alumni-information-form-alumni-forms.html',

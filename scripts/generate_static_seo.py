@@ -58,23 +58,25 @@ GUIDE_CTA_TRACK_SCRIPT = """
 # Keep these keyed by source form path so regeneration never changes the URL set.
 GUIDE_SEO_OVERRIDES = {
     "rsvp_forms/008_alumni_sports_event_rsvp_form--rsvp_forms.yaml": {
-        "title": "Alumni Reunion Sports Event Registration Form | Free",
-        "h1": "Alumni Reunion Sports Event Registration Form",
-        "description": "Free alumni reunion sports event registration form for RSVPs, game choices, guests and dietary needs. Customize it online or collect offline with the XLSForm.",
-        "intro": "Free alumni reunion sports event registration form template for collecting alumni RSVPs, game choices, guest counts, and planning details for reunion games.",
+        "title": "Alumni Sports Event RSVP Form | Free",
+        "h1": "Alumni Sports Event RSVP Form",
+        "faq_title": "Alumni Sports Event RSVP Form",
+        "description": "Free alumni sports event RSVP form for game selection, date, attendance, guests, jersey size and access needs. Customize online or collect offline with XLSForm.",
+        "intro": "Free alumni sports event RSVP form for alumni game and homecoming organizers. It collects game choice, date, attendance, guests, player interest, jersey size, food and access needs. It does not collect team rosters or payments.",
     },
     "incident_report_forms/033_chemical_spill_report_form--incident_report_forms.yaml": {
-        "title": "Spill Response Report Form App for Oil and Gas",
-        "h1": "Spill Response Report Form for Oil and Gas",
-        "description": "Free spill response report form app for oil and gas teams: log incidents, exposure, containment and cleanup, then collect offline on mobile with an XLSForm.",
-        "intro": "Free spill response report form template for oil and gas teams to document spill details, exposure, containment, cleanup, and environmental releases, then collect offline with an XLSForm app.",
+        "title": "Chemical Spill Report Form Template | Free",
+        "h1": "Chemical Spill Report Form",
+        "faq_title": "Chemical Spill Report Form",
+        "description": "Free chemical spill report form for facilities: log location, substance, quantity, exposure, containment and cleanup. XLSForm enables offline collection.",
+        "intro": "Free chemical spill report form for facility teams. It records spill location, substance, estimated quantity, exposure, containment, cleanup and environmental release. Oil and fuel are selectable categories, but the template is not tailored to oil-and-gas operations. Export the XLSForm for offline collection in Kobo or ODK-compatible apps.",
     },
     "job_application_forms/035_chemist_job_application_form--job_application_forms.yaml": {
         "title": "Chemist Job Application Form Template | Free",
         "h1": "Chemist Job Application Form Template",
         "faq_title": "Chemist Job Application Form",
-        "description": "Free chemist job application template for lab hiring: collect education, chemistry skills and experience. Edit online or download XLSForm for offline use.",
-        "intro": "Free chemist job application form template for collecting a candidate’s contact details, education, chemistry specialties, lab experience, skills, and references.",
+        "description": "Free chemist job application form for lab hiring: collect education, specialties, lab experience, certifications and safety training. Use XLSForm offline.",
+        "intro": "Free chemist job application form template for employers hiring laboratory chemists. It collects education, chemistry specialties, lab and instrument experience, certifications, safety training and references.",
     },
 }
 
@@ -82,10 +84,10 @@ GUIDE_SEO_OVERRIDES = {
 # Values are (target URL, descriptive anchor text); no new pages are created.
 GUIDE_CROSS_LINKS = {
     "guides/007-alumni-reunion-registration-form-event-registration-forms.html": [
-        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "alumni reunion sports event registration form"),
+        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "alumni sports event RSVP form"),
     ],
     "guides/003-alumni-information-form-alumni-forms.html": [
-        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "RSVP for an alumni reunion sports event"),
+        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "RSVP for an alumni sports event"),
     ],
     "guides/004-alumni-membership-registration-form-student-registration-forms.html": [
         ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "alumni sports event registration template"),
