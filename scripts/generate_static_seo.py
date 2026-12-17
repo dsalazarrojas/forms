@@ -54,6 +54,64 @@ GUIDE_CTA_TRACK_SCRIPT = """
   }, { passive: true });
   </script>"""
 
+# Search Console landing-page overrides for existing submitted guide URLs.
+# Keep these keyed by source form path so regeneration never changes the URL set.
+GUIDE_SEO_OVERRIDES = {
+    "rsvp_forms/008_alumni_sports_event_rsvp_form--rsvp_forms.yaml": {
+        "title": "Alumni Sports Event RSVP Form | Free",
+        "h1": "Alumni Sports Event RSVP Form",
+        "faq_title": "Alumni Sports Event RSVP Form",
+        "description": "Free alumni sports event RSVP form for game selection, date, attendance, guests, jersey size and access needs. Customize online or collect offline with XLSForm.",
+        "intro": "Free alumni sports event RSVP form for alumni game and homecoming organizers. It collects game choice, date, attendance, guests, player interest, jersey size, food and access needs. It does not collect team rosters or payments.",
+    },
+    "incident_report_forms/033_chemical_spill_report_form--incident_report_forms.yaml": {
+        "title": "Chemical Spill Report Form Template | Free",
+        "h1": "Chemical Spill Report Form",
+        "faq_title": "Chemical Spill Report Form",
+        "description": "Free chemical spill report form for facilities: log location, substance, quantity, exposure, containment and cleanup. XLSForm enables offline collection.",
+        "intro": "Free chemical spill report form for facility teams. It records spill location, substance, estimated quantity, exposure, containment, cleanup and environmental release. Oil and fuel are selectable categories, but the template is not tailored to oil-and-gas operations. Export the XLSForm for offline collection in Kobo or ODK-compatible apps.",
+    },
+    "job_application_forms/035_chemist_job_application_form--job_application_forms.yaml": {
+        "title": "Chemist Job Application Form Template | Free",
+        "h1": "Chemist Job Application Form Template",
+        "faq_title": "Chemist Job Application Form",
+        "description": "Free chemist job application form for lab hiring: collect education, specialties, lab experience, certifications and safety training. Use XLSForm offline.",
+        "intro": "Free chemist job application form template for employers hiring laboratory chemists. It collects education, chemistry specialties, lab and instrument experience, certifications, safety training and references.",
+    },
+}
+
+# Add contextual links from already-indexed guides to the matching target guide.
+# Values are (target URL, descriptive anchor text); no new pages are created.
+GUIDE_CROSS_LINKS = {
+    "guides/007-alumni-reunion-registration-form-event-registration-forms.html": [
+        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "alumni sports event RSVP form"),
+    ],
+    "guides/003-alumni-information-form-alumni-forms.html": [
+        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "RSVP for an alumni sports event"),
+    ],
+    "guides/004-alumni-membership-registration-form-student-registration-forms.html": [
+        ("/guides/008-alumni-sports-event-rsvp-form-rsvp-forms.html", "alumni sports event registration template"),
+    ],
+    "guides/010-bus-accident-incident-form-transportation-incident-forms.html": [
+        ("/guides/033-chemical-spill-report-form-incident-report-forms.html", "chemical spill response report form"),
+    ],
+    "guides/024-drill-site-visitor-induction-safety-form-real-estate-forms.html": [
+        ("/guides/033-chemical-spill-report-form-incident-report-forms.html", "spill incident and cleanup report template"),
+    ],
+    "guides/011-safety-standards-verification-form-administrative-forms.html": [
+        ("/guides/033-chemical-spill-report-form-incident-report-forms.html", "oil, fuel, and chemical spill report form"),
+    ],
+    "guides/017-biotechnology-sector-job-application-form-employment-forms.html": [
+        ("/guides/035-chemist-job-application-form-job-application-forms.html", "chemist job application form template"),
+    ],
+    "guides/019-fintech-role-aptitude-exam-job-application-forms.html": [
+        ("/guides/035-chemist-job-application-form-job-application-forms.html", "job application form for chemists"),
+    ],
+    "guides/049-city-hall-job-application-form-job-application-forms.html": [
+        ("/guides/035-chemist-job-application-form-job-application-forms.html", "chemist application form for laboratory hiring"),
+    ],
+}
+
 MAX_GUIDES = 400
 MAX_PER_CATEGORY = 8
 MIN_CATEGORY_GUIDES = 3
@@ -503,7 +561,8 @@ def build_faq(title: str, has_xlsx: bool) -> list[tuple[str, str]]:
 
 def build_guide_body(form: dict, title: str, category_label: str, category_link: str, intro: str,
                      items: list[dict] | None, count: int, has_xlsx: bool, xlsx_path: str,
-                     related: list[dict], when_text: str, faq: list[tuple[str, str]]) -> str:
+                     related: list[dict], when_text: str, faq: list[tuple[str, str]],
+                     cross_links: list[tuple[str, str]] | None = None) -> str:
     form_path = form["filePath"]
     base = f"/preview.html?form={quote(form_path)}"
     href_use = html.escape(f"{base}&open=publish&src=guide")
@@ -589,6 +648,17 @@ def build_guide_body(form: dict, title: str, category_label: str, category_link:
     faq_html = "".join(
         f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in faq
     )
+    cross_links_html = ""
+    if cross_links:
+        links = "".join(
+            f'<li><a href="{html.escape(url)}">{html.escape(anchor)}</a></li>'
+            for url, anchor in cross_links
+        )
+        cross_links_html = f"""
+    <section class="card section" aria-labelledby="related-guides-title">
+      <h2 id="related-guides-title">Related guides</h2>
+      <ul class="list">{links}</ul>
+    </section>"""
     return f"""
   <main class="wrap">
     <section class="hero">
@@ -604,7 +674,7 @@ def build_guide_body(form: dict, title: str, category_label: str, category_link:
         <p class="small"><strong>Other ways to use it</strong></p>
         <ul class="other-list">{other_html}</ul>
       </div>
-    </section>{qsection}{steps}
+    </section>{cross_links_html}{qsection}{steps}
     <section class="section grid grid-2">{checklist}{related_html}
     </section>
     <section class="card section" id="faq">
@@ -865,21 +935,23 @@ def write_page(path: Path, html_text: str) -> None:
 def render_guide_page(form: dict, items: list[dict] | None, paragraphs: list[str], category_label: str,
                       category_link: str, related: list[dict], has_xlsx: bool) -> tuple[str, str, str]:
     """Return (title_tag, meta_description, page_html) for one guide."""
-    title = clean_title(form["title"])
     form_path = form["filePath"]
+    override = GUIDE_SEO_OVERRIDES.get(form_path, {})
+    title = override.get("h1") or clean_title(form["title"])
     xlsx_path = form.get("xlsxPath") or ""
     count = len(answerable(items)) if items else int(form.get("questionCount") or 0)
-    page_title = build_title(title)
-    description = meta_description(form, category_label, items, has_xlsx)
-    intro = build_intro(title, paragraphs, category_label, items, count)
+    page_title = override.get("title") or build_title(title)
+    description = override.get("description") or meta_description(form, category_label, items, has_xlsx)
+    intro = override.get("intro") or build_intro(title, paragraphs, category_label, items, count)
     when_text = ""
     if len(paragraphs) > 2:
         candidate = paragraphs[2]
         if candidate.startswith(("Use ", "When ")) and not looks_overly_programmatic(candidate):
             when_text = candidate
-    faq = build_faq(title, has_xlsx)
+    faq = build_faq(override.get("faq_title") or title, has_xlsx)
     body = build_guide_body(form, title, category_label, category_link, intro, items, count, has_xlsx,
-                            xlsx_path, related, when_text, faq)
+                            xlsx_path, related, when_text, faq,
+                            GUIDE_CROSS_LINKS.get(form.get("guideUrl", "").lstrip("/")))
     faq_ld = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
