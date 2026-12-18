@@ -30,7 +30,7 @@ FORM_PATHS = (
     "rsvp_forms/008_alumni_sports_event_rsvp_form--rsvp_forms.yaml",
     "job_application_forms/035_chemist_job_application_form--job_application_forms.yaml",
 )
-XLS2XFORM = ROOT.parent / "jotformExtract" / ".xlsform_venv" / "bin" / "xls2xform"
+XLS2XFORM = base.JOTFORM_EXTRACT / ".xlsform_venv" / "bin" / "xls2xform"
 ANSWERABLE_TYPES = {"note", "begin_repeat", "end_repeat"}
 
 

@@ -229,29 +229,46 @@
 
   // ─── XLSForm workbook (SheetJS — for in-browser download only) ──────────────
   // Conversion for platform deployments happens server-side in the bridge worker.
-  function buildXlsFormWorkbook(form) {
-    if (!window.XLSX) throw new Error('SheetJS (XLSX) library not loaded.');
+  function xlsSlugify(text) {
+    return String(text || '').toLowerCase()
+      .replace(/\s+/g, '_').replace(/[^a-z0-9_]/g, '_')
+      .replace(/_+/g, '_').replace(/^_+|_+$/g, '') || 'form';
+  }
 
+  // Choice names: lower case, runs of non letters/digits (Unicode) -> one underscore.
+  function xlsChoiceName(text) {
+    return String(text == null ? '' : text).toLowerCase()
+      .replace(/[^\p{L}\p{M}\p{Nd}]+/gu, '_').replace(/^_+|_+$/g, '') || 'option';
+  }
+
+  function xlsIsRequired(value) {
+    if (value === true) return true;
+    return typeof value === 'string' && /^(true|yes)$/i.test(value.trim());
+  }
+
+  const XLS_TYPE_MAP = {
+    number: 'decimal', email: 'text', phone: 'text', tel: 'text', textarea: 'text', string: 'text',
+    radio: 'select_one', checkbox: 'select_multiple'
+  };
+
+  // Shared by the .xlsx download and the Google Sheets export, so both stay valid for pyxform.
+  function buildXlsFormTables(form) {
     const title = String(form?.title || 'Untitled Survey');
     const questions = Array.isArray(form?.questions) ? form.questions : [];
-
-    function slugify(text) {
-      return String(text || '').toLowerCase()
-        .replace(/\s+/g, '_').replace(/[^a-z0-9_]/g, '_')
-        .replace(/_+/g, '_').replace(/^_+|_+$/g, '') || 'form';
-    }
 
     const surveyRows  = [['type', 'name', 'label::English', 'hint', 'required', 'relevant', 'calculation']];
     const choicesRows = [['list_name', 'name', 'label::English']];
     const settingsRows = [
       ['form_title', 'form_id', 'version'],
-      [title, slugify(title), '1']
+      [title, xlsSlugify(title), '1']
     ];
 
     for (const q of questions) {
-      const type = String(q.type || 'text');
-      let xlsType = type === 'number' ? 'integer' : type === 'email' ? 'text' : type;
+      const type = String(q.type || 'text').trim().toLowerCase() || 'text';
+      let xlsType = XLS_TYPE_MAP[type] || type;
       let xlsHint = String(q.hint || '');
+      let required = xlsIsRequired(q.required);
+      const name = String(q.name || `q_${surveyRows.length}`);
       if (type === 'payment') {
         // XLSForm has no portable hosted-checkout primitive. Preserve the
         // field as a safe note plus explicit metadata rather than emitting an
@@ -262,29 +279,50 @@
         xlsHint = `${xlsHint}${xlsHint ? ' ' : ''}GIC hosted Stripe payment (${amount}, currency=${payment.currency || 'usd'}).`;
       }
 
-      if (type === 'select_one' || type === 'select_multiple') {
-        const listName = `${q.name}_list`;
-        xlsType = `${type} ${listName}`;
-        for (const opt of (q.options || [])) {
-          choicesRows.push([
-            listName,
-            String(opt.name || slugify(opt.label) || `opt_${choicesRows.length}`),
-            String(opt.label || '')
-          ]);
+      if (xlsType === 'select_one' || xlsType === 'select_multiple') {
+        let options = Array.isArray(q.options) ? q.options.filter(o => o != null) : [];
+        if (!options.length) {
+          if (type === 'checkbox' || type === 'radio') {
+            xlsType = 'select_one';
+            options = [{ label: 'Yes' }, { label: 'No' }];
+          } else {
+            xlsType = 'text'; // a select with no options cannot be answered
+          }
+        }
+        if (xlsType !== 'text') {
+          const listName = `${q.name}_list`;
+          const used = new Set();
+          xlsType = `${xlsType} ${listName}`;
+          for (const raw of options) {
+            const opt = (typeof raw === 'object') ? raw : { label: String(raw) };
+            const base = String(opt.name || xlsChoiceName(opt.label) || `opt_${choicesRows.length}`);
+            let optName = base;
+            for (let n = 2; used.has(optName); n++) optName = `${base}_${n}`;
+            used.add(optName);
+            choicesRows.push([listName, optName, String(opt.label != null ? opt.label : base)]);
+          }
         }
       }
 
+      // A note cannot be answered, so it is never required.
+      if (xlsType === 'note') required = false;
+
       surveyRows.push([
         xlsType,
-        String(q.name || `q_${surveyRows.length}`),
+        name,
         String(q.label || ''),
         xlsHint,
-        q.required ? 'yes' : 'no',
+        required ? 'yes' : 'no',
         String(q.visible_when || ''),
         String(q.calculate || '')
       ]);
     }
+    return { surveyRows, choicesRows, settingsRows, title };
+  }
 
+  function buildXlsFormWorkbook(form) {
+    if (!window.XLSX) throw new Error('SheetJS (XLSX) library not loaded.');
+    const { surveyRows, choicesRows, settingsRows } = buildXlsFormTables(form);
     const wb = window.XLSX.utils.book_new();
     window.XLSX.utils.book_append_sheet(wb, window.XLSX.utils.aoa_to_sheet(surveyRows),  'survey');
     window.XLSX.utils.book_append_sheet(wb, window.XLSX.utils.aoa_to_sheet(choicesRows), 'choices');
@@ -441,31 +479,7 @@
   // ─── Google Sheets API (direct browser call) ─────────────────────────────────
   async function createGoogleSheet(form) {
     if (!_googleAccessToken) throw new Error('Sign in with Google first.');
-    const title = String(form?.title || 'Untitled Survey');
-    const questions = Array.isArray(form?.questions) ? form.questions : [];
-
-    function slugify(text) {
-      return String(text || '').toLowerCase()
-        .replace(/\s+/g, '_').replace(/[^a-z0-9_]/g, '_')
-        .replace(/_+/g, '_').replace(/^_+|_+$/g, '') || 'form';
-    }
-
-    const surveyRows  = [['type', 'name', 'label::English', 'hint', 'required']];
-    const choicesRows = [['list_name', 'name', 'label::English']];
-    const settingsRows = [['form_title', 'form_id', 'version'], [title, slugify(title), '1']];
-
-    for (const q of questions) {
-      const type = String(q.type || 'text');
-      let xlsType = type === 'number' ? 'integer' : type;
-      if (type === 'select_one' || type === 'select_multiple') {
-        const listName = `${q.name}_list`;
-        xlsType = `${type} ${listName}`;
-        for (const opt of (q.options || [])) {
-          choicesRows.push([listName, String(opt.name || slugify(opt.label) || `opt_${choicesRows.length}`), String(opt.label || '')]);
-        }
-      }
-      surveyRows.push([xlsType, String(q.name || `q_${surveyRows.length}`), String(q.label || ''), String(q.hint || ''), q.required ? 'yes' : 'no']);
-    }
+    const { surveyRows, choicesRows, settingsRows, title } = buildXlsFormTables(form);
 
     function toRowData(rows) {
       return rows.map(row => ({
@@ -826,6 +840,7 @@
     getBridgeCsrfToken,    // exposed for pro-gate.js key management calls
     cfProxy,               // Cloudflare API relay for the deploy flow
     buildXlsFormWorkbook,
+    buildXlsFormTables,
     buildXlsFormBlob,
     deployToTally,
     deployToFormbricks,
