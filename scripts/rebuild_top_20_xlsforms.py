@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
@@ -31,8 +32,9 @@ MANIFEST = ROOT / "docs" / "top-20-canonical.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 from forms_index_io import load_index, write_index  # noqa: E402
 import build_catalog  # noqa: E402
-UPSTREAM = ROOT.parent / "jotformExtract" / "tools" / "generate_xlsform_from_inputschema.py"
-XLS2XFORM = ROOT.parent / "jotformExtract" / ".xlsform_venv" / "bin" / "xls2xform"
+JOTFORM_EXTRACT = Path(os.environ.get("JOTFORM_EXTRACT_DIR") or ROOT.parent / "jotformExtract")
+UPSTREAM = JOTFORM_EXTRACT / "tools" / "generate_xlsform_from_inputschema.py"
+XLS2XFORM = JOTFORM_EXTRACT / ".xlsform_venv" / "bin" / "xls2xform"
 DISCLAIMER = "# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.\n"
 
 
